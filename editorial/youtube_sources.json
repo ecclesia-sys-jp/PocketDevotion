@@ -1,0 +1,71 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-24",
+  "purpose": "ポケットデボーションの今後のYouTube賛美選曲候補。掲載決定済みリストではない。",
+  "selection_policy": {
+    "preferred_language": "ja",
+    "language_rule": "原則、日本語で歌唱している動画を選ぶ。チャンネルごとではなく動画ごとに歌唱言語を確認する。日本語字幕のみ・日本語タイトルのみの英語歌唱は原則選ばない。日本語歌唱と他言語が混在する場合は日本語中心のものを優先する。英語歌唱・器楽のみは例外として明示し、適切な日本語歌唱がない場合の候補とする。",
+    "themes": "教会暦の季節・祝日と日々の信仰主題に適した曲を優先する。RCLの追加許諾の範囲を守る。",
+    "diversity": "伝統的な讃美歌・カトリック聖歌・現代ワーシップをバランスよく、同じ曲・動画の短期間の重複を避ける。",
+    "link_only": true,
+    "verification": "採用時に動画タイトル、公開元、URL、歌唱言語を確認する。歌唱言語を確認できない候補は日本語歌唱と断定しない。動画・音声・歌詞は転載せず外部リンクのみ。",
+    "existing_schedule": "既存の公開39日分には変更を加えない。"
+  },
+  "channels": [
+    {
+      "label": "Ruah Worship",
+      "url": "https://www.youtube.com/channel/UCR5Yht1fKaRgKx5cXIJMH-Q"
+    },
+    {
+      "label": "NCM2",
+      "url": "https://www.youtube.com/@NCM2"
+    },
+    {
+      "label": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/@ccm8008"
+    },
+    {
+      "label": "いのちの川",
+      "url": "https://www.youtube.com/@いのちの川"
+    },
+    {
+      "label": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/@caritassisters5266"
+    },
+    {
+      "label": "カトリック六甲教会音楽チーム",
+      "url": "https://www.youtube.com/@カトリック六甲教会音楽チーム",
+      "added_at": "2026-12-24"
+    },
+    {
+      "label": "eikounosanbi",
+      "url": "https://www.youtube.com/@eikounosanbi",
+      "added_at": "2026-12-24"
+    },
+    {
+      "label": "Hillsong in Japanese",
+      "url": "https://www.youtube.com/@hillsonginjapanese",
+      "added_at": "2026-12-24"
+    },
+    {
+      "label": "h.choir319",
+      "url": "https://www.youtube.com/@h.choir319",
+      "added_at": "2026-12-24"
+    },
+    {
+      "label": "LaurenHorii",
+      "url": "https://www.youtube.com/@LaurenHorii",
+      "added_at": "2026-12-24"
+    }
+  ],
+  "standalone_videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=PHYty8Kkt_8",
+      "video_id": "PHYty8Kkt_8",
+      "added_at": "2026-12-24",
+      "title": null,
+      "language": null,
+      "status": "candidate_unverified"
+    }
+  ]
+}
