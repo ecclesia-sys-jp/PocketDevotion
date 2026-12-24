@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "updated_at": "2026-12-24",
   "purpose": "ポケットデボーションの今後のYouTube賛美選曲候補。掲載決定済みリストではない。",
   "selection_policy": {
@@ -8,8 +8,9 @@
     "themes": "教会暦の季節・祝日と日々の信仰主題に適した曲を優先する。RCLの追加許諾の範囲を守る。",
     "diversity": "伝統的な讃美歌・カトリック聖歌・現代ワーシップをバランスよく、同じ曲・動画の短期間の重複を避ける。",
     "link_only": true,
-    "verification": "採用時に動画タイトル、公開元、URL、歌唱言語を確認する。歌唱言語を確認できない候補は日本語歌唱と断定しない。動画・音声・歌詞は転載せず外部リンクのみ。",
-    "existing_schedule": "既存の公開39日分には変更を加えない。"
+    "verification": "採用時に動画タイトル、公開元、URL、歌唱言語、歌の内容・性格を確認する。歌唱言語を確認できない候補は日本語歌唱と断定しない。動画・音声・歌詞は転載せず外部リンクのみ。",
+    "existing_schedule": "既存の公開39日分には変更を加えない。",
+    "content_rule": "候補チャンネルのすべての動画が賛美とは限らない。動画単位で歌の内容・性格を確認し、キリスト教の賛美歌、聖歌、ワーシップソング、信仰・祈りに適したゴスペルを選ぶ。一般のポップス、世俗曲、娯楽・宣伝、賛美と無関係な動画は原則除外する。宗派・教派は問わない。題名やチャンネル名だけで適否を断定せず、公開説明や信頼できる曲の情報から内容を確認できない候補は採用しない。"
   },
   "channels": [
     {
@@ -55,6 +56,31 @@
     {
       "label": "LaurenHorii",
       "url": "https://www.youtube.com/@LaurenHorii",
+      "added_at": "2026-12-24"
+    },
+    {
+      "label": "4.5music63",
+      "url": "https://www.youtube.com/@4.5music63",
+      "added_at": "2026-12-24"
+    },
+    {
+      "label": "WorshipRoomJapan",
+      "url": "https://www.youtube.com/@WorshipRoomJapan",
+      "added_at": "2026-12-24"
+    },
+    {
+      "label": "AsaYumi_ch",
+      "url": "https://www.youtube.com/@AsaYumi_ch",
+      "added_at": "2026-12-24"
+    },
+    {
+      "label": "-LynnKurosawa",
+      "url": "https://www.youtube.com/@-LynnKurosawa",
+      "added_at": "2026-12-24"
+    },
+    {
+      "label": "rejoice.gospel",
+      "url": "https://www.youtube.com/@rejoice.gospel",
       "added_at": "2026-12-24"
     }
   ],
