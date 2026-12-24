@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "updated_at": "2026-12-24",
   "purpose": "ポケットデボーションの今後のYouTube賛美選曲候補。掲載決定済みリストではない。",
   "selection_policy": {
@@ -82,12 +82,25 @@
       "label": "rejoice.gospel",
       "url": "https://www.youtube.com/@rejoice.gospel",
       "added_at": "2026-12-24"
+    },
+    {
+      "label": "moriyurichannel",
+      "url": "https://www.youtube.com/@moriyurichannel",
+      "added_at": "2026-12-24"
     }
   ],
   "standalone_videos": [
     {
       "url": "https://www.youtube.com/watch?v=PHYty8Kkt_8",
       "video_id": "PHYty8Kkt_8",
+      "added_at": "2026-12-24",
+      "title": null,
+      "language": null,
+      "status": "candidate_unverified"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3Q-N7KOJPvM",
+      "video_id": "3Q-N7KOJPvM",
       "added_at": "2026-12-24",
       "title": null,
       "language": null,
