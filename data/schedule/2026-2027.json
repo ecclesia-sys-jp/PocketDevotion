@@ -1,0 +1,626 @@
+{
+  "2026-11-29": {
+    "date": "2026-11-29",
+    "season": "advent",
+    "liturgical_day": "待降節第1主日",
+    "prayer_id": "PD-P055",
+    "meditation_id": "MD-0003",
+    "hymn_ids": [
+      "H21-235"
+    ],
+    "youtube": {
+      "title": "マラナ・タ",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=4CwrpLQg6uI",
+      "theme": "主の来臨を待ち望む"
+    }
+  },
+  "2026-11-30": {
+    "date": "2026-11-30",
+    "season": "advent",
+    "liturgical_day": "待降節第1週",
+    "prayer_id": "PD-P013",
+    "meditation_id": "MD-0050",
+    "hymn_ids": [
+      "H21-239"
+    ],
+    "youtube": {
+      "title": "御国よ来たれ",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=O5bUQK1aUiQ",
+      "theme": "御国への希望"
+    }
+  },
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "season": "advent",
+    "liturgical_day": "待降節第1週",
+    "prayer_id": "PD-P1109",
+    "meditation_id": "MD-0019",
+    "hymn_ids": [
+      "H21-240"
+    ],
+    "youtube": {
+      "title": "In Christ Alone ― 私の望みは ―",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=jk0nlj3lxz8",
+      "theme": "キリストへの希望"
+    }
+  },
+  "2026-12-02": {
+    "date": "2026-12-02",
+    "season": "advent",
+    "liturgical_day": "待降節第1週",
+    "prayer_id": "PD-P017",
+    "meditation_id": "MD-0024",
+    "hymn_ids": [
+      "H21-231"
+    ],
+    "youtube": {
+      "title": "求めて・救い主イエス",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=-nIWPBNcwyg",
+      "theme": "救い主を求める"
+    }
+  },
+  "2026-12-03": {
+    "date": "2026-12-03",
+    "season": "advent",
+    "liturgical_day": "待降節第1週",
+    "prayer_id": "PD-P1084",
+    "meditation_id": "MD-0079",
+    "hymn_ids": [
+      "H21-233"
+    ],
+    "youtube": {
+      "title": "望みも消えゆくまでに",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=KC_Eml9rnUw",
+      "theme": "困難の中の希望"
+    }
+  },
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "season": "advent",
+    "liturgical_day": "待降節第1週",
+    "prayer_id": "PD-P1008",
+    "meditation_id": "MD-0063",
+    "hymn_ids": [
+      "H21-235"
+    ],
+    "youtube": {
+      "title": "天よ露をしたたらせ",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=1EFkbGZE8aU",
+      "theme": "主の到来を願う待降節の祈り"
+    }
+  },
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "season": "advent",
+    "liturgical_day": "待降節第1週",
+    "prayer_id": "PD-P575",
+    "meditation_id": "MD-0013",
+    "hymn_ids": [
+      "H21-239"
+    ],
+    "youtube": {
+      "title": "主の約束",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=NHwgsvCRNVs",
+      "theme": "神の約束への信頼"
+    }
+  },
+  "2026-12-06": {
+    "date": "2026-12-06",
+    "season": "advent",
+    "liturgical_day": "待降節第2主日",
+    "prayer_id": "PD-P987",
+    "meditation_id": "MD-0074",
+    "hymn_ids": [
+      "H21-234"
+    ],
+    "youtube": {
+      "title": "すべての人の平和を",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=cBNj52d2Wdo",
+      "theme": "平和"
+    }
+  },
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "season": "advent",
+    "liturgical_day": "待降節第2週",
+    "prayer_id": "PD-P725",
+    "meditation_id": "MD-0054",
+    "hymn_ids": [
+      "H21-236"
+    ],
+    "youtube": {
+      "title": "主がわたしの手を",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=5239Qa2PrmQ",
+      "theme": "主の導き"
+    }
+  },
+  "2026-12-08": {
+    "date": "2026-12-08",
+    "season": "advent",
+    "liturgical_day": "待降節第2週",
+    "prayer_id": "PD-P1042",
+    "meditation_id": "MD-0028",
+    "hymn_ids": [
+      "H21-240"
+    ],
+    "youtube": {
+      "title": "しあわせなかたマリア",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=k7bJ2qPNqmE",
+      "theme": "マリアの信仰"
+    }
+  },
+  "2026-12-09": {
+    "date": "2026-12-09",
+    "season": "advent",
+    "liturgical_day": "待降節第2週",
+    "prayer_id": "PD-P161",
+    "meditation_id": "MD-0048",
+    "hymn_ids": [
+      "H21-233"
+    ],
+    "youtube": {
+      "title": "神こそ我が岩",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=Vh1XUaCYvmM",
+      "theme": "神への信頼"
+    }
+  },
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "season": "advent",
+    "liturgical_day": "待降節第2週",
+    "prayer_id": "PD-P842",
+    "meditation_id": "MD-0011",
+    "hymn_ids": [
+      "H21-235"
+    ],
+    "youtube": {
+      "title": "疲れし世人よ",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=F9u_xVEOKc0",
+      "theme": "慰め"
+    }
+  },
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "season": "advent",
+    "liturgical_day": "待降節第2週",
+    "prayer_id": "PD-P251",
+    "meditation_id": "MD-0061",
+    "hymn_ids": [
+      "H21-234"
+    ],
+    "youtube": {
+      "title": "平和の祈り",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=BSMkylDrstI",
+      "theme": "平和を願う"
+    }
+  },
+  "2026-12-12": {
+    "date": "2026-12-12",
+    "season": "advent",
+    "liturgical_day": "待降節第2週",
+    "prayer_id": "PD-P522",
+    "meditation_id": "MD-0021",
+    "hymn_ids": [
+      "H21-239"
+    ],
+    "youtube": {
+      "title": "主は我らの太陽",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=4Y3_IW99NR0",
+      "theme": "光・希望"
+    }
+  },
+  "2026-12-13": {
+    "date": "2026-12-13",
+    "season": "advent",
+    "liturgical_day": "待降節第3主日",
+    "prayer_id": "PD-P487-X03",
+    "meditation_id": "MD-0007",
+    "hymn_ids": [
+      "H21-240"
+    ],
+    "youtube": {
+      "title": "喜びは平和のうちに",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=EmstO0CVQis",
+      "theme": "待降節第3主日の喜び"
+    }
+  },
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "season": "advent",
+    "liturgical_day": "待降節第3週",
+    "prayer_id": "PD-P015",
+    "meditation_id": "MD-0080",
+    "hymn_ids": [
+      "H21-231"
+    ],
+    "youtube": {
+      "title": "主よ、人の望みのよろこびよ",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=ro3RQBSkz4o",
+      "theme": "主にある喜び"
+    }
+  },
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "season": "advent",
+    "liturgical_day": "待降節第3週",
+    "prayer_id": "PD-P562",
+    "meditation_id": "MD-0014",
+    "hymn_ids": [
+      "H21-233"
+    ],
+    "youtube": {
+      "title": "詩篇103（Psalm 103）",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=yqaDXLTN2ek",
+      "theme": "慈しみへの賛美"
+    }
+  },
+  "2026-12-16": {
+    "date": "2026-12-16",
+    "season": "advent",
+    "liturgical_day": "待降節第3週",
+    "prayer_id": "PD-P012",
+    "meditation_id": "MD-0030",
+    "hymn_ids": [
+      "H21-235"
+    ],
+    "youtube": {
+      "title": "花も",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=xxHz-CMVkME",
+      "theme": "喜びと賛美"
+    }
+  },
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "season": "advent",
+    "liturgical_day": "待降節第3週",
+    "prayer_id": "PD-P931",
+    "meditation_id": "MD-0023",
+    "hymn_ids": [
+      "H21-239"
+    ],
+    "youtube": {
+      "title": "驚くばかりの（Amazing Grace）",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=2MjZ7DBAgI4",
+      "theme": "恵み"
+    }
+  },
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "season": "advent",
+    "liturgical_day": "待降節第3週",
+    "prayer_id": "PD-P1046",
+    "meditation_id": "MD-0047",
+    "hymn_ids": [
+      "H21-248"
+    ],
+    "youtube": {
+      "title": "恵み（Grace）",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=LGkOW27rSbY",
+      "theme": "神の恵みへの感謝"
+    }
+  },
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "season": "advent",
+    "liturgical_day": "待降節第3週",
+    "prayer_id": "PD-P135",
+    "meditation_id": "MD-0053",
+    "hymn_ids": [
+      "H21-240"
+    ],
+    "youtube": {
+      "title": "Ubi Caritas いつくしみと愛",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=NfE368L5EmU",
+      "theme": "愛"
+    }
+  },
+  "2026-12-20": {
+    "date": "2026-12-20",
+    "season": "advent",
+    "liturgical_day": "待降節第4主日",
+    "prayer_id": "PD-P1047",
+    "meditation_id": "MD-0071",
+    "hymn_ids": [
+      "H21-248"
+    ],
+    "youtube": {
+      "title": "Ave Maria（チマッティ神父作曲）",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=DSNyiBsUALw",
+      "theme": "受胎告知を想起するマリア賛歌"
+    }
+  },
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "season": "advent",
+    "liturgical_day": "待降節第4週",
+    "prayer_id": "PD-P1083",
+    "meditation_id": "MD-0052",
+    "hymn_ids": [
+      "H21-245"
+    ],
+    "youtube": {
+      "title": "尊い子供",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=WVTUsbGURok",
+      "theme": "幼子イエスを迎える"
+    }
+  },
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "season": "advent",
+    "liturgical_day": "待降節第4週",
+    "prayer_id": "PD-P209",
+    "meditation_id": "MD-0049",
+    "hymn_ids": [
+      "H21-246"
+    ],
+    "youtube": {
+      "title": "かいばおけの干し草に",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=wp1EPvXSHQY",
+      "theme": "降誕を待つ"
+    }
+  },
+  "2026-12-23": {
+    "date": "2026-12-23",
+    "season": "advent",
+    "liturgical_day": "待降節第4週",
+    "prayer_id": "PD-P1024",
+    "meditation_id": "MD-0008",
+    "hymn_ids": [
+      "H21-248"
+    ],
+    "youtube": {
+      "title": "世界ではじめのクリスマス",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=pb1ZM2riF_s",
+      "theme": "降誕への期待"
+    }
+  },
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "season": "christmas",
+    "liturgical_day": "降誕前夜",
+    "prayer_id": "PD-P534",
+    "meditation_id": "MD-0004",
+    "hymn_ids": [
+      "H21-264"
+    ],
+    "youtube": {
+      "title": "さやかに星はきらめき（O Holy Night）",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=IMhP0CAa6zQ",
+      "theme": "降誕前夜"
+    }
+  },
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "season": "christmas",
+    "liturgical_day": "降誕日",
+    "prayer_id": "PD-P1037",
+    "meditation_id": "MD-0005",
+    "hymn_ids": [
+      "H21-261"
+    ],
+    "youtube": {
+      "title": "もろびとこぞりて",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=KbnS796fJJo",
+      "theme": "降誕の喜び"
+    }
+  },
+  "2026-12-26": {
+    "date": "2026-12-26",
+    "season": "christmas",
+    "liturgical_day": "降誕節",
+    "prayer_id": "PD-P624",
+    "meditation_id": "MD-0072",
+    "hymn_ids": [
+      "H21-262"
+    ],
+    "youtube": {
+      "title": "飼い葉桶のかたわらで〜ハレルヤ",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=oiR-mtjISJg",
+      "theme": "降誕の黙想"
+    }
+  },
+  "2026-12-27": {
+    "date": "2026-12-27",
+    "season": "christmas",
+    "liturgical_day": "降誕後第1主日",
+    "prayer_id": "PD-P020",
+    "meditation_id": "MD-0010",
+    "hymn_ids": [
+      "H21-263"
+    ],
+    "youtube": {
+      "title": "まぶねの中に",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=gb5X1GGRSTc",
+      "theme": "降誕節"
+    }
+  },
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "season": "christmas",
+    "liturgical_day": "降誕節",
+    "prayer_id": "PD-P052",
+    "meditation_id": "MD-0020",
+    "hymn_ids": [
+      "H21-267"
+    ],
+    "youtube": {
+      "title": "君は愛されるため生まれた",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=8GAeH4XFXGc",
+      "theme": "一人ひとりへの愛"
+    }
+  },
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "season": "christmas",
+    "liturgical_day": "降誕節",
+    "prayer_id": "PD-P1029",
+    "meditation_id": "MD-0041",
+    "hymn_ids": [
+      "H21-258"
+    ],
+    "youtube": {
+      "title": "あなたは来られた",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=jEY8lLQ4YHQ",
+      "theme": "神が共におられる"
+    }
+  },
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "season": "christmas",
+    "liturgical_day": "降誕節",
+    "prayer_id": "PD-P051",
+    "meditation_id": "MD-0012",
+    "hymn_ids": [
+      "H21-259"
+    ],
+    "youtube": {
+      "title": "感謝します",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=TOLlLrUtsws",
+      "theme": "一年の感謝"
+    }
+  },
+  "2026-12-31": {
+    "date": "2026-12-31",
+    "season": "christmas",
+    "liturgical_day": "降誕節",
+    "prayer_id": "PD-P933",
+    "meditation_id": "MD-0083",
+    "hymn_ids": [
+      "H21-265"
+    ],
+    "youtube": {
+      "title": "善き力にわれ囲まれ",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=6HYgbopV7LA",
+      "theme": "年末の信頼"
+    }
+  },
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "season": "christmas",
+    "liturgical_day": "新年・イエスの命名",
+    "prayer_id": "PD-P1111",
+    "meditation_id": "MD-0009",
+    "hymn_ids": [
+      "H21-261"
+    ],
+    "youtube": {
+      "title": "God Bless You",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=5czeDQSBt94",
+      "theme": "新年の祝福"
+    }
+  },
+  "2027-01-02": {
+    "date": "2027-01-02",
+    "season": "christmas",
+    "liturgical_day": "降誕節",
+    "prayer_id": "PD-P581",
+    "meditation_id": "MD-0025",
+    "hymn_ids": [
+      "H21-255"
+    ],
+    "youtube": {
+      "title": "神の御子にます",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=WfUsd9SMBFE",
+      "theme": "キリストへの信仰"
+    }
+  },
+  "2027-01-03": {
+    "date": "2027-01-03",
+    "season": "christmas",
+    "liturgical_day": "降誕後第2主日",
+    "prayer_id": "PD-P1117",
+    "meditation_id": "MD-0027",
+    "hymn_ids": [
+      "H21-257"
+    ],
+    "youtube": {
+      "title": "ついて行く",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=tHB9e5hJsGA",
+      "theme": "新しい歩み"
+    }
+  },
+  "2027-01-04": {
+    "date": "2027-01-04",
+    "season": "christmas",
+    "liturgical_day": "降誕節",
+    "prayer_id": "PD-P596",
+    "meditation_id": "MD-0018",
+    "hymn_ids": [
+      "H21-275"
+    ],
+    "youtube": {
+      "title": "光の道へ",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=1s7S-TDsivk",
+      "theme": "神の光"
+    }
+  },
+  "2027-01-05": {
+    "date": "2027-01-05",
+    "season": "christmas",
+    "liturgical_day": "降誕節",
+    "prayer_id": "PD-P1040",
+    "meditation_id": "MD-0075",
+    "hymn_ids": [
+      "H21-278"
+    ],
+    "youtube": {
+      "title": "Noel",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=uOCAlzunmWQ",
+      "theme": "降誕の喜び"
+    }
+  },
+  "2027-01-06": {
+    "date": "2027-01-06",
+    "season": "epiphany",
+    "liturgical_day": "公現日",
+    "prayer_id": "PD-P378",
+    "meditation_id": "MD-0001",
+    "hymn_ids": [
+      "H21-275"
+    ],
+    "youtube": {
+      "title": "We Three Kings of Orient Are & O Little Town of Bethlehem（ギター演奏）",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=ShuxkmZ4eaw",
+      "theme": "公現日・東方の博士"
+    }
+  }
+}

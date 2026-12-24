@@ -1,0 +1,38 @@
+"""Validate published data. No network, no external master file required."""
+import json, pathlib, datetime,re,sys
+root=pathlib.Path(__file__).resolve().parents[1]/'data'
+def load(p):return json.loads((root/p).read_text(encoding='utf-8'))
+def check(cond,msg):
+ if not cond: raise ValueError(msg)
+manifest=load('manifest.json');pr,md,au,hy,co=[load(f+'.json') for f in ('prayers','meditations','authors','hymns','liturgical_colors')]
+aliases={'ジョゼフィン・バトラー':'ジョセフィン・バトラー','フランシス・リドリー・ハヴァーガル':'フランシス・リドリー・ハヴァガル','ヒルデガルト・フォン・ビンゲン':'ビンゲンのヒルデガルト','リジューのテレーズ':'リジュのテレーズ'}
+def canonical(a):return aliases.get(a,a)
+for table,category in [(pr,'prayer'),(md,'meditation')]:
+ for key,row in table.items():
+  check(row['id']==key and row['category']==category and all(row.get(x) for x in ('body','book','author')),'本文・書名・著者不足 '+key)
+  check(row['author'] in au,'著者未登録 '+key)
+seen=set();pused=set();mused=set();videos=set()
+for y in manifest['years']:
+ sched=load(y['schedule']);rd=load(y['readings'])
+ start=datetime.date.fromisoformat(y['start']);end=datetime.date.fromisoformat(y['end']); expected={(start+datetime.timedelta(days=n)).isoformat() for n in range((end-start).days+1)}
+ check(set(sched)==set(rd)==expected,'日付範囲不一致 '+y['id'])
+ for date,d in sched.items():
+  check(date not in seen,'年度間日付重複 '+date);seen.add(date)
+  check(d['date']==date and d['season'] in co and d['liturgical_day'],'教会暦不整合 '+date)
+  p,m=d['prayer_id'],d['meditation_id'];check(p in pr and m in md,'祈り・黙想参照不正 '+date)
+  check(canonical(pr[p]['author'])!=canonical(md[m]['author']),'同日著者重複 '+date)
+  check(p not in pused and m not in mused,'文章の重複割り当て '+date);pused.add(p);mused.add(m)
+  check(d['hymn_ids'] and all(h in hy for h in d['hymn_ids']),'賛美参照不正 '+date)
+  if d.get('youtube'):
+   v=d['youtube'];check(all(v.get(x) for x in ('title','channel','url','theme')) and re.fullmatch(r'https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}',v['url']),'YouTubeデータ不正 '+date)
+   check(v['url'] not in videos,'YouTube動画重複 '+date);videos.add(v['url'])
+  check(rd[date] and all(g['passages'] for g in rd[date]),'聖書箇所なし '+date)
+  for g in rd[date]:
+   for options in g['passages']:
+    check(options and all(x.get('label') and x.get('reference') and re.fullmatch(r'https://www\.bible\.com/ja/bible/1819/[A-Z0-9]+\.\d+',x['url']) for x in options),'聖書リンク不正 '+date)
+for h in hy.values():
+ check(h['url'].startswith('https://ecclesia-sys-jp.github.io/Hymns/'),'ポケット奏楽リンク不正')
+ if h.get('youtube_url'):check(re.match(r'https://(www\.youtube\.com/|youtu\.be/)',h['youtube_url']),'YouTube URL不正')
+print(f'OK: {len(seen)}日・祈り{len(pused)}編・黙想{len(mused)}編・賛美{len(hy)}曲・著者{len(au)}名')
+
+print(f'OK: YouTube {len(videos)}動画')

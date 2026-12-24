@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="教会暦に沿って、まいにちの聖書・賛美・祈りと女性信仰者の黙想を。"><meta name="theme-color" content="#f0edf7">
+<title>ポケットデボーション｜まいにちの聖書・賛美・祈り</title>
+<link rel="canonical" href="https://ecclesia-sys-jp.github.io/PocketDevotion/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ポケットデボーション｜まいにちの聖書・賛美・祈り">
+<meta property="og:description" content="教会暦に沿って、まいにちの聖書・賛美・祈りと女性信仰者の黙想を。">
+<meta property="og:url" content="https://ecclesia-sys-jp.github.io/PocketDevotion/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#daily">今日のデボーションへ</a>
+<header class="masthead"><div class="brandmark" aria-hidden="true">✦</div><h1>ポケットデボーション</h1><p>まいにちの聖書・賛美・祈り</p></header>
+<main id="daily" class="wrap">
+<section class="datepanel" aria-label="日付">
+<div id="season" class="season">読み込み中</div>
+<h2 id="dateHeading">今日のデボーション</h2>
+<div class="nav"><button id="prev" type="button" aria-label="前の日">‹</button><input type="date" id="choose" aria-label="日付を選ぶ"><button id="next" type="button" aria-label="次の日">›</button><button id="today" type="button" class="today">今日</button></div>
+<p id="coverage" class="small"></p></section>
+<div id="status" role="status" aria-live="polite"></div>
+<div id="content" hidden>
+<section class="entry" aria-labelledby="bible-title"><h2 id="bible-title"><span aria-hidden="true">▤</span> 聖書</h2><div id="readings"></div><p class="hint">RCLの節番号で表示しています。新共同訳では節番号が異なる場合があります。聖書は別タブで開きます。</p></section>
+<section class="entry" aria-labelledby="hymn-title"><h2 id="hymn-title"><span aria-hidden="true">♫</span> 賛美</h2><div id="hymns"></div></section>
+<section class="entry" aria-labelledby="prayer-title"><h2 id="prayer-title"><span aria-hidden="true">♡</span> 祈り</h2><div id="prayer"></div></section>
+<details class="entry meditation" id="meditationPanel"><summary><span class="sumtitle"><span aria-hidden="true">❧</span> 黙想</span><span class="hint">もう少し深く味わう</span></summary><div id="meditation"></div></details>
+</div>
+<section id="unavailable" class="entry" hidden><h2>この日の日課は準備中です</h2><p>公開されている日付のデボーションをお読みいただけます。</p><button id="availableDate" type="button">公開済みの最新日へ</button></section>
+<footer><nav class="footerlinks"><button id="aboutBtn" type="button">このサイトについて</button><button id="authorsBtn" type="button">著者一覧</button></nav><p class="copyright">Revised Common Lectionary, Copyright (c) 1992 Consultation on Common Texts. <a href="https://www.commontexts.org/" target="_blank" rel="noopener noreferrer">www.commontexts.org</a>. Used by permission.<br>Revised Common Lectionary Daily Readings, Copyright (c) 2005 Consultation on Common Texts. <a href="https://www.commontexts.org/" target="_blank" rel="noopener noreferrer">www.commontexts.org</a>. Used by permission.</p></footer>
+</main>
+<dialog id="info"><button id="closeInfo" class="close" type="button" aria-label="閉じる">×</button><div id="infoBody"></div></dialog>
+<script src="app.js" defer></script>
+</body></html>

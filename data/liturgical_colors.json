@@ -1,0 +1,52 @@
+{
+  "advent": {
+    "bg": "#f0edf7",
+    "fg": "#665184",
+    "line": "#d9cfe9"
+  },
+  "christmas": {
+    "bg": "#ffffff",
+    "fg": "#795f31",
+    "line": "#e9dfc5"
+  },
+  "epiphany": {
+    "bg": "#fffdf4",
+    "fg": "#795f31",
+    "line": "#e9dfc5"
+  },
+  "ordinary": {
+    "bg": "#edf3eb",
+    "fg": "#486345",
+    "line": "#d5e1cf"
+  },
+  "lent": {
+    "bg": "#eee8f1",
+    "fg": "#735371",
+    "line": "#dacfe1"
+  },
+  "good_friday": {
+    "bg": "#eeebea",
+    "fg": "#654848",
+    "line": "#d9cdcb"
+  },
+  "easter": {
+    "bg": "#fffcf3",
+    "fg": "#795f31",
+    "line": "#e8dfc5"
+  },
+  "pentecost": {
+    "bg": "#f8e8e5",
+    "fg": "#963f3c",
+    "line": "#eacac5"
+  },
+  "trinity": {
+    "bg": "#ffffff",
+    "fg": "#795f31",
+    "line": "#e9dfc5"
+  },
+  "christ_king": {
+    "bg": "#fffcf3",
+    "fg": "#795f31",
+    "line": "#e8dfc5"
+  }
+}
