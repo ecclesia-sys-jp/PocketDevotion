@@ -1415,7 +1415,13 @@
     "meditation_id": "MD-0559",
     "hymn_ids": [
       "H21-023"
-    ]
+    ],
+    "youtube": {
+      "title": "十字架のかげに（聖歌396番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=eCPPPo7G8as",
+      "theme": "四旬節・十字架のもとで見いだす慰め"
+    }
   },
   "2027-02-26": {
     "date": "2027-02-26",

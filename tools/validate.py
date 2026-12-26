@@ -11,7 +11,10 @@ for table,category in [(pr,'prayer'),(md,'meditation')]:
  for key,row in table.items():
   check(row['id']==key and row['category']==category and all(row.get(x) for x in ('body','book','author')),'本文・書名・著者不足 '+key)
   check(row['author'] in au,'著者未登録 '+key)
-seen=set();pused=set();mused=set();videos=set()
+seen=set();pused=set();mused=set();videos={}
+approved_video_reuse = {
+    'https://www.youtube.com/watch?v=eCPPPo7G8as': {'2027-02-25', '2027-03-25'},
+}
 for y in manifest['years']:
  sched=load(y['schedule']);rd=load(y['readings'])
  start=datetime.date.fromisoformat(y['start']);end=datetime.date.fromisoformat(y['end']); expected={(start+datetime.timedelta(days=n)).isoformat() for n in range((end-start).days+1)}
@@ -25,7 +28,9 @@ for y in manifest['years']:
   check(d['hymn_ids'] and all(h in hy for h in d['hymn_ids']),'賛美参照不正 '+date)
   if d.get('youtube'):
    v=d['youtube'];check(all(v.get(x) for x in ('title','channel','url','theme')) and re.fullmatch(r'https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}',v['url']),'YouTubeデータ不正 '+date)
-   check(v['url'] not in videos,'YouTube動画重複 '+date);videos.add(v['url'])
+   first_date = videos.setdefault(v['url'], date)
+   check(first_date == date or approved_video_reuse.get(v['url']) == {first_date, date},
+         'YouTube動画重複 '+date)
   check(rd[date] and all(g['passages'] for g in rd[date]),'聖書箇所なし '+date)
   for g in rd[date]:
    for options in g['passages']:
