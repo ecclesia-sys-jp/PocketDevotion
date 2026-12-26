@@ -1949,7 +1949,13 @@
     "meditation_id": "MD-0607r2",
     "hymn_ids": [
       "H21-325"
-    ]
+    ],
+    "youtube": {
+      "title": "勝利者",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=I4HvulruNHc",
+      "theme": "復活節・勝利された主と共に前へ進む"
+    }
   },
   "2027-04-03": {
     "date": "2027-04-03",
@@ -1959,7 +1965,13 @@
     "meditation_id": "MD-0683r2",
     "hymn_ids": [
       "H21-324"
-    ]
+    ],
+    "youtube": {
+      "title": "風が吹く（詩編104:30,31）",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=klCS0G2YzTw",
+      "theme": "復活節・いのちを新たにする神の息吹"
+    }
   },
   "2027-04-04": {
     "date": "2027-04-04",
@@ -1971,10 +1983,10 @@
       "H21-327"
     ],
     "youtube": {
-      "title": "詩篇103 (LIVE AT EMPOWER JAPAN)",
+      "title": "Jesus is Alive! ジーザス イズ アライブ！",
       "channel": "Ruah Worship",
-      "url": "https://www.youtube.com/watch?v=Hm2lckAbctA",
-      "theme": "復活節第2主日・赦しと新しいいのち"
+      "url": "https://www.youtube.com/watch?v=vE9zug0ML-0",
+      "theme": "復活節第2主日・主イエスは生きておられる"
     }
   },
   "2027-04-05": {
@@ -1985,7 +1997,13 @@
     "meditation_id": "MD-0527",
     "hymn_ids": [
       "H21-317"
-    ]
+    ],
+    "youtube": {
+      "title": "アライブ",
+      "channel": "Hillsong 日本語",
+      "url": "https://www.youtube.com/watch?v=zQ66OrLWYiE",
+      "theme": "復活節・新しい命に生きる喜び"
+    }
   },
   "2027-04-06": {
     "date": "2027-04-06",
@@ -1995,7 +2013,13 @@
     "meditation_id": "MD-0237",
     "hymn_ids": [
       "H21-329"
-    ]
+    ],
+    "youtube": {
+      "title": "Glory Hallelujah（グローリー・ハレルヤ）",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=UtqGmW6x-g0",
+      "theme": "復活節・喜びのハレルヤを歌う"
+    }
   },
   "2027-04-07": {
     "date": "2027-04-07",
@@ -2005,7 +2029,13 @@
     "meditation_id": "MD-0339",
     "hymn_ids": [
       "H21-328"
-    ]
+    ],
+    "youtube": {
+      "title": "いのちの木",
+      "channel": "Eikou No Sanbi",
+      "url": "https://www.youtube.com/watch?v=etqLrZLdkGw",
+      "theme": "復活節・十字架の血と新しいいのち"
+    }
   },
   "2027-04-08": {
     "date": "2027-04-08",
@@ -2041,7 +2071,13 @@
     "meditation_id": "MD-0776r2",
     "hymn_ids": [
       "H21-322"
-    ]
+    ],
+    "youtube": {
+      "title": "典礼聖歌607番 ミサ曲A 栄光の賛歌（グロリア）",
+      "channel": "カトリック六甲教会音楽チーム",
+      "url": "https://www.youtube.com/watch?v=GEX-xIAFgLo",
+      "theme": "復活節・いと高きところに神に栄光"
+    }
   },
   "2027-04-11": {
     "date": "2027-04-11",
@@ -2051,7 +2087,13 @@
     "meditation_id": "MD-0685r2",
     "hymn_ids": [
       "H21-320"
-    ]
+    ],
+    "youtube": {
+      "title": "Rise & Go (LIVE AT EMPOWER JAPAN)",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=q-Qg5vK-mBo",
+      "theme": "復活節第3主日・復活の力によって立ち上がる"
+    }
   },
   "2027-04-12": {
     "date": "2027-04-12",
@@ -2071,7 +2113,13 @@
     "meditation_id": "MD-0350",
     "hymn_ids": [
       "H21-333"
-    ]
+    ],
+    "youtube": {
+      "title": "典礼聖歌204番 ミサ曲1 栄光の賛歌",
+      "channel": "カトリック六甲教会音楽チーム",
+      "url": "https://www.youtube.com/watch?v=u7r6SaPSrRU",
+      "theme": "復活節・主をたたえる栄光の賛歌"
+    }
   },
   "2027-04-14": {
     "date": "2027-04-14",
@@ -2091,7 +2139,13 @@
     "meditation_id": "MD-0718r2",
     "hymn_ids": [
       "H21-571"
-    ]
+    ],
+    "youtube": {
+      "title": "わたしのように（聖歌656番）",
+      "channel": "Rejoice リジョイス",
+      "url": "https://www.youtube.com/watch?v=dxijBQvjC5I",
+      "theme": "復活節・小さな者からの感謝と賛美"
+    }
   },
   "2027-04-16": {
     "date": "2027-04-16",
@@ -2101,7 +2155,13 @@
     "meditation_id": "MD-0546",
     "hymn_ids": [
       "H21-573"
-    ]
+    ],
+    "youtube": {
+      "title": "恵みの高きね（聖歌589番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=rWbAs0vBxHA",
+      "theme": "復活節・神の恵みによる歩み"
+    }
   },
   "2027-04-17": {
     "date": "2027-04-17",
@@ -2111,7 +2171,13 @@
     "meditation_id": "MD-0285",
     "hymn_ids": [
       "H21-574"
-    ]
+    ],
+    "youtube": {
+      "title": "恵みの泉よ（Come Thou Fount）",
+      "channel": "4.5Music",
+      "url": "https://www.youtube.com/watch?v=guQgKDBTK2Y",
+      "theme": "復活節・恵みの泉なる主への賛美"
+    }
   },
   "2027-04-18": {
     "date": "2027-04-18",
@@ -2121,7 +2187,13 @@
     "meditation_id": "MD-0195",
     "hymn_ids": [
       "H21-337"
-    ]
+    ],
+    "youtube": {
+      "title": "いのち",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=WUvfe4mHta4",
+      "theme": "復活節第4主日・かけがえのない命の祝福"
+    }
   },
   "2027-04-19": {
     "date": "2027-04-19",
@@ -2131,7 +2203,13 @@
     "meditation_id": "MD-0745r2",
     "hymn_ids": [
       "H21-569"
-    ]
+    ],
+    "youtube": {
+      "title": "花も",
+      "channel": "ワーシップルームWorshipRoom",
+      "url": "https://www.youtube.com/watch?v=HNinJx29zlY",
+      "theme": "復活節・花も雲も主をほめたたえる"
+    }
   },
   "2027-04-20": {
     "date": "2027-04-20",
@@ -2141,7 +2219,13 @@
     "meditation_id": "MD-0521",
     "hymn_ids": [
       "H21-572"
-    ]
+    ],
+    "youtube": {
+      "title": "復活日の賛美 讃美歌21 572番 主をあがめよ",
+      "channel": "青山学院大学聖歌隊",
+      "url": "https://www.youtube.com/watch?v=wsKlcuafSK8",
+      "theme": "復活節・キリストの復活を祝う"
+    }
   },
   "2027-04-21": {
     "date": "2027-04-21",
@@ -2151,7 +2235,13 @@
     "meditation_id": "MD-0666r2",
     "hymn_ids": [
       "H21-570"
-    ]
+    ],
+    "youtube": {
+      "title": "イエスが共にいる",
+      "channel": "4.5Music",
+      "url": "https://www.youtube.com/watch?v=i_9HXoJbAe0",
+      "theme": "復活節・共におられる主への信頼"
+    }
   },
   "2027-04-22": {
     "date": "2027-04-22",
@@ -2161,7 +2251,13 @@
     "meditation_id": "MD-0256",
     "hymn_ids": [
       "H21-321"
-    ]
+    ],
+    "youtube": {
+      "title": "Ubi caritas",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=Zi8HBD1hgTs",
+      "theme": "復活節・愛と交わり"
+    }
   },
   "2027-04-23": {
     "date": "2027-04-23",
@@ -2171,7 +2267,13 @@
     "meditation_id": "MD-0384",
     "hymn_ids": [
       "H21-323"
-    ]
+    ],
+    "youtube": {
+      "title": "Mighty Name of Jesus（力強いイエスの御名）",
+      "channel": "Lauren Horii",
+      "url": "https://www.youtube.com/watch?v=ZkwGIOHG9ZU",
+      "theme": "復活節・勝利の御名への信頼"
+    }
   },
   "2027-04-24": {
     "date": "2027-04-24",
@@ -2181,7 +2283,13 @@
     "meditation_id": "MD-0363",
     "hymn_ids": [
       "H21-317"
-    ]
+    ],
+    "youtube": {
+      "title": "驚くばかりの（聖歌229番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=BkDyFcKNHYc",
+      "theme": "復活節・救いと恵みへの驚き"
+    }
   },
   "2027-04-25": {
     "date": "2027-04-25",
@@ -2191,7 +2299,13 @@
     "meditation_id": "MD-0757r2",
     "hymn_ids": [
       "H21-329"
-    ]
+    ],
+    "youtube": {
+      "title": "典礼聖歌18番 いのちあるすべてのものに",
+      "channel": "カトリック六甲教会音楽チーム",
+      "url": "https://www.youtube.com/watch?v=HONQpVcGxzg",
+      "theme": "復活節第5主日・被造物全体の賛美"
+    }
   },
   "2027-04-26": {
     "date": "2027-04-26",
@@ -2201,7 +2315,13 @@
     "meditation_id": "MD-0341",
     "hymn_ids": [
       "H21-322"
-    ]
+    ],
+    "youtube": {
+      "title": "満たしてくださる方 x なんと素晴らしい",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=JS2PMHtchE8",
+      "theme": "復活節・心を満たす主への賛美"
+    }
   },
   "2027-04-27": {
     "date": "2027-04-27",
@@ -2211,7 +2331,13 @@
     "meditation_id": "MD-0383",
     "hymn_ids": [
       "H21-327"
-    ]
+    ],
+    "youtube": {
+      "title": "我らは世の光",
+      "channel": "Eikou No Sanbi",
+      "url": "https://www.youtube.com/watch?v=tPx5-i_KdVY",
+      "theme": "復活節・世の光として歩む"
+    }
   },
   "2027-04-28": {
     "date": "2027-04-28",
@@ -2221,7 +2347,13 @@
     "meditation_id": "MD-0468",
     "hymn_ids": [
       "H21-324"
-    ]
+    ],
+    "youtube": {
+      "title": "私も（千億回でも）",
+      "channel": "Hillsong 日本語",
+      "url": "https://www.youtube.com/watch?v=VVE3y0FY9ew",
+      "theme": "復活節・創造と救いへの応答"
+    }
   },
   "2027-04-29": {
     "date": "2027-04-29",
