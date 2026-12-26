@@ -56,8 +56,15 @@ const context = {
   assert.equal($('season').textContent, '降誕前夜');
   $('next').onclick();
   assert.equal($('season').textContent, '降誕日');
+  $('aboutBtn').onclick();
+  assert.ok($('info').open);
+  assert.equal($('aboutExtras').hidden, false);
+  await $('devotionCopyUrl').onclick();
+  assert.equal(copiedUrl,'https://ecclesia-sys-jp.github.io/PocketDevotion/?date=2026-12-25');
+  $('closeInfo').onclick();
   $('authorsBtn').onclick();
   assert.ok($('info').open);
+  assert.equal($('aboutExtras').hidden, true);
   $('closeInfo').onclick();
   assert.ok(!$('info').open);
 
