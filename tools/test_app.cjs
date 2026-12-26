@@ -35,7 +35,9 @@ const document = {
 };
 const location = { href: 'https://test.example/?date=2026-12-24' };
 const history = { pushState(_state, _unused, url) { location.href = url.href; } };
+let copiedUrl;
 const context = {
+  navigator: {clipboard:{writeText: async url=>{copiedUrl=url;}}},
   document, window: { addEventListener() {} }, location, history, URL, URLSearchParams, Intl, Date, console,
   fetch: async (url) => ({ ok: true, json: async () => read(url.replace(/^data\//, '')) })
 };
@@ -63,6 +65,9 @@ const context = {
   assert.equal($('prev').disabled, true);
   for (const day of dates) {
     assert.equal($('choose').value, day);
+    const expectedShare='https://ecclesia-sys-jp.github.io/PocketDevotion/?date='+day;
+    assert.equal(new URL($('devotionLineShare').href).searchParams.get('url'),expectedShare,day);
+    assert.equal(new URL($('devotionXShare').href).searchParams.get('url'),expectedShare,day);
     assert.equal($('content').hidden, false);
     assert.ok($('prayer').children[0].textContent.length, day);
     assert.ok($('meditation').children[0].textContent.length, day);
@@ -92,6 +97,9 @@ const context = {
   visit('2027-11-28');
   assert.equal($('content').hidden, true);
   assert.equal($('unavailable').hidden, false);
+  assert.equal(new URL($('devotionLineShare').href).searchParams.get('url'),'https://ecclesia-sys-jp.github.io/PocketDevotion/');
+  await $('devotionCopyUrl').onclick();
+  assert.equal(copiedUrl,'https://ecclesia-sys-jp.github.io/PocketDevotion/');
   $('availableDate').onclick();
   assert.equal($('choose').value, year.end);
   assert.equal($('content').hidden, false);
