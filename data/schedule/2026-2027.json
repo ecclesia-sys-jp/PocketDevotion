@@ -631,7 +631,13 @@
     "meditation_id": "MD-0208",
     "hymn_ids": [
       "H21-279"
-    ]
+    ],
+    "youtube": {
+      "title": "カトリック聖歌集102番 やみじになやめる",
+      "channel": "カトリック六甲教会音楽チーム",
+      "url": "https://www.youtube.com/watch?v=szy4T6WVB1k",
+      "theme": "闇を照らす救いの光（公現後）"
+    }
   },
   "2027-01-08": {
     "date": "2027-01-08",
@@ -641,7 +647,13 @@
     "meditation_id": "MD-0290",
     "hymn_ids": [
       "H21-274"
-    ]
+    ],
+    "youtube": {
+      "title": "栄光と賛美を（新生讃美歌21番）",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=c-KyrOTN5vg",
+      "theme": "顕現された主への賛美"
+    }
   },
   "2027-01-09": {
     "date": "2027-01-09",
@@ -651,7 +663,13 @@
     "meditation_id": "MD-0255",
     "hymn_ids": [
       "H21-277"
-    ]
+    ],
+    "youtube": {
+      "title": "主こそわが光",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=t29oL7sOWPI",
+      "theme": "世の光であるキリスト"
+    }
   },
   "2027-01-10": {
     "date": "2027-01-10",
@@ -661,7 +679,13 @@
     "meditation_id": "MD-0529",
     "hymn_ids": [
       "H21-066"
-    ]
+    ],
+    "youtube": {
+      "title": "あなたが言う通り（Who You Say I Am）",
+      "channel": "Hillsong 日本語",
+      "url": "https://www.youtube.com/watch?v=MC2Jpprv3Ic",
+      "theme": "主の洗礼日・神の子としての歩み"
+    }
   },
   "2027-01-11": {
     "date": "2027-01-11",
@@ -671,7 +695,13 @@
     "meditation_id": "MD-0284",
     "hymn_ids": [
       "H21-400"
-    ]
+    ],
+    "youtube": {
+      "title": "歌いつつ歩まん（聖歌498番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=VFp_wm8JihU",
+      "theme": "新しい一歩と主への従順"
+    }
   },
   "2027-01-12": {
     "date": "2027-01-12",
@@ -681,7 +711,13 @@
     "meditation_id": "MD-0239",
     "hymn_ids": [
       "H21-430"
-    ]
+    ],
+    "youtube": {
+      "title": "10000 Reasons（主をたたえよ）",
+      "channel": "Lauren Horii",
+      "url": "https://www.youtube.com/watch?v=EK73lRKSdKQ",
+      "theme": "日々の感謝と礼拝"
+    }
   },
   "2027-01-13": {
     "date": "2027-01-13",
@@ -691,7 +727,13 @@
     "meditation_id": "MD-0238",
     "hymn_ids": [
       "H21-408"
-    ]
+    ],
+    "youtube": {
+      "title": "詩篇23篇",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=oZBws6L2eoc",
+      "theme": "良き羊飼いの導き"
+    }
   },
   "2027-01-14": {
     "date": "2027-01-14",
@@ -701,7 +743,13 @@
     "meditation_id": "MD-0860r2",
     "hymn_ids": [
       "H21-435"
-    ]
+    ],
+    "youtube": {
+      "title": "強くあれ 雄々しくあれ",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=s-E72pSv_VQ",
+      "theme": "主の約束への信頼と励まし"
+    }
   },
   "2027-01-15": {
     "date": "2027-01-15",
@@ -711,7 +759,13 @@
     "meditation_id": "MD-0818r2",
     "hymn_ids": [
       "H21-402"
-    ]
+    ],
+    "youtube": {
+      "title": "息するように（As if breathing）",
+      "channel": "Rejoice リジョイス",
+      "url": "https://www.youtube.com/watch?v=XpHjMtcCpoE",
+      "theme": "日常の中の祈りと賛美"
+    }
   },
   "2027-01-16": {
     "date": "2027-01-16",
@@ -721,7 +775,13 @@
     "meditation_id": "MD-0884r2",
     "hymn_ids": [
       "H21-438"
-    ]
+    ],
+    "youtube": {
+      "title": "我に来よとイェス君は",
+      "channel": "広島三育学院高校聖歌隊公式",
+      "url": "https://www.youtube.com/watch?v=91Zvj43EZuU",
+      "theme": "主の招きと慰め"
+    }
   },
   "2027-01-17": {
     "date": "2027-01-17",
@@ -731,7 +791,13 @@
     "meditation_id": "MD-0652r2",
     "hymn_ids": [
       "H21-434"
-    ]
+    ],
+    "youtube": {
+      "title": "わたしをお使いください",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=k0_0JTO_tE4",
+      "theme": "公現後第2主日・召命と奉仕"
+    }
   },
   "2027-01-18": {
     "date": "2027-01-18",
@@ -741,7 +807,13 @@
     "meditation_id": "MD-0726r2",
     "hymn_ids": [
       "H21-431"
-    ]
+    ],
+    "youtube": {
+      "title": "Way Maker（日本語）",
+      "channel": "ワーシップルームWorshipRoom",
+      "url": "https://www.youtube.com/watch?v=Hq3Yo0_usfs",
+      "theme": "道を開く神への信頼"
+    }
   },
   "2027-01-19": {
     "date": "2027-01-19",
@@ -751,7 +823,13 @@
     "meditation_id": "MD-0306",
     "hymn_ids": [
       "H21-432"
-    ]
+    ],
+    "youtube": {
+      "title": "今日まで守られ（聖歌292番）",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=QLQ_rllmylw",
+      "theme": "神の恵みと守り"
+    }
   },
   "2027-01-20": {
     "date": "2027-01-20",
@@ -761,7 +839,13 @@
     "meditation_id": "MD-0332",
     "hymn_ids": [
       "H21-433"
-    ]
+    ],
+    "youtube": {
+      "title": "あしあと",
+      "channel": "クロサワ•リン Lynn Kurosawa",
+      "url": "https://www.youtube.com/watch?v=CCiGggXQIRk",
+      "theme": "苦難のときに共におられる主"
+    }
   },
   "2027-01-21": {
     "date": "2027-01-21",
@@ -771,7 +855,13 @@
     "meditation_id": "MD-0641r2",
     "hymn_ids": [
       "H21-436"
-    ]
+    ],
+    "youtube": {
+      "title": "カトリック典礼聖歌集308番 きかせてください",
+      "channel": "カトリック六甲教会音楽チーム",
+      "url": "https://www.youtube.com/watch?v=is_aqXOwJeU",
+      "theme": "み言葉に耳を傾ける"
+    }
   },
   "2027-01-22": {
     "date": "2027-01-22",
@@ -781,7 +871,13 @@
     "meditation_id": "MD-0699r2",
     "hymn_ids": [
       "H21-406"
-    ]
+    ],
+    "youtube": {
+      "title": "大いなる方に（Give Thanks）",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=NO-udR8H8vw",
+      "theme": "感謝と信頼"
+    }
   },
   "2027-01-23": {
     "date": "2027-01-23",
@@ -791,7 +887,13 @@
     "meditation_id": "MD-0797r2",
     "hymn_ids": [
       "H21-404"
-    ]
+    ],
+    "youtube": {
+      "title": "人生の海の嵐に（聖歌472番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=nKaZskw8LmE",
+      "theme": "嵐の中の平安と守り"
+    }
   },
   "2027-01-24": {
     "date": "2027-01-24",
@@ -801,7 +903,13 @@
     "meditation_id": "MD-0701r2",
     "hymn_ids": [
       "H21-401"
-    ]
+    ],
+    "youtube": {
+      "title": "Oceans（オーシャンズ）",
+      "channel": "Lauren Horii",
+      "url": "https://www.youtube.com/watch?v=kdLlMqu8nhw",
+      "theme": "公現後第3主日・主の招きに応える信仰"
+    }
   },
   "2027-01-25": {
     "date": "2027-01-25",
@@ -811,7 +919,13 @@
     "meditation_id": "MD-0588r2",
     "hymn_ids": [
       "H21-403"
-    ]
+    ],
+    "youtube": {
+      "title": "ごらんよ空の鳥",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=WuJUDipTFfM",
+      "theme": "神の摂理へのゆだね"
+    }
   },
   "2027-01-26": {
     "date": "2027-01-26",
@@ -821,7 +935,13 @@
     "meditation_id": "MD-0150",
     "hymn_ids": [
       "H21-400"
-    ]
+    ],
+    "youtube": {
+      "title": "走り続ける（Keep running）",
+      "channel": "Rejoice リジョイス",
+      "url": "https://www.youtube.com/watch?v=118f1WsuK5U",
+      "theme": "信仰のレースを歩み続ける"
+    }
   },
   "2027-01-27": {
     "date": "2027-01-27",
@@ -831,7 +951,13 @@
     "meditation_id": "MD-0172",
     "hymn_ids": [
       "H21-435"
-    ]
+    ],
+    "youtube": {
+      "title": "すばらしい恵み",
+      "channel": "モリユリちゃんねる",
+      "url": "https://www.youtube.com/watch?v=wW0LLmKI4IE",
+      "theme": "神の恵みへの感謝"
+    }
   },
   "2027-01-28": {
     "date": "2027-01-28",
@@ -841,7 +967,13 @@
     "meditation_id": "MD-0704r2",
     "hymn_ids": [
       "H21-529"
-    ]
+    ],
+    "youtube": {
+      "title": "Give Me Jesus / イエスと共に私は生きる",
+      "channel": "4.5Music",
+      "url": "https://www.youtube.com/watch?v=4Utvym4e4_g",
+      "theme": "キリストと共に生きる"
+    }
   },
   "2027-01-29": {
     "date": "2027-01-29",
@@ -851,7 +983,13 @@
     "meditation_id": "MD-0294",
     "hymn_ids": [
       "H21-525"
-    ]
+    ],
+    "youtube": {
+      "title": "悩む世人のために（聖歌530番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=clr9jKCeavs",
+      "theme": "隣人への愛と執り成し"
+    }
   },
   "2027-01-30": {
     "date": "2027-01-30",
@@ -861,7 +999,13 @@
     "meditation_id": "MD-0759r2",
     "hymn_ids": [
       "H21-531"
-    ]
+    ],
+    "youtube": {
+      "title": "主よわたしが悩むとき（典礼聖歌395番）",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=4pCEDghNQzs",
+      "theme": "弱さの中で主を呼び求める"
+    }
   },
   "2027-01-31": {
     "date": "2027-01-31",
@@ -871,7 +1015,13 @@
     "meditation_id": "MD-0785r2",
     "hymn_ids": [
       "H21-527"
-    ]
+    ],
+    "youtube": {
+      "title": "King of Kings（日本語）",
+      "channel": "ワーシップルームWorshipRoom",
+      "url": "https://www.youtube.com/watch?v=DXNhYhfQOZU",
+      "theme": "公現後第4主日・世に顕れた王なるキリスト"
+    }
   },
   "2027-02-01": {
     "date": "2027-02-01",
@@ -881,7 +1031,13 @@
     "meditation_id": "MD-0752r2",
     "hymn_ids": [
       "H21-530"
-    ]
+    ],
+    "youtube": {
+      "title": "私も (千億回でも) - So Will I",
+      "channel": "Hillsong 日本語",
+      "url": "https://www.youtube.com/watch?v=ekMvUAqgQ4A",
+      "theme": "創造主の栄光と応答"
+    }
   },
   "2027-02-02": {
     "date": "2027-02-02",
@@ -891,7 +1047,13 @@
     "meditation_id": "MD-0612r2",
     "hymn_ids": [
       "H21-528"
-    ]
+    ],
+    "youtube": {
+      "title": "希望の巡礼者 ～2025年「聖年」の賛歌～",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=5QMRIBIQ4uI",
+      "theme": "光に向かって歩む希望"
+    }
   },
   "2027-02-03": {
     "date": "2027-02-03",
@@ -901,7 +1063,13 @@
     "meditation_id": "MD-0280",
     "hymn_ids": [
       "H21-532"
-    ]
+    ],
+    "youtube": {
+      "title": "ハレルヤ全能の主",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=AV1JKTa3isc",
+      "theme": "全能の主への賛美"
+    }
   },
   "2027-02-04": {
     "date": "2027-02-04",
@@ -911,7 +1079,13 @@
     "meditation_id": "MD-0741r2",
     "hymn_ids": [
       "H21-432"
-    ]
+    ],
+    "youtube": {
+      "title": "安けさは川のごとく（聖歌476番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=EES3XCb51AU",
+      "theme": "主にある深い平安"
+    }
   },
   "2027-02-05": {
     "date": "2027-02-05",
@@ -921,7 +1095,13 @@
     "meditation_id": "MD-0145",
     "hymn_ids": [
       "H21-433"
-    ]
+    ],
+    "youtube": {
+      "title": "歌声あげて Gospel Ver.（Sing to God）",
+      "channel": "Rejoice リジョイス",
+      "url": "https://www.youtube.com/watch?v=1N3CGt2Pq-w",
+      "theme": "喜びの賛美"
+    }
   },
   "2027-02-06": {
     "date": "2027-02-06",
@@ -931,7 +1111,13 @@
     "meditation_id": "MD-0400",
     "hymn_ids": [
       "H21-438"
-    ]
+    ],
+    "youtube": {
+      "title": "あなたの平和の",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=-vFwJOVmF7o",
+      "theme": "平和の道具としての祈り"
+    }
   },
   "2027-02-07": {
     "date": "2027-02-07",
@@ -941,7 +1127,13 @@
     "meditation_id": "MD-0081",
     "hymn_ids": [
       "H21-285"
-    ]
+    ],
+    "youtube": {
+      "title": "たたえよ栄光の神（All Heaven Declares）",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=wCHDNcYdHIk",
+      "theme": "主の変容主日・キリストの栄光"
+    }
   },
   "2027-02-08": {
     "date": "2027-02-08",
@@ -951,7 +1143,13 @@
     "meditation_id": "MD-0798r2",
     "hymn_ids": [
       "H21-434"
-    ]
+    ],
+    "youtube": {
+      "title": "神ともにいまして（希望の賛美歌387番）",
+      "channel": "広島三育学院高校聖歌隊公式",
+      "url": "https://www.youtube.com/watch?v=j21iu7lYfhY",
+      "theme": "祝福と日々の導き"
+    }
   },
   "2027-02-09": {
     "date": "2027-02-09",
@@ -961,7 +1159,13 @@
     "meditation_id": "MD-0437",
     "hymn_ids": [
       "H21-431"
-    ]
+    ],
+    "youtube": {
+      "title": "Still / 静まって知れ",
+      "channel": "4.5Music",
+      "url": "https://www.youtube.com/watch?v=exmss3Ly4IE",
+      "theme": "四旬節を前に主の御前で静まる"
+    }
   },
   "2027-02-10": {
     "date": "2027-02-10",
@@ -971,7 +1175,13 @@
     "meditation_id": "MD-0183",
     "hymn_ids": [
       "H21-445"
-    ]
+    ],
+    "youtube": {
+      "title": "Gregorio Allegri: \"Miserere\" (in Japanese)",
+      "channel": "青山学院大学聖歌隊",
+      "url": "https://www.youtube.com/watch?v=Nh2ibHHN-qE",
+      "theme": "灰の水曜日・悔い改め（詩篇51）"
+    }
   },
   "2027-02-11": {
     "date": "2027-02-11",
@@ -981,7 +1191,13 @@
     "meditation_id": "MD-0547",
     "hymn_ids": [
       "H21-022"
-    ]
+    ],
+    "youtube": {
+      "title": "回心の祈り",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=sTsJl3xwuzk",
+      "theme": "悔い改めと心の立ち返り"
+    }
   },
   "2027-02-12": {
     "date": "2027-02-12",
@@ -991,7 +1207,13 @@
     "meditation_id": "MD-0231",
     "hymn_ids": [
       "H21-023"
-    ]
+    ],
+    "youtube": {
+      "title": "いのちの水",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=AmhTkRUvc7I",
+      "theme": "乾いた魂への生きた水"
+    }
   },
   "2027-02-13": {
     "date": "2027-02-13",
@@ -1001,7 +1223,13 @@
     "meditation_id": "MD-0620r2",
     "hymn_ids": [
       "H21-441"
-    ]
+    ],
+    "youtube": {
+      "title": "恵み深き御神よ（聖歌574番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=9oFZLsWAtKM",
+      "theme": "神の憐れみと恵み"
+    }
   },
   "2027-02-14": {
     "date": "2027-02-14",
@@ -1011,7 +1239,13 @@
     "meditation_id": "MD-0786r2",
     "hymn_ids": [
       "H21-442"
-    ]
+    ],
+    "youtube": {
+      "title": "Still / 静まって知れ",
+      "channel": "ワーシップルームWorshipRoom",
+      "url": "https://www.youtube.com/watch?v=cF8vUKQAhwM",
+      "theme": "四旬節第1主日・主の御前で静まる"
+    }
   },
   "2027-02-15": {
     "date": "2027-02-15",
@@ -1021,7 +1255,13 @@
     "meditation_id": "MD-0637r2",
     "hymn_ids": [
       "H21-443"
-    ]
+    ],
+    "youtube": {
+      "title": "O Come To The Altar（祭壇に来よ）",
+      "channel": "Lauren Horii",
+      "url": "https://www.youtube.com/watch?v=mY3HK_9dWRQ",
+      "theme": "悔い改めと主の招き"
+    }
   },
   "2027-02-16": {
     "date": "2027-02-16",
@@ -1031,7 +1271,13 @@
     "meditation_id": "MD-0317",
     "hymn_ids": [
       "H21-440"
-    ]
+    ],
+    "youtube": {
+      "title": "罪 咎（とが）を赦され（新聖歌266番）",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=AwCTixHjx9k",
+      "theme": "罪の赦しへの感謝"
+    }
   },
   "2027-02-17": {
     "date": "2027-02-17",
@@ -1041,7 +1287,13 @@
     "meditation_id": "MD-0170",
     "hymn_ids": [
       "H21-295"
-    ]
+    ],
+    "youtube": {
+      "title": "聖い心",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=jQUDGu4BUZY",
+      "theme": "きよい心を求める祈り"
+    }
   },
   "2027-02-18": {
     "date": "2027-02-18",
@@ -1051,7 +1303,13 @@
     "meditation_id": "MD-0513",
     "hymn_ids": [
       "H21-298"
-    ]
+    ],
+    "youtube": {
+      "title": "いのちの泉に（聖歌273番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=lY0NwY--Zwg",
+      "theme": "赦しといやしの泉"
+    }
   },
   "2027-02-19": {
     "date": "2027-02-19",
@@ -1061,7 +1319,13 @@
     "meditation_id": "MD-0570",
     "hymn_ids": [
       "H21-306"
-    ]
+    ],
+    "youtube": {
+      "title": "平和の祈り（聖フランシスコ）",
+      "channel": "広島三育学院高校聖歌隊公式",
+      "url": "https://www.youtube.com/watch?v=5LtoYNcgvmg",
+      "theme": "悔い改めから平和の道具へ"
+    }
   },
   "2027-02-20": {
     "date": "2027-02-20",
@@ -1071,7 +1335,13 @@
     "meditation_id": "MD-0760r2",
     "hymn_ids": [
       "H21-292"
-    ]
+    ],
+    "youtube": {
+      "title": "主の手に私が手を重ね",
+      "channel": "ワーシップルームWorshipRoom",
+      "url": "https://www.youtube.com/watch?v=XYj6mcSpcn4",
+      "theme": "主に委ねる信仰"
+    }
   },
   "2027-02-21": {
     "date": "2027-02-21",
@@ -1081,7 +1351,13 @@
     "meditation_id": "MD-0486",
     "hymn_ids": [
       "H21-302"
-    ]
+    ],
+    "youtube": {
+      "title": "善き力に囲まれて",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=rGyOzDwxp9c",
+      "theme": "四旬節第2主日・試練の中の信頼"
+    }
   },
   "2027-02-22": {
     "date": "2027-02-22",
@@ -1091,7 +1367,13 @@
     "meditation_id": "MD-0647r2",
     "hymn_ids": [
       "H21-314"
-    ]
+    ],
+    "youtube": {
+      "title": "より頼む ~ I Will Be Still ~",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=yayg-1YVh5g",
+      "theme": "静まりと神への信頼"
+    }
   },
   "2027-02-23": {
     "date": "2027-02-23",
@@ -1101,7 +1383,13 @@
     "meditation_id": "MD-0732r2",
     "hymn_ids": [
       "H21-312"
-    ]
+    ],
+    "youtube": {
+      "title": "水を飲ませて下さい",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=FcvO_PXTb20",
+      "theme": "サマリアの女・霊の渇き"
+    }
   },
   "2027-02-24": {
     "date": "2027-02-24",
@@ -1111,7 +1399,13 @@
     "meditation_id": "MD-0644r2",
     "hymn_ids": [
       "H21-296"
-    ]
+    ],
+    "youtube": {
+      "title": "恵み（Grace）Live2023",
+      "channel": "Rejoice リジョイス",
+      "url": "https://www.youtube.com/watch?v=cKj97-i02h4",
+      "theme": "神の恵みへの感謝"
+    }
   },
   "2027-02-25": {
     "date": "2027-02-25",
@@ -1131,7 +1425,13 @@
     "meditation_id": "MD-0532",
     "hymn_ids": [
       "H21-445"
-    ]
+    ],
+    "youtube": {
+      "title": "恵みから恵みへ",
+      "channel": "Hillsong 日本語",
+      "url": "https://www.youtube.com/watch?v=nrTNdeBm0Rg",
+      "theme": "豊かに注がれる神の恵み"
+    }
   },
   "2027-02-27": {
     "date": "2027-02-27",
@@ -1141,7 +1441,13 @@
     "meditation_id": "MD-0108",
     "hymn_ids": [
       "H21-442"
-    ]
+    ],
+    "youtube": {
+      "title": "神さまの手が",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=Wr7_HJCDGFc",
+      "theme": "弱さを支える神の御手"
+    }
   },
   "2027-02-28": {
     "date": "2027-02-28",
@@ -1151,7 +1457,13 @@
     "meditation_id": "MD-0236",
     "hymn_ids": [
       "H21-022"
-    ]
+    ],
+    "youtube": {
+      "title": "恵みと慈しみ (Grace and Mercy)",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=C2JUhIP4mVE",
+      "theme": "四旬節第3主日・いつくしみの神"
+    }
   },
   "2027-03-01": {
     "date": "2027-03-01",
@@ -1161,7 +1473,13 @@
     "meditation_id": "MD-0635r2",
     "hymn_ids": [
       "H21-441"
-    ]
+    ],
+    "youtube": {
+      "title": "威光・尊厳・栄誉（新聖歌166番）",
+      "channel": "Rejoice リジョイス",
+      "url": "https://www.youtube.com/watch?v=ehm9mzI5OvU",
+      "theme": "主への畏敬と礼拝"
+    }
   },
   "2027-03-02": {
     "date": "2027-03-02",
@@ -1171,7 +1489,13 @@
     "meditation_id": "MD-0678r2",
     "hymn_ids": [
       "H21-443"
-    ]
+    ],
+    "youtube": {
+      "title": "愛する主よわが君よ（聖歌601番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=1tPES4pSDKs",
+      "theme": "主を愛する祈り"
+    }
   },
   "2027-03-03": {
     "date": "2027-03-03",
@@ -1181,7 +1505,13 @@
     "meditation_id": "MD-0489",
     "hymn_ids": [
       "H21-440"
-    ]
+    ],
+    "youtube": {
+      "title": "This is my word",
+      "channel": "広島三育学院高校聖歌隊公式",
+      "url": "https://www.youtube.com/watch?v=EyvJ9QkT-do",
+      "theme": "み言葉に留まる"
+    }
   },
   "2027-03-04": {
     "date": "2027-03-04",
@@ -1191,7 +1521,13 @@
     "meditation_id": "MD-0724r2",
     "hymn_ids": [
       "H21-299"
-    ]
+    ],
+    "youtube": {
+      "title": "十字架の陰に / Jesus, Keep Me Near the Cross",
+      "channel": "4.5Music",
+      "url": "https://www.youtube.com/watch?v=DdE5v-_NC7Q",
+      "theme": "十字架のそばに留まる"
+    }
   },
   "2027-03-05": {
     "date": "2027-03-05",
@@ -1201,7 +1537,13 @@
     "meditation_id": "MD-0181",
     "hymn_ids": [
       "H21-293"
-    ]
+    ],
+    "youtube": {
+      "title": "傷跡（長沢崇史カバー）",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=JYOE8Kb8LA0",
+      "theme": "キリストの傷跡によるいやし"
+    }
   },
   "2027-03-06": {
     "date": "2027-03-06",
@@ -1211,7 +1553,13 @@
     "meditation_id": "MD-0653r2",
     "hymn_ids": [
       "H21-304"
-    ]
+    ],
+    "youtube": {
+      "title": "祝福の歌",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=dzmnJ6lH_BE",
+      "theme": "主のいつくしみと祝福"
+    }
   },
   "2027-03-07": {
     "date": "2027-03-07",
@@ -1221,7 +1569,13 @@
     "meditation_id": "MD-0537",
     "hymn_ids": [
       "H21-294"
-    ]
+    ],
+    "youtube": {
+      "title": "十字架のかげに（聖歌396番）",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=xsXWF-9ixwc",
+      "theme": "四旬節第4主日・十字架の慰め"
+    }
   },
   "2027-03-08": {
     "date": "2027-03-08",
@@ -1231,7 +1585,13 @@
     "meditation_id": "MD-0739r2",
     "hymn_ids": [
       "H21-311"
-    ]
+    ],
+    "youtube": {
+      "title": "静まって知れ",
+      "channel": "ULC Japan",
+      "url": "https://www.youtube.com/watch?v=2dLwYXHvwZU",
+      "theme": "主の臨在の中での静まり"
+    }
   },
   "2027-03-09": {
     "date": "2027-03-09",
@@ -1241,7 +1601,13 @@
     "meditation_id": "MD-0494",
     "hymn_ids": [
       "H21-309"
-    ]
+    ],
+    "youtube": {
+      "title": "カトリック典礼聖歌集325番 マラナタ",
+      "channel": "カトリック六甲教会音楽チーム",
+      "url": "https://www.youtube.com/watch?v=CYoaKU5WxwQ",
+      "theme": "主の来臨を待ち望む祈り"
+    }
   },
   "2027-03-10": {
     "date": "2027-03-10",
@@ -1251,7 +1617,13 @@
     "meditation_id": "MD-0853r2",
     "hymn_ids": [
       "H21-445"
-    ]
+    ],
+    "youtube": {
+      "title": "十字架へ (Lead me to the cross)",
+      "channel": "Calvary Bible Institute Japan",
+      "url": "https://www.youtube.com/watch?v=gkZKZxzAE8U",
+      "theme": "十字架へと導かれる祈り"
+    }
   },
   "2027-03-11": {
     "date": "2027-03-11",
@@ -1271,7 +1643,13 @@
     "meditation_id": "MD-0447",
     "hymn_ids": [
       "H21-297"
-    ]
+    ],
+    "youtube": {
+      "title": "私も（千億回でも）- So Will I",
+      "channel": "Lauren Horii",
+      "url": "https://www.youtube.com/watch?v=KoZx_i_X2rE",
+      "theme": "創造と贖いへの応答"
+    }
   },
   "2027-03-13": {
     "date": "2027-03-13",
@@ -1281,7 +1659,13 @@
     "meditation_id": "MD-0491",
     "hymn_ids": [
       "H21-307"
-    ]
+    ],
+    "youtube": {
+      "title": "父なる神、力の主よ（教会福音讃美歌4番）",
+      "channel": "Rejoice リジョイス",
+      "url": "https://www.youtube.com/watch?v=uVthV0Pl1Eg",
+      "theme": "全能の父なる神への祈り"
+    }
   },
   "2027-03-14": {
     "date": "2027-03-14",
@@ -1291,7 +1675,13 @@
     "meditation_id": "MD-0648r2",
     "hymn_ids": [
       "H21-300"
-    ]
+    ],
+    "youtube": {
+      "title": "How Deep The Father's Love For Us / ただ主の十字架に",
+      "channel": "4.5Music",
+      "url": "https://www.youtube.com/watch?v=RpejmLI95UE",
+      "theme": "四旬節第5主日・父なる神の深い愛"
+    }
   },
   "2027-03-15": {
     "date": "2027-03-15",
@@ -1301,7 +1691,13 @@
     "meditation_id": "MD-0809r2",
     "hymn_ids": [
       "H21-313"
-    ]
+    ],
+    "youtube": {
+      "title": "あなたに賛美、あなたに栄光を (Tibi laus, tibi gloria)",
+      "channel": "カトリック六甲教会音楽チーム",
+      "url": "https://www.youtube.com/watch?v=UPAQfpBEwAE",
+      "theme": "グレゴリオ聖歌・受難節の祈り"
+    }
   },
   "2027-03-16": {
     "date": "2027-03-16",
@@ -1311,7 +1707,13 @@
     "meditation_id": "MD-0154",
     "hymn_ids": [
       "H21-299"
-    ]
+    ],
+    "youtube": {
+      "title": "十字架のかげに（聖歌396番・オルガン Ver.）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=EFezqnjyftU",
+      "theme": "十字架を仰ぐ静かな黙想"
+    }
   },
   "2027-03-17": {
     "date": "2027-03-17",
@@ -1321,7 +1723,13 @@
     "meditation_id": "MD-0169",
     "hymn_ids": [
       "H21-310"
-    ]
+    ],
+    "youtube": {
+      "title": "Peace Prayer of Saint Francis",
+      "channel": "スモールクワイア Caritas Sisters",
+      "url": "https://www.youtube.com/watch?v=_vfNFfPft44",
+      "theme": "赦しと平和を求める祈り"
+    }
   },
   "2027-03-18": {
     "date": "2027-03-18",
@@ -1331,7 +1739,13 @@
     "meditation_id": "MD-0445",
     "hymn_ids": [
       "H21-302"
-    ]
+    ],
+    "youtube": {
+      "title": "At The Cross (Hillsong Japanese)",
+      "channel": "Live Church Worship",
+      "url": "https://www.youtube.com/watch?v=GeCzcDmJyRs",
+      "theme": "十字架のもとでの礼拝"
+    }
   },
   "2027-03-19": {
     "date": "2027-03-19",
@@ -1351,7 +1765,13 @@
     "meditation_id": "MD-0595r2",
     "hymn_ids": [
       "H21-298"
-    ]
+    ],
+    "youtube": {
+      "title": "御国よ来たれ (LIVE)",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=Hl5g3BGXz-8",
+      "theme": "受難週を前に御国を望む"
+    }
   },
   "2027-03-21": {
     "date": "2027-03-21",
@@ -1361,7 +1781,13 @@
     "meditation_id": "MD-0642r2",
     "hymn_ids": [
       "H21-304"
-    ]
+    ],
+    "youtube": {
+      "title": "カルバリ山の十字架",
+      "channel": "モリユリちゃんねる",
+      "url": "https://www.youtube.com/watch?v=qyJdltNp9iA",
+      "theme": "棕櫚の主日・十字架への道"
+    }
   },
   "2027-03-22": {
     "date": "2027-03-22",
@@ -1371,7 +1797,13 @@
     "meditation_id": "MD-0046",
     "hymn_ids": [
       "H21-292"
-    ]
+    ],
+    "youtube": {
+      "title": "カルバリの丘に",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=jC5PPBvDkaA",
+      "theme": "受難週・十字架と希望"
+    }
   },
   "2027-03-23": {
     "date": "2027-03-23",
@@ -1381,7 +1813,13 @@
     "meditation_id": "MD-0449",
     "hymn_ids": [
       "H21-312"
-    ]
+    ],
+    "youtube": {
+      "title": "カルバリ山の十字架（聖歌399番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=5Npifzvf7cA",
+      "theme": "受難週・キリストの犠牲"
+    }
   },
   "2027-03-24": {
     "date": "2027-03-24",
@@ -1391,7 +1829,13 @@
     "meditation_id": "MD-0362",
     "hymn_ids": [
       "H21-295"
-    ]
+    ],
+    "youtube": {
+      "title": "Hossana (Hillsong Japanese Cover)",
+      "channel": "NEW GRACE 教会",
+      "url": "https://www.youtube.com/watch?v=j3_sj01MWyo",
+      "theme": "受難週・ホサナと救い主"
+    }
   },
   "2027-03-25": {
     "date": "2027-03-25",
@@ -1401,7 +1845,13 @@
     "meditation_id": "MD-0586r2",
     "hymn_ids": [
       "H21-078"
-    ]
+    ],
+    "youtube": {
+      "title": "十字架のかげに（聖歌396番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=eCPPPo7G8as",
+      "theme": "聖木曜日・十字架への想い"
+    }
   },
   "2027-03-26": {
     "date": "2027-03-26",
@@ -1411,7 +1861,13 @@
     "meditation_id": "MD-0357",
     "hymn_ids": [
       "H21-296"
-    ]
+    ],
+    "youtube": {
+      "title": "君もそこにいたのか",
+      "channel": "CCM 賛美と祈り",
+      "url": "https://www.youtube.com/watch?v=T5VdtOZoyYo",
+      "theme": "聖金曜日・主の受難と十字架"
+    }
   },
   "2027-03-27": {
     "date": "2027-03-27",
@@ -1421,7 +1877,13 @@
     "meditation_id": "MD-0279",
     "hymn_ids": [
       "H21-318"
-    ]
+    ],
+    "youtube": {
+      "title": "典礼聖歌336番 十字架賛歌",
+      "channel": "カトリック六甲教会音楽チーム",
+      "url": "https://www.youtube.com/watch?v=6XlmyowpDMU",
+      "theme": "聖土曜日・十字架の黙想と待ち望み"
+    }
   },
   "2027-03-28": {
     "date": "2027-03-28",
@@ -1441,7 +1903,13 @@
     "meditation_id": "MD-0316",
     "hymn_ids": [
       "H21-319"
-    ]
+    ],
+    "youtube": {
+      "title": "What A Beautiful Name（なんて麗しい名）",
+      "channel": "Lauren Horii",
+      "url": "https://www.youtube.com/watch?v=sF-lpfqlyVA",
+      "theme": "復活の主の栄光と勝利"
+    }
   },
   "2027-03-30": {
     "date": "2027-03-30",
@@ -1501,7 +1969,13 @@
     "meditation_id": "MD-0182",
     "hymn_ids": [
       "H21-327"
-    ]
+    ],
+    "youtube": {
+      "title": "詩篇103 (LIVE AT EMPOWER JAPAN)",
+      "channel": "Ruah Worship",
+      "url": "https://www.youtube.com/watch?v=Hm2lckAbctA",
+      "theme": "復活節第2主日・赦しと新しいいのち"
+    }
   },
   "2027-04-05": {
     "date": "2027-04-05",
@@ -1541,7 +2015,13 @@
     "meditation_id": "MD-0073",
     "hymn_ids": [
       "H21-316"
-    ]
+    ],
+    "youtube": {
+      "title": "花も",
+      "channel": "New Christian Music Ministry (NCM2)",
+      "url": "https://www.youtube.com/watch?v=nLOKGTBm3ug",
+      "theme": "被造物と共に歌う復活の春"
+    }
   },
   "2027-04-09": {
     "date": "2027-04-09",
@@ -1921,7 +2401,13 @@
     "meditation_id": "MD-0224",
     "hymn_ids": [
       "H21-342"
-    ]
+    ],
+    "youtube": {
+      "title": "聖霊来たれり（聖歌576番）",
+      "channel": "いのちの川",
+      "url": "https://www.youtube.com/watch?v=ncujrDVT8eg",
+      "theme": "聖霊降臨日・聖霊の降臨と臨在"
+    }
   },
   "2027-05-17": {
     "date": "2027-05-17",
@@ -1991,7 +2477,13 @@
     "meditation_id": "MD-0114",
     "hymn_ids": [
       "H21-352"
-    ]
+    ],
+    "youtube": {
+      "title": "Holy Forever（永遠に聖い方）",
+      "channel": "Lauren Horii",
+      "url": "https://www.youtube.com/watch?v=-6dB8QL2IRM",
+      "theme": "三位一体主日・聖なる神への礼拝"
+    }
   },
   "2027-05-24": {
     "date": "2027-05-24",
