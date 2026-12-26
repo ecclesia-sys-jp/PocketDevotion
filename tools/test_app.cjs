@@ -1,7 +1,102 @@
-/* Functional test in Node's VM with an in-memory DOM adapter. Not a rendering test. */
-const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('assert/strict');
-const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,'data',p),'utf8'));
-class Node{constructor(tag='div'){this.tag=tag;this.children=[];this.textContent='';this.style={setProperty(){}};this.open=false;this.hidden=false;this.value='';this.disabled=false}append(...e){this.children.push(...e)}replaceChildren(){this.children=[];this.textContent=''}showModal(){this.open=true}close(){this.open=false}}
-const nodes=new Map(),document={getElementById(id){if(!nodes.has(id))nodes.set(id,new Node());return nodes.get(id)},createElement:t=>new Node(t),documentElement:new Node(),querySelector:()=>new Node()};
-const location={href:'https://test.example/?date=2026-12-24'},history={pushState(_a,_b,u){location.href=u.href}},ctx={document,window:{addEventListener(){}},location,history,URL,URLSearchParams,Intl,Date,console,fetch:async u=>({ok:true,json:async()=>read(u.replace(/^data\//,''))})};ctx.window.window=ctx.window;
-(async()=>{vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(root,'app.js'),'utf8'),ctx);await new Promise(r=>setTimeout(r,30));const $=document.getElementById.bind(document);assert.equal($('content').hidden,false);assert.equal($('season').textContent,'降誕前夜');assert.equal($('choose').value,'2026-12-24');$('next').onclick();assert.equal($('season').textContent,'降誕日');$('authorsBtn').onclick();assert.ok($('info').open);$('closeInfo').onclick();assert.ok(!$('info').open);$('choose').value='2026-11-29';$('choose').onchange();assert.equal($('prev').disabled,true);for(let i=0;i<39;i++){assert.equal($('content').hidden,false);assert.ok($('prayer').children[0].textContent.length);assert.ok($('meditation').children[0].textContent.length);assert.ok($('readings').children.length>=3);const vid=read('schedule/2026-2027.json')[$('choose').value].youtube;const sec=$('hymns').children.at(-1);assert.equal(sec.children[1].textContent,vid.title);assert.equal(sec.children[2].href,vid.url);if(i<38)$('next').onclick()}assert.equal($('choose').value,'2027-01-06');assert.ok($('next').disabled);assert.equal($('season').textContent,'公現日');vm.runInContext("show('2027-01-07')",ctx);assert.equal($('content').hidden,true);assert.equal($('unavailable').hidden,false);$('availableDate').onclick();assert.equal($('content').hidden,false);console.log('OK: 39日表示・前後移動・日付選択・著者ダイアログ・未公開日・最新日へ戻る')})().catch(e=>{console.error(e);process.exit(1)})
+/* Functional test in Node's VM with an in-memory DOM adapter. */
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const assert = require('assert/strict');
+const root = path.resolve(__dirname, '..');
+const read = (p) => JSON.parse(fs.readFileSync(path.join(root, 'data', p), 'utf8'));
+
+class Node {
+  constructor(tag = 'div') {
+    this.tag = tag;
+    this.children = [];
+    this.textContent = '';
+    this.style = { setProperty() {} };
+    this.open = false;
+    this.hidden = false;
+    this.value = '';
+    this.disabled = false;
+  }
+  append(...elements) { this.children.push(...elements); }
+  replaceChildren() { this.children = []; this.textContent = ''; }
+  showModal() { this.open = true; }
+  close() { this.open = false; }
+}
+
+const nodes = new Map();
+const document = {
+  getElementById(id) {
+    if (!nodes.has(id)) nodes.set(id, new Node());
+    return nodes.get(id);
+  },
+  createElement: (tag) => new Node(tag),
+  documentElement: new Node(),
+  querySelector: () => new Node()
+};
+const location = { href: 'https://test.example/?date=2026-12-24' };
+const history = { pushState(_state, _unused, url) { location.href = url.href; } };
+const context = {
+  document, window: { addEventListener() {} }, location, history, URL, URLSearchParams, Intl, Date, console,
+  fetch: async (url) => ({ ok: true, json: async () => read(url.replace(/^data\//, '')) })
+};
+
+(async () => {
+  vm.createContext(context);
+  vm.runInContext(fs.readFileSync(path.join(root, 'app.js'), 'utf8'), context);
+  await new Promise((resolve) => setTimeout(resolve, 30));
+  const $ = document.getElementById.bind(document);
+  const visit = (day) => { $('choose').value = day; $('choose').onchange(); };
+  const year = read('manifest.json').years[0];
+  const schedule = read(year.schedule);
+  const dates = Object.keys(schedule).sort();
+
+  assert.equal($('content').hidden, false);
+  assert.equal($('season').textContent, '降誕前夜');
+  $('next').onclick();
+  assert.equal($('season').textContent, '降誕日');
+  $('authorsBtn').onclick();
+  assert.ok($('info').open);
+  $('closeInfo').onclick();
+  assert.ok(!$('info').open);
+
+  visit(year.start);
+  assert.equal($('prev').disabled, true);
+  for (const day of dates) {
+    assert.equal($('choose').value, day);
+    assert.equal($('content').hidden, false);
+    assert.ok($('prayer').children[0].textContent.length, day);
+    assert.ok($('meditation').children[0].textContent.length, day);
+    assert.ok($('readings').children.length >= 3, day);
+    assert.equal($('hymns').children[2].tag, 'a', day);
+    const video = schedule[day].youtube;
+    if (video) {
+      const section = $('hymns').children.at(-1);
+      assert.equal(section.children[1].textContent, video.title, day);
+      assert.equal(section.children[2].href, video.url, day);
+    }
+    if (day !== year.end) $('next').onclick();
+  }
+
+  assert.equal($('choose').value, year.end);
+  assert.ok($('next').disabled);
+  visit('2027-01-06');
+  assert.equal($('season').textContent, '公現日');
+  $('next').onclick();
+  assert.equal($('choose').value, '2027-01-07');
+  assert.equal($('content').hidden, false);
+  visit('2027-03-27');
+  assert.ok($('readings').children.some((node) => node.textContent === '復活徹夜祭・使徒書と福音書'));
+  visit('2027-05-30');
+  assert.ok($('readings').children.some((node) => node.textContent === '関連日課'));
+  assert.ok($('readings').children.some((node) => node.textContent === '準連続日課'));
+  visit('2027-11-28');
+  assert.equal($('content').hidden, true);
+  assert.equal($('unavailable').hidden, false);
+  $('availableDate').onclick();
+  assert.equal($('choose').value, year.end);
+  assert.equal($('content').hidden, false);
+  console.log(`OK: ${dates.length}日表示・既掲載日からの連続移動・復活徹夜祭・日課2系統・期間末`);
+})().catch((error) => {
+  console.error(error);
+  process.exit(1);
+});

@@ -622,5 +622,3255 @@
       "url": "https://www.youtube.com/watch?v=ShuxkmZ4eaw",
       "theme": "公現日・東方の博士"
     }
+  },
+  "2027-01-07": {
+    "date": "2027-01-07",
+    "season": "epiphany",
+    "liturgical_day": "公現後・木曜日",
+    "prayer_id": "PD-P741",
+    "meditation_id": "MD-0208",
+    "hymn_ids": [
+      "H21-279"
+    ]
+  },
+  "2027-01-08": {
+    "date": "2027-01-08",
+    "season": "epiphany",
+    "liturgical_day": "公現後・金曜日",
+    "prayer_id": "PD-P482",
+    "meditation_id": "MD-0290",
+    "hymn_ids": [
+      "H21-274"
+    ]
+  },
+  "2027-01-09": {
+    "date": "2027-01-09",
+    "season": "epiphany",
+    "liturgical_day": "公現後・土曜日",
+    "prayer_id": "PD-P653",
+    "meditation_id": "MD-0255",
+    "hymn_ids": [
+      "H21-277"
+    ]
+  },
+  "2027-01-10": {
+    "date": "2027-01-10",
+    "season": "epiphany",
+    "liturgical_day": "主の洗礼",
+    "prayer_id": "PD-P105",
+    "meditation_id": "MD-0529",
+    "hymn_ids": [
+      "H21-066"
+    ]
+  },
+  "2027-01-11": {
+    "date": "2027-01-11",
+    "season": "ordinary",
+    "liturgical_day": "公現後第1主日・月曜日",
+    "prayer_id": "PD-P044",
+    "meditation_id": "MD-0284",
+    "hymn_ids": [
+      "H21-400"
+    ]
+  },
+  "2027-01-12": {
+    "date": "2027-01-12",
+    "season": "ordinary",
+    "liturgical_day": "公現後第1主日・火曜日",
+    "prayer_id": "PD-P684",
+    "meditation_id": "MD-0239",
+    "hymn_ids": [
+      "H21-430"
+    ]
+  },
+  "2027-01-13": {
+    "date": "2027-01-13",
+    "season": "ordinary",
+    "liturgical_day": "公現後第1主日・水曜日",
+    "prayer_id": "PD-P779",
+    "meditation_id": "MD-0238",
+    "hymn_ids": [
+      "H21-408"
+    ]
+  },
+  "2027-01-14": {
+    "date": "2027-01-14",
+    "season": "ordinary",
+    "liturgical_day": "公現後第2主日・木曜日",
+    "prayer_id": "PD-P641",
+    "meditation_id": "MD-0860r2",
+    "hymn_ids": [
+      "H21-435"
+    ]
+  },
+  "2027-01-15": {
+    "date": "2027-01-15",
+    "season": "ordinary",
+    "liturgical_day": "公現後第2主日・金曜日",
+    "prayer_id": "PD-P109",
+    "meditation_id": "MD-0818r2",
+    "hymn_ids": [
+      "H21-402"
+    ]
+  },
+  "2027-01-16": {
+    "date": "2027-01-16",
+    "season": "ordinary",
+    "liturgical_day": "公現後第2主日・土曜日",
+    "prayer_id": "PD-P529",
+    "meditation_id": "MD-0884r2",
+    "hymn_ids": [
+      "H21-438"
+    ]
+  },
+  "2027-01-17": {
+    "date": "2027-01-17",
+    "season": "ordinary",
+    "liturgical_day": "公現後第2主日",
+    "prayer_id": "PD-P594",
+    "meditation_id": "MD-0652r2",
+    "hymn_ids": [
+      "H21-434"
+    ]
+  },
+  "2027-01-18": {
+    "date": "2027-01-18",
+    "season": "ordinary",
+    "liturgical_day": "公現後第2主日・月曜日",
+    "prayer_id": "PD-P598",
+    "meditation_id": "MD-0726r2",
+    "hymn_ids": [
+      "H21-431"
+    ]
+  },
+  "2027-01-19": {
+    "date": "2027-01-19",
+    "season": "ordinary",
+    "liturgical_day": "公現後第2主日・火曜日",
+    "prayer_id": "PD-P539",
+    "meditation_id": "MD-0306",
+    "hymn_ids": [
+      "H21-432"
+    ]
+  },
+  "2027-01-20": {
+    "date": "2027-01-20",
+    "season": "ordinary",
+    "liturgical_day": "公現後第2主日・水曜日",
+    "prayer_id": "PD-P780",
+    "meditation_id": "MD-0332",
+    "hymn_ids": [
+      "H21-433"
+    ]
+  },
+  "2027-01-21": {
+    "date": "2027-01-21",
+    "season": "ordinary",
+    "liturgical_day": "公現後第3主日・木曜日",
+    "prayer_id": "PD-P561",
+    "meditation_id": "MD-0641r2",
+    "hymn_ids": [
+      "H21-436"
+    ]
+  },
+  "2027-01-22": {
+    "date": "2027-01-22",
+    "season": "ordinary",
+    "liturgical_day": "公現後第3主日・金曜日",
+    "prayer_id": "PD-P564",
+    "meditation_id": "MD-0699r2",
+    "hymn_ids": [
+      "H21-406"
+    ]
+  },
+  "2027-01-23": {
+    "date": "2027-01-23",
+    "season": "ordinary",
+    "liturgical_day": "公現後第3主日・土曜日",
+    "prayer_id": "PD-P572",
+    "meditation_id": "MD-0797r2",
+    "hymn_ids": [
+      "H21-404"
+    ]
+  },
+  "2027-01-24": {
+    "date": "2027-01-24",
+    "season": "ordinary",
+    "liturgical_day": "公現後第3主日",
+    "prayer_id": "PD-P517",
+    "meditation_id": "MD-0701r2",
+    "hymn_ids": [
+      "H21-401"
+    ]
+  },
+  "2027-01-25": {
+    "date": "2027-01-25",
+    "season": "ordinary",
+    "liturgical_day": "公現後第3主日・月曜日",
+    "prayer_id": "PD-P956",
+    "meditation_id": "MD-0588r2",
+    "hymn_ids": [
+      "H21-403"
+    ]
+  },
+  "2027-01-26": {
+    "date": "2027-01-26",
+    "season": "ordinary",
+    "liturgical_day": "公現後第3主日・火曜日",
+    "prayer_id": "PD-P566",
+    "meditation_id": "MD-0150",
+    "hymn_ids": [
+      "H21-400"
+    ]
+  },
+  "2027-01-27": {
+    "date": "2027-01-27",
+    "season": "ordinary",
+    "liturgical_day": "公現後第3主日・水曜日",
+    "prayer_id": "PD-P694",
+    "meditation_id": "MD-0172",
+    "hymn_ids": [
+      "H21-435"
+    ]
+  },
+  "2027-01-28": {
+    "date": "2027-01-28",
+    "season": "ordinary",
+    "liturgical_day": "公現後第4主日・木曜日",
+    "prayer_id": "PD-P616",
+    "meditation_id": "MD-0704r2",
+    "hymn_ids": [
+      "H21-529"
+    ]
+  },
+  "2027-01-29": {
+    "date": "2027-01-29",
+    "season": "ordinary",
+    "liturgical_day": "公現後第4主日・金曜日",
+    "prayer_id": "PD-P554",
+    "meditation_id": "MD-0294",
+    "hymn_ids": [
+      "H21-525"
+    ]
+  },
+  "2027-01-30": {
+    "date": "2027-01-30",
+    "season": "ordinary",
+    "liturgical_day": "公現後第4主日・土曜日",
+    "prayer_id": "PD-P524",
+    "meditation_id": "MD-0759r2",
+    "hymn_ids": [
+      "H21-531"
+    ]
+  },
+  "2027-01-31": {
+    "date": "2027-01-31",
+    "season": "ordinary",
+    "liturgical_day": "公現後第4主日",
+    "prayer_id": "PD-P955",
+    "meditation_id": "MD-0785r2",
+    "hymn_ids": [
+      "H21-527"
+    ]
+  },
+  "2027-02-01": {
+    "date": "2027-02-01",
+    "season": "ordinary",
+    "liturgical_day": "公現後第4主日・月曜日",
+    "prayer_id": "PD-P567",
+    "meditation_id": "MD-0752r2",
+    "hymn_ids": [
+      "H21-530"
+    ]
+  },
+  "2027-02-02": {
+    "date": "2027-02-02",
+    "season": "ordinary",
+    "liturgical_day": "公現後第4主日・火曜日",
+    "prayer_id": "PD-P213",
+    "meditation_id": "MD-0612r2",
+    "hymn_ids": [
+      "H21-528"
+    ]
+  },
+  "2027-02-03": {
+    "date": "2027-02-03",
+    "season": "ordinary",
+    "liturgical_day": "公現後第4主日・水曜日",
+    "prayer_id": "PD-P620",
+    "meditation_id": "MD-0280",
+    "hymn_ids": [
+      "H21-532"
+    ]
+  },
+  "2027-02-04": {
+    "date": "2027-02-04",
+    "season": "ordinary",
+    "liturgical_day": "主の変容・木曜日",
+    "prayer_id": "PD-P372",
+    "meditation_id": "MD-0741r2",
+    "hymn_ids": [
+      "H21-432"
+    ]
+  },
+  "2027-02-05": {
+    "date": "2027-02-05",
+    "season": "ordinary",
+    "liturgical_day": "主の変容・金曜日",
+    "prayer_id": "PD-P123",
+    "meditation_id": "MD-0145",
+    "hymn_ids": [
+      "H21-433"
+    ]
+  },
+  "2027-02-06": {
+    "date": "2027-02-06",
+    "season": "ordinary",
+    "liturgical_day": "主の変容・土曜日",
+    "prayer_id": "PD-P655",
+    "meditation_id": "MD-0400",
+    "hymn_ids": [
+      "H21-438"
+    ]
+  },
+  "2027-02-07": {
+    "date": "2027-02-07",
+    "season": "epiphany",
+    "liturgical_day": "主の変容",
+    "prayer_id": "PD-P056",
+    "meditation_id": "MD-0081",
+    "hymn_ids": [
+      "H21-285"
+    ]
+  },
+  "2027-02-08": {
+    "date": "2027-02-08",
+    "season": "ordinary",
+    "liturgical_day": "主の変容・月曜日",
+    "prayer_id": "PD-P487-X02",
+    "meditation_id": "MD-0798r2",
+    "hymn_ids": [
+      "H21-434"
+    ]
+  },
+  "2027-02-09": {
+    "date": "2027-02-09",
+    "season": "ordinary",
+    "liturgical_day": "主の変容・火曜日",
+    "prayer_id": "PD-P1126",
+    "meditation_id": "MD-0437",
+    "hymn_ids": [
+      "H21-431"
+    ]
+  },
+  "2027-02-10": {
+    "date": "2027-02-10",
+    "season": "lent",
+    "liturgical_day": "灰の水曜日",
+    "prayer_id": "PD-P969",
+    "meditation_id": "MD-0183",
+    "hymn_ids": [
+      "H21-445"
+    ]
+  },
+  "2027-02-11": {
+    "date": "2027-02-11",
+    "season": "lent",
+    "liturgical_day": "四旬節第1主日・木曜日",
+    "prayer_id": "PD-P590",
+    "meditation_id": "MD-0547",
+    "hymn_ids": [
+      "H21-022"
+    ]
+  },
+  "2027-02-12": {
+    "date": "2027-02-12",
+    "season": "lent",
+    "liturgical_day": "四旬節第1主日・金曜日",
+    "prayer_id": "PD-P607",
+    "meditation_id": "MD-0231",
+    "hymn_ids": [
+      "H21-023"
+    ]
+  },
+  "2027-02-13": {
+    "date": "2027-02-13",
+    "season": "lent",
+    "liturgical_day": "四旬節第1主日・土曜日",
+    "prayer_id": "PD-P212",
+    "meditation_id": "MD-0620r2",
+    "hymn_ids": [
+      "H21-441"
+    ]
+  },
+  "2027-02-14": {
+    "date": "2027-02-14",
+    "season": "lent",
+    "liturgical_day": "四旬節第1主日",
+    "prayer_id": "PD-P551",
+    "meditation_id": "MD-0786r2",
+    "hymn_ids": [
+      "H21-442"
+    ]
+  },
+  "2027-02-15": {
+    "date": "2027-02-15",
+    "season": "lent",
+    "liturgical_day": "四旬節第1主日・月曜日",
+    "prayer_id": "PD-P603",
+    "meditation_id": "MD-0637r2",
+    "hymn_ids": [
+      "H21-443"
+    ]
+  },
+  "2027-02-16": {
+    "date": "2027-02-16",
+    "season": "lent",
+    "liturgical_day": "四旬節第1主日・火曜日",
+    "prayer_id": "PD-P520",
+    "meditation_id": "MD-0317",
+    "hymn_ids": [
+      "H21-440"
+    ]
+  },
+  "2027-02-17": {
+    "date": "2027-02-17",
+    "season": "lent",
+    "liturgical_day": "四旬節第1主日・水曜日",
+    "prayer_id": "PD-P370",
+    "meditation_id": "MD-0170",
+    "hymn_ids": [
+      "H21-295"
+    ]
+  },
+  "2027-02-18": {
+    "date": "2027-02-18",
+    "season": "lent",
+    "liturgical_day": "四旬節第2主日・木曜日",
+    "prayer_id": "PD-P537",
+    "meditation_id": "MD-0513",
+    "hymn_ids": [
+      "H21-298"
+    ]
+  },
+  "2027-02-19": {
+    "date": "2027-02-19",
+    "season": "lent",
+    "liturgical_day": "四旬節第2主日・金曜日",
+    "prayer_id": "PD-P500",
+    "meditation_id": "MD-0570",
+    "hymn_ids": [
+      "H21-306"
+    ]
+  },
+  "2027-02-20": {
+    "date": "2027-02-20",
+    "season": "lent",
+    "liturgical_day": "四旬節第2主日・土曜日",
+    "prayer_id": "PD-P523",
+    "meditation_id": "MD-0760r2",
+    "hymn_ids": [
+      "H21-292"
+    ]
+  },
+  "2027-02-21": {
+    "date": "2027-02-21",
+    "season": "lent",
+    "liturgical_day": "四旬節第2主日",
+    "prayer_id": "PD-P755",
+    "meditation_id": "MD-0486",
+    "hymn_ids": [
+      "H21-302"
+    ]
+  },
+  "2027-02-22": {
+    "date": "2027-02-22",
+    "season": "lent",
+    "liturgical_day": "四旬節第2主日・月曜日",
+    "prayer_id": "PD-P500-X04",
+    "meditation_id": "MD-0647r2",
+    "hymn_ids": [
+      "H21-314"
+    ]
+  },
+  "2027-02-23": {
+    "date": "2027-02-23",
+    "season": "lent",
+    "liturgical_day": "四旬節第2主日・火曜日",
+    "prayer_id": "PD-P808",
+    "meditation_id": "MD-0732r2",
+    "hymn_ids": [
+      "H21-312"
+    ]
+  },
+  "2027-02-24": {
+    "date": "2027-02-24",
+    "season": "lent",
+    "liturgical_day": "四旬節第2主日・水曜日",
+    "prayer_id": "PD-P740",
+    "meditation_id": "MD-0644r2",
+    "hymn_ids": [
+      "H21-296"
+    ]
+  },
+  "2027-02-25": {
+    "date": "2027-02-25",
+    "season": "lent",
+    "liturgical_day": "四旬節第3主日・木曜日",
+    "prayer_id": "PD-P1060",
+    "meditation_id": "MD-0559",
+    "hymn_ids": [
+      "H21-023"
+    ]
+  },
+  "2027-02-26": {
+    "date": "2027-02-26",
+    "season": "lent",
+    "liturgical_day": "四旬節第3主日・金曜日",
+    "prayer_id": "PD-P580",
+    "meditation_id": "MD-0532",
+    "hymn_ids": [
+      "H21-445"
+    ]
+  },
+  "2027-02-27": {
+    "date": "2027-02-27",
+    "season": "lent",
+    "liturgical_day": "四旬節第3主日・土曜日",
+    "prayer_id": "PD-P853",
+    "meditation_id": "MD-0108",
+    "hymn_ids": [
+      "H21-442"
+    ]
+  },
+  "2027-02-28": {
+    "date": "2027-02-28",
+    "season": "lent",
+    "liturgical_day": "四旬節第3主日",
+    "prayer_id": "PD-P605",
+    "meditation_id": "MD-0236",
+    "hymn_ids": [
+      "H21-022"
+    ]
+  },
+  "2027-03-01": {
+    "date": "2027-03-01",
+    "season": "lent",
+    "liturgical_day": "四旬節第3主日・月曜日",
+    "prayer_id": "PD-P795",
+    "meditation_id": "MD-0635r2",
+    "hymn_ids": [
+      "H21-441"
+    ]
+  },
+  "2027-03-02": {
+    "date": "2027-03-02",
+    "season": "lent",
+    "liturgical_day": "四旬節第3主日・火曜日",
+    "prayer_id": "PD-P1064",
+    "meditation_id": "MD-0678r2",
+    "hymn_ids": [
+      "H21-443"
+    ]
+  },
+  "2027-03-03": {
+    "date": "2027-03-03",
+    "season": "lent",
+    "liturgical_day": "四旬節第3主日・水曜日",
+    "prayer_id": "PD-P569",
+    "meditation_id": "MD-0489",
+    "hymn_ids": [
+      "H21-440"
+    ]
+  },
+  "2027-03-04": {
+    "date": "2027-03-04",
+    "season": "lent",
+    "liturgical_day": "四旬節第4主日・木曜日",
+    "prayer_id": "PD-P852",
+    "meditation_id": "MD-0724r2",
+    "hymn_ids": [
+      "H21-299"
+    ]
+  },
+  "2027-03-05": {
+    "date": "2027-03-05",
+    "season": "lent",
+    "liturgical_day": "四旬節第4主日・金曜日",
+    "prayer_id": "PD-P761",
+    "meditation_id": "MD-0181",
+    "hymn_ids": [
+      "H21-293"
+    ]
+  },
+  "2027-03-06": {
+    "date": "2027-03-06",
+    "season": "lent",
+    "liturgical_day": "四旬節第4主日・土曜日",
+    "prayer_id": "PD-P640",
+    "meditation_id": "MD-0653r2",
+    "hymn_ids": [
+      "H21-304"
+    ]
+  },
+  "2027-03-07": {
+    "date": "2027-03-07",
+    "season": "lent",
+    "liturgical_day": "四旬節第4主日",
+    "prayer_id": "PD-P1188",
+    "meditation_id": "MD-0537",
+    "hymn_ids": [
+      "H21-294"
+    ]
+  },
+  "2027-03-08": {
+    "date": "2027-03-08",
+    "season": "lent",
+    "liturgical_day": "四旬節第4主日・月曜日",
+    "prayer_id": "PD-P692",
+    "meditation_id": "MD-0739r2",
+    "hymn_ids": [
+      "H21-311"
+    ]
+  },
+  "2027-03-09": {
+    "date": "2027-03-09",
+    "season": "lent",
+    "liturgical_day": "四旬節第4主日・火曜日",
+    "prayer_id": "PD-P233",
+    "meditation_id": "MD-0494",
+    "hymn_ids": [
+      "H21-309"
+    ]
+  },
+  "2027-03-10": {
+    "date": "2027-03-10",
+    "season": "lent",
+    "liturgical_day": "四旬節第4主日・水曜日",
+    "prayer_id": "PD-P752",
+    "meditation_id": "MD-0853r2",
+    "hymn_ids": [
+      "H21-445"
+    ]
+  },
+  "2027-03-11": {
+    "date": "2027-03-11",
+    "season": "lent",
+    "liturgical_day": "四旬節第5主日・木曜日",
+    "prayer_id": "PD-P1001",
+    "meditation_id": "MD-0651r2",
+    "hymn_ids": [
+      "H21-308"
+    ]
+  },
+  "2027-03-12": {
+    "date": "2027-03-12",
+    "season": "lent",
+    "liturgical_day": "四旬節第5主日・金曜日",
+    "prayer_id": "PD-P246",
+    "meditation_id": "MD-0447",
+    "hymn_ids": [
+      "H21-297"
+    ]
+  },
+  "2027-03-13": {
+    "date": "2027-03-13",
+    "season": "lent",
+    "liturgical_day": "四旬節第5主日・土曜日",
+    "prayer_id": "PD-P417",
+    "meditation_id": "MD-0491",
+    "hymn_ids": [
+      "H21-307"
+    ]
+  },
+  "2027-03-14": {
+    "date": "2027-03-14",
+    "season": "lent",
+    "liturgical_day": "四旬節第5主日",
+    "prayer_id": "PD-P782",
+    "meditation_id": "MD-0648r2",
+    "hymn_ids": [
+      "H21-300"
+    ]
+  },
+  "2027-03-15": {
+    "date": "2027-03-15",
+    "season": "lent",
+    "liturgical_day": "四旬節第5主日・月曜日",
+    "prayer_id": "PD-P944",
+    "meditation_id": "MD-0809r2",
+    "hymn_ids": [
+      "H21-313"
+    ]
+  },
+  "2027-03-16": {
+    "date": "2027-03-16",
+    "season": "lent",
+    "liturgical_day": "四旬節第5主日・火曜日",
+    "prayer_id": "PD-P769",
+    "meditation_id": "MD-0154",
+    "hymn_ids": [
+      "H21-299"
+    ]
+  },
+  "2027-03-17": {
+    "date": "2027-03-17",
+    "season": "lent",
+    "liturgical_day": "四旬節第5主日・水曜日",
+    "prayer_id": "PD-P690",
+    "meditation_id": "MD-0169",
+    "hymn_ids": [
+      "H21-310"
+    ]
+  },
+  "2027-03-18": {
+    "date": "2027-03-18",
+    "season": "lent",
+    "liturgical_day": "四旬節第6主日・木曜日",
+    "prayer_id": "PD-P256",
+    "meditation_id": "MD-0445",
+    "hymn_ids": [
+      "H21-302"
+    ]
+  },
+  "2027-03-19": {
+    "date": "2027-03-19",
+    "season": "lent",
+    "liturgical_day": "四旬節第6主日・金曜日",
+    "prayer_id": "PD-P519",
+    "meditation_id": "MD-0086",
+    "hymn_ids": [
+      "H21-314"
+    ]
+  },
+  "2027-03-20": {
+    "date": "2027-03-20",
+    "season": "lent",
+    "liturgical_day": "四旬節第6主日・土曜日",
+    "prayer_id": "PD-P652",
+    "meditation_id": "MD-0595r2",
+    "hymn_ids": [
+      "H21-298"
+    ]
+  },
+  "2027-03-21": {
+    "date": "2027-03-21",
+    "season": "lent",
+    "liturgical_day": "枝の主日・受難の主日",
+    "prayer_id": "PD-P376",
+    "meditation_id": "MD-0642r2",
+    "hymn_ids": [
+      "H21-304"
+    ]
+  },
+  "2027-03-22": {
+    "date": "2027-03-22",
+    "season": "lent",
+    "liturgical_day": "受難週の月曜日",
+    "prayer_id": "PD-P781",
+    "meditation_id": "MD-0046",
+    "hymn_ids": [
+      "H21-292"
+    ]
+  },
+  "2027-03-23": {
+    "date": "2027-03-23",
+    "season": "lent",
+    "liturgical_day": "受難週の火曜日",
+    "prayer_id": "PD-P518",
+    "meditation_id": "MD-0449",
+    "hymn_ids": [
+      "H21-312"
+    ]
+  },
+  "2027-03-24": {
+    "date": "2027-03-24",
+    "season": "lent",
+    "liturgical_day": "受難週の水曜日",
+    "prayer_id": "PD-P100",
+    "meditation_id": "MD-0362",
+    "hymn_ids": [
+      "H21-295"
+    ]
+  },
+  "2027-03-25": {
+    "date": "2027-03-25",
+    "season": "lent",
+    "liturgical_day": "聖木曜日",
+    "prayer_id": "PD-P1069",
+    "meditation_id": "MD-0586r2",
+    "hymn_ids": [
+      "H21-078"
+    ]
+  },
+  "2027-03-26": {
+    "date": "2027-03-26",
+    "season": "good_friday",
+    "liturgical_day": "聖金曜日",
+    "prayer_id": "PD-P003",
+    "meditation_id": "MD-0357",
+    "hymn_ids": [
+      "H21-296"
+    ]
+  },
+  "2027-03-27": {
+    "date": "2027-03-27",
+    "season": "good_friday",
+    "liturgical_day": "聖土曜日・復活徹夜祭",
+    "prayer_id": "PD-P555",
+    "meditation_id": "MD-0279",
+    "hymn_ids": [
+      "H21-318"
+    ]
+  },
+  "2027-03-28": {
+    "date": "2027-03-28",
+    "season": "easter",
+    "liturgical_day": "復活日",
+    "prayer_id": "PD-P398",
+    "meditation_id": "MD-0385",
+    "hymn_ids": [
+      "H21-320"
+    ]
+  },
+  "2027-03-29": {
+    "date": "2027-03-29",
+    "season": "easter",
+    "liturgical_day": "復活日・月曜日",
+    "prayer_id": "PD-P545",
+    "meditation_id": "MD-0316",
+    "hymn_ids": [
+      "H21-319"
+    ]
+  },
+  "2027-03-30": {
+    "date": "2027-03-30",
+    "season": "easter",
+    "liturgical_day": "復活日・火曜日",
+    "prayer_id": "PD-P552",
+    "meditation_id": "MD-0288",
+    "hymn_ids": [
+      "H21-333"
+    ]
+  },
+  "2027-03-31": {
+    "date": "2027-03-31",
+    "season": "easter",
+    "liturgical_day": "復活日・水曜日",
+    "prayer_id": "PD-P833",
+    "meditation_id": "MD-0229",
+    "hymn_ids": [
+      "H21-323"
+    ]
+  },
+  "2027-04-01": {
+    "date": "2027-04-01",
+    "season": "easter",
+    "liturgical_day": "復活節第2主日・木曜日",
+    "prayer_id": "PD-P556",
+    "meditation_id": "MD-0289",
+    "hymn_ids": [
+      "H21-326"
+    ]
+  },
+  "2027-04-02": {
+    "date": "2027-04-02",
+    "season": "easter",
+    "liturgical_day": "復活節第2主日・金曜日",
+    "prayer_id": "PD-P563",
+    "meditation_id": "MD-0607r2",
+    "hymn_ids": [
+      "H21-325"
+    ]
+  },
+  "2027-04-03": {
+    "date": "2027-04-03",
+    "season": "easter",
+    "liturgical_day": "復活節第2主日・土曜日",
+    "prayer_id": "PD-P742",
+    "meditation_id": "MD-0683r2",
+    "hymn_ids": [
+      "H21-324"
+    ]
+  },
+  "2027-04-04": {
+    "date": "2027-04-04",
+    "season": "easter",
+    "liturgical_day": "復活節第2主日",
+    "prayer_id": "PD-P167",
+    "meditation_id": "MD-0182",
+    "hymn_ids": [
+      "H21-327"
+    ]
+  },
+  "2027-04-05": {
+    "date": "2027-04-05",
+    "season": "easter",
+    "liturgical_day": "復活節第2主日・月曜日",
+    "prayer_id": "PD-P577",
+    "meditation_id": "MD-0527",
+    "hymn_ids": [
+      "H21-317"
+    ]
+  },
+  "2027-04-06": {
+    "date": "2027-04-06",
+    "season": "easter",
+    "liturgical_day": "復活節第2主日・火曜日",
+    "prayer_id": "PD-P010",
+    "meditation_id": "MD-0237",
+    "hymn_ids": [
+      "H21-329"
+    ]
+  },
+  "2027-04-07": {
+    "date": "2027-04-07",
+    "season": "easter",
+    "liturgical_day": "復活節第2主日・水曜日",
+    "prayer_id": "PD-P926",
+    "meditation_id": "MD-0339",
+    "hymn_ids": [
+      "H21-328"
+    ]
+  },
+  "2027-04-08": {
+    "date": "2027-04-08",
+    "season": "easter",
+    "liturgical_day": "復活節第3主日・木曜日",
+    "prayer_id": "PD-P525",
+    "meditation_id": "MD-0073",
+    "hymn_ids": [
+      "H21-316"
+    ]
+  },
+  "2027-04-09": {
+    "date": "2027-04-09",
+    "season": "easter",
+    "liturgical_day": "復活節第3主日・金曜日",
+    "prayer_id": "PD-P535",
+    "meditation_id": "MD-0217",
+    "hymn_ids": [
+      "H21-321"
+    ]
+  },
+  "2027-04-10": {
+    "date": "2027-04-10",
+    "season": "easter",
+    "liturgical_day": "復活節第3主日・土曜日",
+    "prayer_id": "PD-P630",
+    "meditation_id": "MD-0776r2",
+    "hymn_ids": [
+      "H21-322"
+    ]
+  },
+  "2027-04-11": {
+    "date": "2027-04-11",
+    "season": "easter",
+    "liturgical_day": "復活節第3主日",
+    "prayer_id": "PD-P704",
+    "meditation_id": "MD-0685r2",
+    "hymn_ids": [
+      "H21-320"
+    ]
+  },
+  "2027-04-12": {
+    "date": "2027-04-12",
+    "season": "easter",
+    "liturgical_day": "復活節第3主日・月曜日",
+    "prayer_id": "PD-P813",
+    "meditation_id": "MD-0137",
+    "hymn_ids": [
+      "H21-318"
+    ]
+  },
+  "2027-04-13": {
+    "date": "2027-04-13",
+    "season": "easter",
+    "liturgical_day": "復活節第3主日・火曜日",
+    "prayer_id": "PD-P1156",
+    "meditation_id": "MD-0350",
+    "hymn_ids": [
+      "H21-333"
+    ]
+  },
+  "2027-04-14": {
+    "date": "2027-04-14",
+    "season": "easter",
+    "liturgical_day": "復活節第3主日・水曜日",
+    "prayer_id": "PD-P1000",
+    "meditation_id": "MD-0470",
+    "hymn_ids": [
+      "H21-319"
+    ]
+  },
+  "2027-04-15": {
+    "date": "2027-04-15",
+    "season": "easter",
+    "liturgical_day": "復活節第4主日・木曜日",
+    "prayer_id": "PD-P387",
+    "meditation_id": "MD-0718r2",
+    "hymn_ids": [
+      "H21-571"
+    ]
+  },
+  "2027-04-16": {
+    "date": "2027-04-16",
+    "season": "easter",
+    "liturgical_day": "復活節第4主日・金曜日",
+    "prayer_id": "PD-P006",
+    "meditation_id": "MD-0546",
+    "hymn_ids": [
+      "H21-573"
+    ]
+  },
+  "2027-04-17": {
+    "date": "2027-04-17",
+    "season": "easter",
+    "liturgical_day": "復活節第4主日・土曜日",
+    "prayer_id": "PD-P696",
+    "meditation_id": "MD-0285",
+    "hymn_ids": [
+      "H21-574"
+    ]
+  },
+  "2027-04-18": {
+    "date": "2027-04-18",
+    "season": "easter",
+    "liturgical_day": "復活節第4主日",
+    "prayer_id": "PD-P724",
+    "meditation_id": "MD-0195",
+    "hymn_ids": [
+      "H21-337"
+    ]
+  },
+  "2027-04-19": {
+    "date": "2027-04-19",
+    "season": "easter",
+    "liturgical_day": "復活節第4主日・月曜日",
+    "prayer_id": "PD-P418",
+    "meditation_id": "MD-0745r2",
+    "hymn_ids": [
+      "H21-569"
+    ]
+  },
+  "2027-04-20": {
+    "date": "2027-04-20",
+    "season": "easter",
+    "liturgical_day": "復活節第4主日・火曜日",
+    "prayer_id": "PD-P610",
+    "meditation_id": "MD-0521",
+    "hymn_ids": [
+      "H21-572"
+    ]
+  },
+  "2027-04-21": {
+    "date": "2027-04-21",
+    "season": "easter",
+    "liturgical_day": "復活節第4主日・水曜日",
+    "prayer_id": "PD-P965",
+    "meditation_id": "MD-0666r2",
+    "hymn_ids": [
+      "H21-570"
+    ]
+  },
+  "2027-04-22": {
+    "date": "2027-04-22",
+    "season": "easter",
+    "liturgical_day": "復活節第5主日・木曜日",
+    "prayer_id": "PD-P421-X03",
+    "meditation_id": "MD-0256",
+    "hymn_ids": [
+      "H21-321"
+    ]
+  },
+  "2027-04-23": {
+    "date": "2027-04-23",
+    "season": "easter",
+    "liturgical_day": "復活節第5主日・金曜日",
+    "prayer_id": "PD-P252",
+    "meditation_id": "MD-0384",
+    "hymn_ids": [
+      "H21-323"
+    ]
+  },
+  "2027-04-24": {
+    "date": "2027-04-24",
+    "season": "easter",
+    "liturgical_day": "復活節第5主日・土曜日",
+    "prayer_id": "PD-P730",
+    "meditation_id": "MD-0363",
+    "hymn_ids": [
+      "H21-317"
+    ]
+  },
+  "2027-04-25": {
+    "date": "2027-04-25",
+    "season": "easter",
+    "liturgical_day": "復活節第5主日",
+    "prayer_id": "PD-P543",
+    "meditation_id": "MD-0757r2",
+    "hymn_ids": [
+      "H21-329"
+    ]
+  },
+  "2027-04-26": {
+    "date": "2027-04-26",
+    "season": "easter",
+    "liturgical_day": "復活節第5主日・月曜日",
+    "prayer_id": "PD-P1091",
+    "meditation_id": "MD-0341",
+    "hymn_ids": [
+      "H21-322"
+    ]
+  },
+  "2027-04-27": {
+    "date": "2027-04-27",
+    "season": "easter",
+    "liturgical_day": "復活節第5主日・火曜日",
+    "prayer_id": "PD-P874",
+    "meditation_id": "MD-0383",
+    "hymn_ids": [
+      "H21-327"
+    ]
+  },
+  "2027-04-28": {
+    "date": "2027-04-28",
+    "season": "easter",
+    "liturgical_day": "復活節第5主日・水曜日",
+    "prayer_id": "PD-P930",
+    "meditation_id": "MD-0468",
+    "hymn_ids": [
+      "H21-324"
+    ]
+  },
+  "2027-04-29": {
+    "date": "2027-04-29",
+    "season": "easter",
+    "liturgical_day": "復活節第6主日・木曜日",
+    "prayer_id": "PD-P618",
+    "meditation_id": "MD-0613r2",
+    "hymn_ids": [
+      "H21-336"
+    ]
+  },
+  "2027-04-30": {
+    "date": "2027-04-30",
+    "season": "easter",
+    "liturgical_day": "復活節第6主日・金曜日",
+    "prayer_id": "PD-P199",
+    "meditation_id": "MD-0581r2",
+    "hymn_ids": [
+      "H21-574"
+    ]
+  },
+  "2027-05-01": {
+    "date": "2027-05-01",
+    "season": "easter",
+    "liturgical_day": "復活節第6主日・土曜日",
+    "prayer_id": "PD-P862",
+    "meditation_id": "MD-0515",
+    "hymn_ids": [
+      "H21-316"
+    ]
+  },
+  "2027-05-02": {
+    "date": "2027-05-02",
+    "season": "easter",
+    "liturgical_day": "復活節第6主日",
+    "prayer_id": "PD-P490",
+    "meditation_id": "MD-0606r2",
+    "hymn_ids": [
+      "H21-328"
+    ]
+  },
+  "2027-05-03": {
+    "date": "2027-05-03",
+    "season": "easter",
+    "liturgical_day": "復活節第6主日・月曜日",
+    "prayer_id": "PD-P1007r2",
+    "meditation_id": "MD-0466",
+    "hymn_ids": [
+      "H21-337"
+    ]
+  },
+  "2027-05-04": {
+    "date": "2027-05-04",
+    "season": "easter",
+    "liturgical_day": "復活節第6主日・火曜日",
+    "prayer_id": "PD-P200",
+    "meditation_id": "MD-0624r2",
+    "hymn_ids": [
+      "H21-326"
+    ]
+  },
+  "2027-05-05": {
+    "date": "2027-05-05",
+    "season": "easter",
+    "liturgical_day": "復活節第6主日・水曜日",
+    "prayer_id": "PD-P837",
+    "meditation_id": "MD-0740r2",
+    "hymn_ids": [
+      "H21-571"
+    ]
+  },
+  "2027-05-06": {
+    "date": "2027-05-06",
+    "season": "easter",
+    "liturgical_day": "主の昇天",
+    "prayer_id": "PD-P501",
+    "meditation_id": "MD-0578r2",
+    "hymn_ids": [
+      "H21-336"
+    ]
+  },
+  "2027-05-07": {
+    "date": "2027-05-07",
+    "season": "easter",
+    "liturgical_day": "復活節第7主日・金曜日",
+    "prayer_id": "PD-P589",
+    "meditation_id": "MD-0617r2",
+    "hymn_ids": [
+      "H21-569"
+    ]
+  },
+  "2027-05-08": {
+    "date": "2027-05-08",
+    "season": "easter",
+    "liturgical_day": "復活節第7主日・土曜日",
+    "prayer_id": "PD-P426",
+    "meditation_id": "MD-0329",
+    "hymn_ids": [
+      "H21-325"
+    ]
+  },
+  "2027-05-09": {
+    "date": "2027-05-09",
+    "season": "easter",
+    "liturgical_day": "復活節第7主日",
+    "prayer_id": "PD-P238",
+    "meditation_id": "MD-0524",
+    "hymn_ids": [
+      "H21-570"
+    ]
+  },
+  "2027-05-10": {
+    "date": "2027-05-10",
+    "season": "easter",
+    "liturgical_day": "復活節第7主日・月曜日",
+    "prayer_id": "PD-P770",
+    "meditation_id": "MD-0469",
+    "hymn_ids": [
+      "H21-572"
+    ]
+  },
+  "2027-05-11": {
+    "date": "2027-05-11",
+    "season": "easter",
+    "liturgical_day": "復活節第7主日・火曜日",
+    "prayer_id": "PD-P738",
+    "meditation_id": "MD-0490",
+    "hymn_ids": [
+      "H21-573"
+    ]
+  },
+  "2027-05-12": {
+    "date": "2027-05-12",
+    "season": "easter",
+    "liturgical_day": "復活節第7主日・水曜日",
+    "prayer_id": "PD-P632",
+    "meditation_id": "MD-0682r2",
+    "hymn_ids": [
+      "H21-319"
+    ]
+  },
+  "2027-05-13": {
+    "date": "2027-05-13",
+    "season": "easter",
+    "liturgical_day": "聖霊降臨日・木曜日",
+    "prayer_id": "PD-P608",
+    "meditation_id": "MD-0381",
+    "hymn_ids": [
+      "H21-323"
+    ]
+  },
+  "2027-05-14": {
+    "date": "2027-05-14",
+    "season": "easter",
+    "liturgical_day": "聖霊降臨日・金曜日",
+    "prayer_id": "PD-P729",
+    "meditation_id": "MD-0519",
+    "hymn_ids": [
+      "H21-317"
+    ]
+  },
+  "2027-05-15": {
+    "date": "2027-05-15",
+    "season": "easter",
+    "liturgical_day": "聖霊降臨日・土曜日",
+    "prayer_id": "PD-P793",
+    "meditation_id": "MD-0257",
+    "hymn_ids": [
+      "H21-321"
+    ]
+  },
+  "2027-05-16": {
+    "date": "2027-05-16",
+    "season": "pentecost",
+    "liturgical_day": "聖霊降臨日",
+    "prayer_id": "PD-P1128",
+    "meditation_id": "MD-0224",
+    "hymn_ids": [
+      "H21-342"
+    ]
+  },
+  "2027-05-17": {
+    "date": "2027-05-17",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後・月曜日",
+    "prayer_id": "PD-P764",
+    "meditation_id": "MD-0227",
+    "hymn_ids": [
+      "H21-466"
+    ]
+  },
+  "2027-05-18": {
+    "date": "2027-05-18",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後・火曜日",
+    "prayer_id": "PD-P794",
+    "meditation_id": "MD-0520",
+    "hymn_ids": [
+      "H21-451"
+    ]
+  },
+  "2027-05-19": {
+    "date": "2027-05-19",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後・水曜日",
+    "prayer_id": "PD-P1127",
+    "meditation_id": "MD-0228",
+    "hymn_ids": [
+      "H21-450"
+    ]
+  },
+  "2027-05-20": {
+    "date": "2027-05-20",
+    "season": "ordinary",
+    "liturgical_day": "三位一体の主日・木曜日",
+    "prayer_id": "PD-P133",
+    "meditation_id": "MD-0125",
+    "hymn_ids": [
+      "H21-540"
+    ]
+  },
+  "2027-05-21": {
+    "date": "2027-05-21",
+    "season": "ordinary",
+    "liturgical_day": "三位一体の主日・金曜日",
+    "prayer_id": "PD-P210",
+    "meditation_id": "MD-0881r2",
+    "hymn_ids": [
+      "H21-491"
+    ]
+  },
+  "2027-05-22": {
+    "date": "2027-05-22",
+    "season": "ordinary",
+    "liturgical_day": "三位一体の主日・土曜日",
+    "prayer_id": "PD-P165",
+    "meditation_id": "MD-0330",
+    "hymn_ids": [
+      "H21-025"
+    ]
+  },
+  "2027-05-23": {
+    "date": "2027-05-23",
+    "season": "trinity",
+    "liturgical_day": "三位一体の主日",
+    "prayer_id": "PD-P912",
+    "meditation_id": "MD-0114",
+    "hymn_ids": [
+      "H21-352"
+    ]
+  },
+  "2027-05-24": {
+    "date": "2027-05-24",
+    "season": "ordinary",
+    "liturgical_day": "三位一体の主日・月曜日",
+    "prayer_id": "PD-P103",
+    "meditation_id": "MD-0756r2",
+    "hymn_ids": [
+      "H21-511"
+    ]
+  },
+  "2027-05-25": {
+    "date": "2027-05-25",
+    "season": "ordinary",
+    "liturgical_day": "三位一体の主日・火曜日",
+    "prayer_id": "PD-P120",
+    "meditation_id": "MD-0113",
+    "hymn_ids": [
+      "H21-030"
+    ]
+  },
+  "2027-05-26": {
+    "date": "2027-05-26",
+    "season": "ordinary",
+    "liturgical_day": "三位一体の主日・水曜日",
+    "prayer_id": "PD-P1020",
+    "meditation_id": "MD-0536",
+    "hymn_ids": [
+      "H21-455"
+    ]
+  },
+  "2027-05-27": {
+    "date": "2027-05-27",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第3主日・木曜日",
+    "prayer_id": "PD-P448",
+    "meditation_id": "MD-0492",
+    "hymn_ids": [
+      "H21-467"
+    ]
+  },
+  "2027-05-28": {
+    "date": "2027-05-28",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第3主日・金曜日",
+    "prayer_id": "PD-P1007",
+    "meditation_id": "MD-0702r2",
+    "hymn_ids": [
+      "H21-456"
+    ]
+  },
+  "2027-05-29": {
+    "date": "2027-05-29",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第3主日・土曜日",
+    "prayer_id": "PD-P604",
+    "meditation_id": "MD-0326",
+    "hymn_ids": [
+      "H21-454"
+    ]
+  },
+  "2027-05-30": {
+    "date": "2027-05-30",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第3主日",
+    "prayer_id": "PD-P745",
+    "meditation_id": "MD-0422",
+    "hymn_ids": [
+      "H21-463"
+    ]
+  },
+  "2027-05-31": {
+    "date": "2027-05-31",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第3主日・月曜日",
+    "prayer_id": "PD-P008",
+    "meditation_id": "MD-0310",
+    "hymn_ids": [
+      "H21-462"
+    ]
+  },
+  "2027-06-01": {
+    "date": "2027-06-01",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第3主日・火曜日",
+    "prayer_id": "PD-P1003",
+    "meditation_id": "MD-0188",
+    "hymn_ids": [
+      "H21-461"
+    ]
+  },
+  "2027-06-02": {
+    "date": "2027-06-02",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第3主日・水曜日",
+    "prayer_id": "PD-P832",
+    "meditation_id": "MD-0420",
+    "hymn_ids": [
+      "H21-464"
+    ]
+  },
+  "2027-06-03": {
+    "date": "2027-06-03",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第4主日・木曜日",
+    "prayer_id": "PD-P949",
+    "meditation_id": "MD-0671r2",
+    "hymn_ids": [
+      "H21-514"
+    ]
+  },
+  "2027-06-04": {
+    "date": "2027-06-04",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第4主日・金曜日",
+    "prayer_id": "PD-P850",
+    "meditation_id": "MD-0580r2",
+    "hymn_ids": [
+      "H21-507"
+    ]
+  },
+  "2027-06-05": {
+    "date": "2027-06-05",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第4主日・土曜日",
+    "prayer_id": "PD-P788",
+    "meditation_id": "MD-0587r2",
+    "hymn_ids": [
+      "H21-515"
+    ]
+  },
+  "2027-06-06": {
+    "date": "2027-06-06",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第4主日",
+    "prayer_id": "PD-P677",
+    "meditation_id": "MD-0453",
+    "hymn_ids": [
+      "H21-512"
+    ]
+  },
+  "2027-06-07": {
+    "date": "2027-06-07",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第4主日・月曜日",
+    "prayer_id": "PD-P255",
+    "meditation_id": "MD-0382",
+    "hymn_ids": [
+      "H21-510"
+    ]
+  },
+  "2027-06-08": {
+    "date": "2027-06-08",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第4主日・火曜日",
+    "prayer_id": "PD-P486",
+    "meditation_id": "MD-0299",
+    "hymn_ids": [
+      "H21-506"
+    ]
+  },
+  "2027-06-09": {
+    "date": "2027-06-09",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第4主日・水曜日",
+    "prayer_id": "PD-P935",
+    "meditation_id": "MD-0473",
+    "hymn_ids": [
+      "H21-503"
+    ]
+  },
+  "2027-06-10": {
+    "date": "2027-06-10",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第5主日・木曜日",
+    "prayer_id": "PD-P743",
+    "meditation_id": "MD-0493",
+    "hymn_ids": [
+      "H21-518"
+    ]
+  },
+  "2027-06-11": {
+    "date": "2027-06-11",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第5主日・金曜日",
+    "prayer_id": "PD-P972",
+    "meditation_id": "MD-0162",
+    "hymn_ids": [
+      "H21-521"
+    ]
+  },
+  "2027-06-12": {
+    "date": "2027-06-12",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第5主日・土曜日",
+    "prayer_id": "PD-P720",
+    "meditation_id": "MD-0174",
+    "hymn_ids": [
+      "H21-520"
+    ]
+  },
+  "2027-06-13": {
+    "date": "2027-06-13",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第5主日",
+    "prayer_id": "PD-P538",
+    "meditation_id": "MD-0347",
+    "hymn_ids": [
+      "H21-513"
+    ]
+  },
+  "2027-06-14": {
+    "date": "2027-06-14",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第5主日・月曜日",
+    "prayer_id": "PD-P258",
+    "meditation_id": "MD-0854r2",
+    "hymn_ids": [
+      "H21-519"
+    ]
+  },
+  "2027-06-15": {
+    "date": "2027-06-15",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第5主日・火曜日",
+    "prayer_id": "PD-P1004",
+    "meditation_id": "MD-0153",
+    "hymn_ids": [
+      "H21-516"
+    ]
+  },
+  "2027-06-16": {
+    "date": "2027-06-16",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第5主日・水曜日",
+    "prayer_id": "PD-P235",
+    "meditation_id": "MD-0022",
+    "hymn_ids": [
+      "H21-517"
+    ]
+  },
+  "2027-06-17": {
+    "date": "2027-06-17",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第6主日・木曜日",
+    "prayer_id": "PD-P650",
+    "meditation_id": "MD-0514",
+    "hymn_ids": [
+      "H21-526"
+    ]
+  },
+  "2027-06-18": {
+    "date": "2027-06-18",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第6主日・金曜日",
+    "prayer_id": "PD-P214",
+    "meditation_id": "MD-0267",
+    "hymn_ids": [
+      "H21-525"
+    ]
+  },
+  "2027-06-19": {
+    "date": "2027-06-19",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第6主日・土曜日",
+    "prayer_id": "PD-P242",
+    "meditation_id": "MD-0557",
+    "hymn_ids": [
+      "H21-528"
+    ]
+  },
+  "2027-06-20": {
+    "date": "2027-06-20",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第6主日",
+    "prayer_id": "PD-P658",
+    "meditation_id": "MD-0815r2",
+    "hymn_ids": [
+      "H21-531"
+    ]
+  },
+  "2027-06-21": {
+    "date": "2027-06-21",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第6主日・月曜日",
+    "prayer_id": "PD-P689",
+    "meditation_id": "MD-0858r2",
+    "hymn_ids": [
+      "H21-530"
+    ]
+  },
+  "2027-06-22": {
+    "date": "2027-06-22",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第6主日・火曜日",
+    "prayer_id": "PD-P201",
+    "meditation_id": "MD-0254",
+    "hymn_ids": [
+      "H21-527"
+    ]
+  },
+  "2027-06-23": {
+    "date": "2027-06-23",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第6主日・水曜日",
+    "prayer_id": "PD-P089",
+    "meditation_id": "MD-0518",
+    "hymn_ids": [
+      "H21-529"
+    ]
+  },
+  "2027-06-24": {
+    "date": "2027-06-24",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第7主日・木曜日",
+    "prayer_id": "PD-P751",
+    "meditation_id": "MD-0454",
+    "hymn_ids": [
+      "H21-504"
+    ]
+  },
+  "2027-06-25": {
+    "date": "2027-06-25",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第7主日・金曜日",
+    "prayer_id": "PD-P635",
+    "meditation_id": "MD-0528",
+    "hymn_ids": [
+      "H21-505"
+    ]
+  },
+  "2027-06-26": {
+    "date": "2027-06-26",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第7主日・土曜日",
+    "prayer_id": "PD-P521",
+    "meditation_id": "MD-0477",
+    "hymn_ids": [
+      "H21-508"
+    ]
+  },
+  "2027-06-27": {
+    "date": "2027-06-27",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第7主日",
+    "prayer_id": "PD-P678",
+    "meditation_id": "MD-0097",
+    "hymn_ids": [
+      "H21-502"
+    ]
+  },
+  "2027-06-28": {
+    "date": "2027-06-28",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第7主日・月曜日",
+    "prayer_id": "PD-P851",
+    "meditation_id": "MD-0684r2",
+    "hymn_ids": [
+      "H21-518"
+    ]
+  },
+  "2027-06-29": {
+    "date": "2027-06-29",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第7主日・火曜日",
+    "prayer_id": "PD-P169",
+    "meditation_id": "MD-0618r2",
+    "hymn_ids": [
+      "H21-430"
+    ]
+  },
+  "2027-06-30": {
+    "date": "2027-06-30",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第7主日・水曜日",
+    "prayer_id": "PD-P568",
+    "meditation_id": "MD-0723r2",
+    "hymn_ids": [
+      "H21-519"
+    ]
+  },
+  "2027-07-01": {
+    "date": "2027-07-01",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第8主日・木曜日",
+    "prayer_id": "PD-P585",
+    "meditation_id": "MD-0722r2",
+    "hymn_ids": [
+      "H21-412"
+    ]
+  },
+  "2027-07-02": {
+    "date": "2027-07-02",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第8主日・金曜日",
+    "prayer_id": "PD-P485-X04",
+    "meditation_id": "MD-0589r2",
+    "hymn_ids": [
+      "H21-411"
+    ]
+  },
+  "2027-07-03": {
+    "date": "2027-07-03",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第8主日・土曜日",
+    "prayer_id": "PD-P722",
+    "meditation_id": "MD-0526",
+    "hymn_ids": [
+      "H21-416"
+    ]
+  },
+  "2027-07-04": {
+    "date": "2027-07-04",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第8主日",
+    "prayer_id": "PD-P676",
+    "meditation_id": "MD-0720r2",
+    "hymn_ids": [
+      "H21-410"
+    ]
+  },
+  "2027-07-05": {
+    "date": "2027-07-05",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第8主日・月曜日",
+    "prayer_id": "PD-P726",
+    "meditation_id": "MD-0475",
+    "hymn_ids": [
+      "H21-422"
+    ]
+  },
+  "2027-07-06": {
+    "date": "2027-07-06",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第8主日・火曜日",
+    "prayer_id": "PD-P854",
+    "meditation_id": "MD-0539",
+    "hymn_ids": [
+      "H21-061"
+    ]
+  },
+  "2027-07-07": {
+    "date": "2027-07-07",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第8主日・水曜日",
+    "prayer_id": "PD-P1146",
+    "meditation_id": "MD-0632r2",
+    "hymn_ids": [
+      "H21-029"
+    ]
+  },
+  "2027-07-08": {
+    "date": "2027-07-08",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第9主日・木曜日",
+    "prayer_id": "PD-P377",
+    "meditation_id": "MD-0394",
+    "hymn_ids": [
+      "H21-392"
+    ]
+  },
+  "2027-07-09": {
+    "date": "2027-07-09",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第9主日・金曜日",
+    "prayer_id": "PD-P236",
+    "meditation_id": "MD-0166",
+    "hymn_ids": [
+      "H21-394"
+    ]
+  },
+  "2027-07-10": {
+    "date": "2027-07-10",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第9主日・土曜日",
+    "prayer_id": "PD-P1028",
+    "meditation_id": "MD-0233",
+    "hymn_ids": [
+      "H21-395"
+    ]
+  },
+  "2027-07-11": {
+    "date": "2027-07-11",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第9主日",
+    "prayer_id": "PD-P579",
+    "meditation_id": "MD-0604r2",
+    "hymn_ids": [
+      "H21-390"
+    ]
+  },
+  "2027-07-12": {
+    "date": "2027-07-12",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第9主日・月曜日",
+    "prayer_id": "PD-P415",
+    "meditation_id": "MD-0240",
+    "hymn_ids": [
+      "H21-393"
+    ]
+  },
+  "2027-07-13": {
+    "date": "2027-07-13",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第9主日・火曜日",
+    "prayer_id": "PD-P645",
+    "meditation_id": "MD-0392",
+    "hymn_ids": [
+      "H21-391"
+    ]
+  },
+  "2027-07-14": {
+    "date": "2027-07-14",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第9主日・水曜日",
+    "prayer_id": "PD-P1070",
+    "meditation_id": "MD-0015",
+    "hymn_ids": [
+      "H21-412"
+    ]
+  },
+  "2027-07-15": {
+    "date": "2027-07-15",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第10主日・木曜日",
+    "prayer_id": "PD-P449",
+    "meditation_id": "MD-0656r2",
+    "hymn_ids": [
+      "H21-460"
+    ]
+  },
+  "2027-07-16": {
+    "date": "2027-07-16",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第10主日・金曜日",
+    "prayer_id": "PD-P864",
+    "meditation_id": "MD-0118",
+    "hymn_ids": [
+      "H21-459"
+    ]
+  },
+  "2027-07-17": {
+    "date": "2027-07-17",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第10主日・土曜日",
+    "prayer_id": "PD-P803",
+    "meditation_id": "MD-0700r2",
+    "hymn_ids": [
+      "H21-458"
+    ]
+  },
+  "2027-07-18": {
+    "date": "2027-07-18",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第10主日",
+    "prayer_id": "PD-P807",
+    "meditation_id": "MD-0766r2",
+    "hymn_ids": [
+      "H21-465"
+    ]
+  },
+  "2027-07-19": {
+    "date": "2027-07-19",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第10主日・月曜日",
+    "prayer_id": "PD-P414",
+    "meditation_id": "MD-0636r2",
+    "hymn_ids": [
+      "H21-457"
+    ]
+  },
+  "2027-07-20": {
+    "date": "2027-07-20",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第10主日・火曜日",
+    "prayer_id": "PD-P582",
+    "meditation_id": "MD-0085",
+    "hymn_ids": [
+      "H21-468"
+    ]
+  },
+  "2027-07-21": {
+    "date": "2027-07-21",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第10主日・水曜日",
+    "prayer_id": "PD-P032",
+    "meditation_id": "MD-0511",
+    "hymn_ids": [
+      "H21-464"
+    ]
+  },
+  "2027-07-22": {
+    "date": "2027-07-22",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第11主日・木曜日",
+    "prayer_id": "PD-P122",
+    "meditation_id": "MD-0733r2",
+    "hymn_ids": [
+      "H21-479"
+    ]
+  },
+  "2027-07-23": {
+    "date": "2027-07-23",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第11主日・金曜日",
+    "prayer_id": "PD-P599",
+    "meditation_id": "MD-0308",
+    "hymn_ids": [
+      "H21-487"
+    ]
+  },
+  "2027-07-24": {
+    "date": "2027-07-24",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第11主日・土曜日",
+    "prayer_id": "PD-P203",
+    "meditation_id": "MD-0887r2",
+    "hymn_ids": [
+      "H21-476"
+    ]
+  },
+  "2027-07-25": {
+    "date": "2027-07-25",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第11主日",
+    "prayer_id": "PD-P014",
+    "meditation_id": "MD-0594r2",
+    "hymn_ids": [
+      "H21-475"
+    ]
+  },
+  "2027-07-26": {
+    "date": "2027-07-26",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第11主日・月曜日",
+    "prayer_id": "PD-P547",
+    "meditation_id": "MD-0435",
+    "hymn_ids": [
+      "H21-482"
+    ]
+  },
+  "2027-07-27": {
+    "date": "2027-07-27",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第11主日・火曜日",
+    "prayer_id": "PD-P766",
+    "meditation_id": "MD-0734r2",
+    "hymn_ids": [
+      "H21-477"
+    ]
+  },
+  "2027-07-28": {
+    "date": "2027-07-28",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第11主日・水曜日",
+    "prayer_id": "PD-P544",
+    "meditation_id": "MD-0770r2",
+    "hymn_ids": [
+      "H21-481"
+    ]
+  },
+  "2027-07-29": {
+    "date": "2027-07-29",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第12主日・木曜日",
+    "prayer_id": "PD-P806",
+    "meditation_id": "MD-0429",
+    "hymn_ids": [
+      "H21-448"
+    ]
+  },
+  "2027-07-30": {
+    "date": "2027-07-30",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第12主日・金曜日",
+    "prayer_id": "PD-P1100",
+    "meditation_id": "MD-0419",
+    "hymn_ids": [
+      "H21-447"
+    ]
+  },
+  "2027-07-31": {
+    "date": "2027-07-31",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第12主日・土曜日",
+    "prayer_id": "PD-P657",
+    "meditation_id": "MD-0882r2",
+    "hymn_ids": [
+      "H21-449"
+    ]
+  },
+  "2027-08-01": {
+    "date": "2027-08-01",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第12主日",
+    "prayer_id": "PD-P866",
+    "meditation_id": "MD-0344",
+    "hymn_ids": [
+      "H21-460"
+    ]
+  },
+  "2027-08-02": {
+    "date": "2027-08-02",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第12主日・月曜日",
+    "prayer_id": "PD-P744",
+    "meditation_id": "MD-0791r2",
+    "hymn_ids": [
+      "H21-458"
+    ]
+  },
+  "2027-08-03": {
+    "date": "2027-08-03",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第12主日・火曜日",
+    "prayer_id": "PD-P393",
+    "meditation_id": "MD-0619r2",
+    "hymn_ids": [
+      "H21-462"
+    ]
+  },
+  "2027-08-04": {
+    "date": "2027-08-04",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第12主日・水曜日",
+    "prayer_id": "PD-P030",
+    "meditation_id": "MD-0627r2",
+    "hymn_ids": [
+      "H21-459"
+    ]
+  },
+  "2027-08-05": {
+    "date": "2027-08-05",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第13主日・木曜日",
+    "prayer_id": "PD-P002",
+    "meditation_id": "MD-0300",
+    "hymn_ids": [
+      "H21-515"
+    ]
+  },
+  "2027-08-06": {
+    "date": "2027-08-06",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第13主日・金曜日",
+    "prayer_id": "PD-P060",
+    "meditation_id": "MD-0337",
+    "hymn_ids": [
+      "H21-516"
+    ]
+  },
+  "2027-08-07": {
+    "date": "2027-08-07",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第13主日・土曜日",
+    "prayer_id": "PD-P232",
+    "meditation_id": "MD-0813r2",
+    "hymn_ids": [
+      "H21-514"
+    ]
+  },
+  "2027-08-08": {
+    "date": "2027-08-08",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第13主日",
+    "prayer_id": "PD-P496-X02",
+    "meditation_id": "MD-0168",
+    "hymn_ids": [
+      "H21-511"
+    ]
+  },
+  "2027-08-09": {
+    "date": "2027-08-09",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第13主日・月曜日",
+    "prayer_id": "PD-P493-X02",
+    "meditation_id": "MD-0193",
+    "hymn_ids": [
+      "H21-520"
+    ]
+  },
+  "2027-08-10": {
+    "date": "2027-08-10",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第13主日・火曜日",
+    "prayer_id": "PD-P049",
+    "meditation_id": "MD-0667r2",
+    "hymn_ids": [
+      "H21-512"
+    ]
+  },
+  "2027-08-11": {
+    "date": "2027-08-11",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第13主日・水曜日",
+    "prayer_id": "PD-P748",
+    "meditation_id": "MD-0135",
+    "hymn_ids": [
+      "H21-513"
+    ]
+  },
+  "2027-08-12": {
+    "date": "2027-08-12",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第14主日・木曜日",
+    "prayer_id": "PD-P132",
+    "meditation_id": "MD-0730r2",
+    "hymn_ids": [
+      "H21-532"
+    ]
+  },
+  "2027-08-13": {
+    "date": "2027-08-13",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第14主日・金曜日",
+    "prayer_id": "PD-P494-X02",
+    "meditation_id": "MD-0501",
+    "hymn_ids": [
+      "H21-526"
+    ]
+  },
+  "2027-08-14": {
+    "date": "2027-08-14",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第14主日・土曜日",
+    "prayer_id": "PD-P1092",
+    "meditation_id": "MD-0504",
+    "hymn_ids": [
+      "H21-527"
+    ]
+  },
+  "2027-08-15": {
+    "date": "2027-08-15",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第14主日",
+    "prayer_id": "PD-P531",
+    "meditation_id": "MD-0808r2",
+    "hymn_ids": [
+      "H21-530"
+    ]
+  },
+  "2027-08-16": {
+    "date": "2027-08-16",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第14主日・月曜日",
+    "prayer_id": "PD-P688",
+    "meditation_id": "MD-0517",
+    "hymn_ids": [
+      "H21-531"
+    ]
+  },
+  "2027-08-17": {
+    "date": "2027-08-17",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第14主日・火曜日",
+    "prayer_id": "PD-P973",
+    "meditation_id": "MD-0600r2",
+    "hymn_ids": [
+      "H21-525"
+    ]
+  },
+  "2027-08-18": {
+    "date": "2027-08-18",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第14主日・水曜日",
+    "prayer_id": "PD-P042",
+    "meditation_id": "MD-0094",
+    "hymn_ids": [
+      "H21-528"
+    ]
+  },
+  "2027-08-19": {
+    "date": "2027-08-19",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第15主日・木曜日",
+    "prayer_id": "PD-P1120",
+    "meditation_id": "MD-0634r2",
+    "hymn_ids": [
+      "H21-422"
+    ]
+  },
+  "2027-08-20": {
+    "date": "2027-08-20",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第15主日・金曜日",
+    "prayer_id": "PD-P805",
+    "meditation_id": "MD-0696r2",
+    "hymn_ids": [
+      "H21-478"
+    ]
+  },
+  "2027-08-21": {
+    "date": "2027-08-21",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第15主日・土曜日",
+    "prayer_id": "PD-P669",
+    "meditation_id": "MD-0132",
+    "hymn_ids": [
+      "H21-208"
+    ]
+  },
+  "2027-08-22": {
+    "date": "2027-08-22",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第15主日",
+    "prayer_id": "PD-P493",
+    "meditation_id": "MD-0727r2",
+    "hymn_ids": [
+      "H21-471"
+    ]
+  },
+  "2027-08-23": {
+    "date": "2027-08-23",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第15主日・月曜日",
+    "prayer_id": "PD-P1122",
+    "meditation_id": "MD-0638r2",
+    "hymn_ids": [
+      "H21-546"
+    ]
+  },
+  "2027-08-24": {
+    "date": "2027-08-24",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第15主日・火曜日",
+    "prayer_id": "PD-P637",
+    "meditation_id": "MD-0134",
+    "hymn_ids": [
+      "H21-204"
+    ]
+  },
+  "2027-08-25": {
+    "date": "2027-08-25",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第15主日・水曜日",
+    "prayer_id": "PD-P680",
+    "meditation_id": "MD-0223",
+    "hymn_ids": [
+      "H21-211"
+    ]
+  },
+  "2027-08-26": {
+    "date": "2027-08-26",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第16主日・木曜日",
+    "prayer_id": "PD-P553",
+    "meditation_id": "MD-0268",
+    "hymn_ids": [
+      "H21-441"
+    ]
+  },
+  "2027-08-27": {
+    "date": "2027-08-27",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第16主日・金曜日",
+    "prayer_id": "PD-P093",
+    "meditation_id": "MD-0542",
+    "hymn_ids": [
+      "H21-532"
+    ]
+  },
+  "2027-08-28": {
+    "date": "2027-08-28",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第16主日・土曜日",
+    "prayer_id": "PD-P1006",
+    "meditation_id": "MD-0814r2",
+    "hymn_ids": [
+      "H21-526"
+    ]
+  },
+  "2027-08-29": {
+    "date": "2027-08-29",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第16主日",
+    "prayer_id": "PD-P1058",
+    "meditation_id": "MD-0736r2",
+    "hymn_ids": [
+      "H21-440"
+    ]
+  },
+  "2027-08-30": {
+    "date": "2027-08-30",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第16主日・月曜日",
+    "prayer_id": "PD-P494",
+    "meditation_id": "PD-P1172",
+    "hymn_ids": [
+      "H21-529"
+    ]
+  },
+  "2027-08-31": {
+    "date": "2027-08-31",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第16主日・火曜日",
+    "prayer_id": "PD-P196",
+    "meditation_id": "MD-0111",
+    "hymn_ids": [
+      "H21-442"
+    ]
+  },
+  "2027-09-01": {
+    "date": "2027-09-01",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第16主日・水曜日",
+    "prayer_id": "PD-P094",
+    "meditation_id": "MD-0180",
+    "hymn_ids": [
+      "H21-443"
+    ]
+  },
+  "2027-09-02": {
+    "date": "2027-09-02",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第17主日・木曜日",
+    "prayer_id": "PD-P1155",
+    "meditation_id": "MD-0674r2",
+    "hymn_ids": [
+      "H21-411"
+    ]
+  },
+  "2027-09-03": {
+    "date": "2027-09-03",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第17主日・金曜日",
+    "prayer_id": "PD-P416-X03",
+    "meditation_id": "MD-0488",
+    "hymn_ids": [
+      "H21-416"
+    ]
+  },
+  "2027-09-04": {
+    "date": "2027-09-04",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第17主日・土曜日",
+    "prayer_id": "PD-P576",
+    "meditation_id": "MD-0729r2",
+    "hymn_ids": [
+      "H21-410"
+    ]
+  },
+  "2027-09-05": {
+    "date": "2027-09-05",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第17主日",
+    "prayer_id": "PD-P591",
+    "meditation_id": "MD-0692r2",
+    "hymn_ids": [
+      "H21-422"
+    ]
+  },
+  "2027-09-06": {
+    "date": "2027-09-06",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第17主日・月曜日",
+    "prayer_id": "PD-P1145",
+    "meditation_id": "MD-0900r2",
+    "hymn_ids": [
+      "H21-412"
+    ]
+  },
+  "2027-09-07": {
+    "date": "2027-09-07",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第17主日・火曜日",
+    "prayer_id": "PD-P171",
+    "meditation_id": "MD-0630r2",
+    "hymn_ids": [
+      "H21-495"
+    ]
+  },
+  "2027-09-08": {
+    "date": "2027-09-08",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第17主日・水曜日",
+    "prayer_id": "PD-P488-X02",
+    "meditation_id": "MD-0719r2",
+    "hymn_ids": [
+      "H21-202"
+    ]
+  },
+  "2027-09-09": {
+    "date": "2027-09-09",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第18主日・木曜日",
+    "prayer_id": "PD-P1167",
+    "meditation_id": "MD-0043",
+    "hymn_ids": [
+      "H21-504"
+    ]
+  },
+  "2027-09-10": {
+    "date": "2027-09-10",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第18主日・金曜日",
+    "prayer_id": "PD-P172",
+    "meditation_id": "MD-0822r2",
+    "hymn_ids": [
+      "H21-507"
+    ]
+  },
+  "2027-09-11": {
+    "date": "2027-09-11",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第18主日・土曜日",
+    "prayer_id": "PD-P847",
+    "meditation_id": "MD-0259",
+    "hymn_ids": [
+      "H21-506"
+    ]
+  },
+  "2027-09-12": {
+    "date": "2027-09-12",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第18主日",
+    "prayer_id": "PD-P263",
+    "meditation_id": "MD-0751r2",
+    "hymn_ids": [
+      "H21-510"
+    ]
+  },
+  "2027-09-13": {
+    "date": "2027-09-13",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第18主日・月曜日",
+    "prayer_id": "PD-P496",
+    "meditation_id": "MD-0631r2",
+    "hymn_ids": [
+      "H21-436"
+    ]
+  },
+  "2027-09-14": {
+    "date": "2027-09-14",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第18主日・火曜日",
+    "prayer_id": "PD-P597",
+    "meditation_id": "MD-0621r2",
+    "hymn_ids": [
+      "H21-521"
+    ]
+  },
+  "2027-09-15": {
+    "date": "2027-09-15",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第18主日・水曜日",
+    "prayer_id": "PD-P211",
+    "meditation_id": "MD-0609r2",
+    "hymn_ids": [
+      "H21-503"
+    ]
+  },
+  "2027-09-16": {
+    "date": "2027-09-16",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第19主日・木曜日",
+    "prayer_id": "PD-P570",
+    "meditation_id": "MD-0403",
+    "hymn_ids": [
+      "H21-483"
+    ]
+  },
+  "2027-09-17": {
+    "date": "2027-09-17",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第19主日・金曜日",
+    "prayer_id": "PD-P592",
+    "meditation_id": "MD-0328",
+    "hymn_ids": [
+      "H21-484"
+    ]
+  },
+  "2027-09-18": {
+    "date": "2027-09-18",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第19主日・土曜日",
+    "prayer_id": "PD-P011",
+    "meditation_id": "MD-0366",
+    "hymn_ids": [
+      "H21-479"
+    ]
+  },
+  "2027-09-19": {
+    "date": "2027-09-19",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第19主日",
+    "prayer_id": "PD-P767",
+    "meditation_id": "MD-0548",
+    "hymn_ids": [
+      "H21-482"
+    ]
+  },
+  "2027-09-20": {
+    "date": "2027-09-20",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第19主日・月曜日",
+    "prayer_id": "PD-P1144",
+    "meditation_id": "MD-0816r2",
+    "hymn_ids": [
+      "H21-478"
+    ]
+  },
+  "2027-09-21": {
+    "date": "2027-09-21",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第19主日・火曜日",
+    "prayer_id": "PD-P1086",
+    "meditation_id": "MD-0670r2",
+    "hymn_ids": [
+      "H21-477"
+    ]
+  },
+  "2027-09-22": {
+    "date": "2027-09-22",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第19主日・水曜日",
+    "prayer_id": "PD-P1014",
+    "meditation_id": "MD-0096",
+    "hymn_ids": [
+      "H21-481"
+    ]
+  },
+  "2027-09-23": {
+    "date": "2027-09-23",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第20主日・木曜日",
+    "prayer_id": "PD-P512",
+    "meditation_id": "MD-0602r2",
+    "hymn_ids": [
+      "H21-461"
+    ]
+  },
+  "2027-09-24": {
+    "date": "2027-09-24",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第20主日・金曜日",
+    "prayer_id": "PD-P257",
+    "meditation_id": "MD-0320",
+    "hymn_ids": [
+      "H21-468"
+    ]
+  },
+  "2027-09-25": {
+    "date": "2027-09-25",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第20主日・土曜日",
+    "prayer_id": "PD-P145",
+    "meditation_id": "MD-0731r2",
+    "hymn_ids": [
+      "H21-455"
+    ]
+  },
+  "2027-09-26": {
+    "date": "2027-09-26",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第20主日",
+    "prayer_id": "PD-P234",
+    "meditation_id": "MD-0055",
+    "hymn_ids": [
+      "H21-457"
+    ]
+  },
+  "2027-09-27": {
+    "date": "2027-09-27",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第20主日・月曜日",
+    "prayer_id": "PD-P1002",
+    "meditation_id": "MD-0535",
+    "hymn_ids": [
+      "H21-465"
+    ]
+  },
+  "2027-09-28": {
+    "date": "2027-09-28",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第20主日・火曜日",
+    "prayer_id": "PD-P045",
+    "meditation_id": "MD-0346",
+    "hymn_ids": [
+      "H21-454"
+    ]
+  },
+  "2027-09-29": {
+    "date": "2027-09-29",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第20主日・水曜日",
+    "prayer_id": "PD-P558",
+    "meditation_id": "MD-0516",
+    "hymn_ids": [
+      "H21-466"
+    ]
+  },
+  "2027-09-30": {
+    "date": "2027-09-30",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第21主日・木曜日",
+    "prayer_id": "PD-P1078",
+    "meditation_id": "MD-0232",
+    "hymn_ids": [
+      "H21-492"
+    ]
+  },
+  "2027-10-01": {
+    "date": "2027-10-01",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第21主日・金曜日",
+    "prayer_id": "PD-P542",
+    "meditation_id": "MD-0585r2",
+    "hymn_ids": [
+      "H21-493"
+    ]
+  },
+  "2027-10-02": {
+    "date": "2027-10-02",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第21主日・土曜日",
+    "prayer_id": "PD-P215",
+    "meditation_id": "MD-0610r2",
+    "hymn_ids": [
+      "H21-496"
+    ]
+  },
+  "2027-10-03": {
+    "date": "2027-10-03",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第21主日",
+    "prayer_id": "PD-P095",
+    "meditation_id": "MD-0260",
+    "hymn_ids": [
+      "H21-494"
+    ]
+  },
+  "2027-10-04": {
+    "date": "2027-10-04",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第21主日・月曜日",
+    "prayer_id": "PD-P481-X02",
+    "meditation_id": "MD-0152",
+    "hymn_ids": [
+      "H21-495"
+    ]
+  },
+  "2027-10-05": {
+    "date": "2027-10-05",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第21主日・火曜日",
+    "prayer_id": "PD-P1080",
+    "meditation_id": "MD-0500",
+    "hymn_ids": [
+      "H21-491"
+    ]
+  },
+  "2027-10-06": {
+    "date": "2027-10-06",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第21主日・水曜日",
+    "prayer_id": "PD-P059",
+    "meditation_id": "MD-0728r2",
+    "hymn_ids": [
+      "H21-037"
+    ]
+  },
+  "2027-10-07": {
+    "date": "2027-10-07",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第22主日・木曜日",
+    "prayer_id": "PD-P929",
+    "meditation_id": "MD-0312",
+    "hymn_ids": [
+      "H21-488"
+    ]
+  },
+  "2027-10-08": {
+    "date": "2027-10-08",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第22主日・金曜日",
+    "prayer_id": "PD-P639",
+    "meditation_id": "MD-0608r2",
+    "hymn_ids": [
+      "H21-052"
+    ]
+  },
+  "2027-10-09": {
+    "date": "2027-10-09",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第22主日・土曜日",
+    "prayer_id": "PD-P475",
+    "meditation_id": "MD-0474",
+    "hymn_ids": [
+      "H21-536"
+    ]
+  },
+  "2027-10-10": {
+    "date": "2027-10-10",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第22主日",
+    "prayer_id": "PD-P1095",
+    "meditation_id": "MD-0622r2",
+    "hymn_ids": [
+      "H21-055"
+    ]
+  },
+  "2027-10-11": {
+    "date": "2027-10-11",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第22主日・月曜日",
+    "prayer_id": "PD-P447",
+    "meditation_id": "MD-0780r2",
+    "hymn_ids": [
+      "H21-027"
+    ]
+  },
+  "2027-10-12": {
+    "date": "2027-10-12",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第22主日・火曜日",
+    "prayer_id": "PD-P031",
+    "meditation_id": "MD-0311",
+    "hymn_ids": [
+      "H21-216"
+    ]
+  },
+  "2027-10-13": {
+    "date": "2027-10-13",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第22主日・水曜日",
+    "prayer_id": "PD-P483-X02",
+    "meditation_id": "MD-0650r2",
+    "hymn_ids": [
+      "H21-218"
+    ]
+  },
+  "2027-10-14": {
+    "date": "2027-10-14",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第23主日・木曜日",
+    "prayer_id": "PD-P046",
+    "meditation_id": "MD-0880r2",
+    "hymn_ids": [
+      "H21-450"
+    ]
+  },
+  "2027-10-15": {
+    "date": "2027-10-15",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第23主日・金曜日",
+    "prayer_id": "PD-P1005",
+    "meditation_id": "MD-0562",
+    "hymn_ids": [
+      "H21-451"
+    ]
+  },
+  "2027-10-16": {
+    "date": "2027-10-16",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第23主日・土曜日",
+    "prayer_id": "PD-P071",
+    "meditation_id": "MD-0742r2",
+    "hymn_ids": [
+      "H21-456"
+    ]
+  },
+  "2027-10-17": {
+    "date": "2027-10-17",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第23主日",
+    "prayer_id": "PD-P557",
+    "meditation_id": "MD-0143",
+    "hymn_ids": [
+      "H21-467"
+    ]
+  },
+  "2027-10-18": {
+    "date": "2027-10-18",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第23主日・月曜日",
+    "prayer_id": "PD-P533",
+    "meditation_id": "MD-0721r2",
+    "hymn_ids": [
+      "H21-448"
+    ]
+  },
+  "2027-10-19": {
+    "date": "2027-10-19",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第23主日・火曜日",
+    "prayer_id": "PD-P602",
+    "meditation_id": "MD-0897r2",
+    "hymn_ids": [
+      "H21-463"
+    ]
+  },
+  "2027-10-20": {
+    "date": "2027-10-20",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第23主日・水曜日",
+    "prayer_id": "PD-P1009",
+    "meditation_id": "MD-0558",
+    "hymn_ids": [
+      "H21-449"
+    ]
+  },
+  "2027-10-21": {
+    "date": "2027-10-21",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第24主日・木曜日",
+    "prayer_id": "PD-P536",
+    "meditation_id": "MD-0042",
+    "hymn_ids": [
+      "H21-515"
+    ]
+  },
+  "2027-10-22": {
+    "date": "2027-10-22",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第24主日・金曜日",
+    "prayer_id": "PD-P1008r2",
+    "meditation_id": "MD-0164",
+    "hymn_ids": [
+      "H21-517"
+    ]
+  },
+  "2027-10-23": {
+    "date": "2027-10-23",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第24主日・土曜日",
+    "prayer_id": "PD-P081",
+    "meditation_id": "MD-0192",
+    "hymn_ids": [
+      "H21-516"
+    ]
+  },
+  "2027-10-24": {
+    "date": "2027-10-24",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第24主日",
+    "prayer_id": "PD-P540",
+    "meditation_id": "MD-0753r2",
+    "hymn_ids": [
+      "H21-510"
+    ]
+  },
+  "2027-10-25": {
+    "date": "2027-10-25",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第24主日・月曜日",
+    "prayer_id": "PD-P595",
+    "meditation_id": "MD-0629r2",
+    "hymn_ids": [
+      "H21-514"
+    ]
+  },
+  "2027-10-26": {
+    "date": "2027-10-26",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第24主日・火曜日",
+    "prayer_id": "PD-P654",
+    "meditation_id": "MD-0675r2",
+    "hymn_ids": [
+      "H21-513"
+    ]
+  },
+  "2027-10-27": {
+    "date": "2027-10-27",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第24主日・水曜日",
+    "prayer_id": "PD-P765",
+    "meditation_id": "MD-0676r2",
+    "hymn_ids": [
+      "H21-521"
+    ]
+  },
+  "2027-10-28": {
+    "date": "2027-10-28",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第25主日・木曜日",
+    "prayer_id": "PD-P1191",
+    "meditation_id": "MD-0649r2",
+    "hymn_ids": [
+      "H21-483"
+    ]
+  },
+  "2027-10-29": {
+    "date": "2027-10-29",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第25主日・金曜日",
+    "prayer_id": "PD-P379",
+    "meditation_id": "MD-0593r2",
+    "hymn_ids": [
+      "H21-475"
+    ]
+  },
+  "2027-10-30": {
+    "date": "2027-10-30",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第25主日・土曜日",
+    "prayer_id": "PD-P1032",
+    "meditation_id": "MD-0579r2",
+    "hymn_ids": [
+      "H21-484"
+    ]
+  },
+  "2027-10-31": {
+    "date": "2027-10-31",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第25主日",
+    "prayer_id": "PD-P147",
+    "meditation_id": "MD-0405",
+    "hymn_ids": [
+      "H21-487"
+    ]
+  },
+  "2027-11-01": {
+    "date": "2027-11-01",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第25主日・月曜日",
+    "prayer_id": "PD-P1102",
+    "meditation_id": "MD-0646r2",
+    "hymn_ids": [
+      "H21-476"
+    ]
+  },
+  "2027-11-02": {
+    "date": "2027-11-02",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第25主日・火曜日",
+    "prayer_id": "PD-P202",
+    "meditation_id": "MD-0591r2",
+    "hymn_ids": [
+      "H21-481"
+    ]
+  },
+  "2027-11-03": {
+    "date": "2027-11-03",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第25主日・水曜日",
+    "prayer_id": "PD-P395",
+    "meditation_id": "MD-0482",
+    "hymn_ids": [
+      "H21-479"
+    ]
+  },
+  "2027-11-04": {
+    "date": "2027-11-04",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第26主日・木曜日",
+    "prayer_id": "PD-P254",
+    "meditation_id": "MD-0782r2",
+    "hymn_ids": [
+      "H21-474"
+    ]
+  },
+  "2027-11-05": {
+    "date": "2027-11-05",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第26主日・金曜日",
+    "prayer_id": "PD-P693",
+    "meditation_id": "MD-0234",
+    "hymn_ids": [
+      "H21-471"
+    ]
+  },
+  "2027-11-06": {
+    "date": "2027-11-06",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第26主日・土曜日",
+    "prayer_id": "PD-P260",
+    "meditation_id": "MD-0287",
+    "hymn_ids": [
+      "H21-224"
+    ]
+  },
+  "2027-11-07": {
+    "date": "2027-11-07",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第26主日",
+    "prayer_id": "PD-P1124",
+    "meditation_id": "MD-0185",
+    "hymn_ids": [
+      "H21-056"
+    ]
+  },
+  "2027-11-08": {
+    "date": "2027-11-08",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第26主日・月曜日",
+    "prayer_id": "PD-P064",
+    "meditation_id": "MD-0749r2",
+    "hymn_ids": [
+      "H21-051"
+    ]
+  },
+  "2027-11-09": {
+    "date": "2027-11-09",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第26主日・火曜日",
+    "prayer_id": "PD-P1154",
+    "meditation_id": "MD-0598r2",
+    "hymn_ids": [
+      "H21-227"
+    ]
+  },
+  "2027-11-10": {
+    "date": "2027-11-10",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第26主日・水曜日",
+    "prayer_id": "PD-P1010r2",
+    "meditation_id": "MD-0455",
+    "hymn_ids": [
+      "H21-205"
+    ]
+  },
+  "2027-11-11": {
+    "date": "2027-11-11",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第27主日・木曜日",
+    "prayer_id": "PD-P674",
+    "meditation_id": "MD-0709r2",
+    "hymn_ids": [
+      "H21-036"
+    ]
+  },
+  "2027-11-12": {
+    "date": "2027-11-12",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第27主日・金曜日",
+    "prayer_id": "PD-P021",
+    "meditation_id": "MD-0769r2",
+    "hymn_ids": [
+      "H21-206"
+    ]
+  },
+  "2027-11-13": {
+    "date": "2027-11-13",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第27主日・土曜日",
+    "prayer_id": "PD-P509",
+    "meditation_id": "MD-0754r2",
+    "hymn_ids": [
+      "H21-064"
+    ]
+  },
+  "2027-11-14": {
+    "date": "2027-11-14",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第27主日",
+    "prayer_id": "PD-P1150",
+    "meditation_id": "MD-0565",
+    "hymn_ids": [
+      "H21-062"
+    ]
+  },
+  "2027-11-15": {
+    "date": "2027-11-15",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第27主日・月曜日",
+    "prayer_id": "PD-P1003r2",
+    "meditation_id": "MD-0364",
+    "hymn_ids": [
+      "H21-212"
+    ]
+  },
+  "2027-11-16": {
+    "date": "2027-11-16",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第27主日・火曜日",
+    "prayer_id": "PD-P481-X04",
+    "meditation_id": "MD-0187",
+    "hymn_ids": [
+      "H21-474"
+    ]
+  },
+  "2027-11-17": {
+    "date": "2027-11-17",
+    "season": "ordinary",
+    "liturgical_day": "聖霊降臨後第27主日・水曜日",
+    "prayer_id": "PD-P642",
+    "meditation_id": "MD-0093",
+    "hymn_ids": [
+      "H21-471"
+    ]
+  },
+  "2027-11-18": {
+    "date": "2027-11-18",
+    "season": "ordinary",
+    "liturgical_day": "王であるキリストの主日・木曜日",
+    "prayer_id": "PD-P1166",
+    "meditation_id": "MD-0725r2",
+    "hymn_ids": [
+      "H21-028"
+    ]
+  },
+  "2027-11-19": {
+    "date": "2027-11-19",
+    "season": "ordinary",
+    "liturgical_day": "王であるキリストの主日・金曜日",
+    "prayer_id": "PD-P527",
+    "meditation_id": "MD-0258",
+    "hymn_ids": [
+      "H21-031"
+    ]
+  },
+  "2027-11-20": {
+    "date": "2027-11-20",
+    "season": "ordinary",
+    "liturgical_day": "王であるキリストの主日・土曜日",
+    "prayer_id": "PD-P131",
+    "meditation_id": "MD-0743r2",
+    "hymn_ids": [
+      "H21-226"
+    ]
+  },
+  "2027-11-21": {
+    "date": "2027-11-21",
+    "season": "christ_king",
+    "liturgical_day": "王であるキリストの主日",
+    "prayer_id": "PD-P206",
+    "meditation_id": "MD-0423",
+    "hymn_ids": [
+      "H21-358"
+    ]
+  },
+  "2027-11-22": {
+    "date": "2027-11-22",
+    "season": "ordinary",
+    "liturgical_day": "王であるキリストの主日・月曜日",
+    "prayer_id": "PD-P239",
+    "meditation_id": "MD-0665r2",
+    "hymn_ids": [
+      "H21-053"
+    ]
+  },
+  "2027-11-23": {
+    "date": "2027-11-23",
+    "season": "ordinary",
+    "liturgical_day": "王であるキリストの主日・火曜日",
+    "prayer_id": "PD-P578",
+    "meditation_id": "MD-0668r2",
+    "hymn_ids": [
+      "H21-223"
+    ]
+  },
+  "2027-11-24": {
+    "date": "2027-11-24",
+    "season": "ordinary",
+    "liturgical_day": "王であるキリストの主日・水曜日",
+    "prayer_id": "PD-P1005r2",
+    "meditation_id": "MD-0309",
+    "hymn_ids": [
+      "H21-032"
+    ]
+  },
+  "2027-11-25": {
+    "date": "2027-11-25",
+    "season": "ordinary",
+    "liturgical_day": "待降節を迎える木曜日",
+    "prayer_id": "PD-P974",
+    "meditation_id": "MD-0087",
+    "hymn_ids": [
+      "H21-213"
+    ]
+  },
+  "2027-11-26": {
+    "date": "2027-11-26",
+    "season": "ordinary",
+    "liturgical_day": "待降節を迎える金曜日",
+    "prayer_id": "PD-P024",
+    "meditation_id": "MD-0817r2",
+    "hymn_ids": [
+      "H21-545"
+    ]
+  },
+  "2027-11-27": {
+    "date": "2027-11-27",
+    "season": "ordinary",
+    "liturgical_day": "待降節を迎える土曜日",
+    "prayer_id": "PD-P106",
+    "meditation_id": "MD-0324",
+    "hymn_ids": [
+      "H21-050"
+    ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "timezone": "Asia/Tokyo",
   "preview": false,
   "years": [
@@ -7,7 +7,7 @@
       "id": "2026-2027",
       "cycle": "B",
       "start": "2026-11-29",
-      "end": "2027-01-06",
+      "end": "2027-11-27",
       "readings": "readings/2026-2027.json",
       "schedule": "schedule/2026-2027.json"
     }
