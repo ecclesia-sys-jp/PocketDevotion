@@ -1523,7 +1523,7 @@
     "date": "2027-03-04",
     "season": "lent",
     "liturgical_day": "四旬節第4主日・木曜日",
-    "prayer_id": "PD-P852",
+    "prayer_id": "PD-P640",
     "meditation_id": "MD-0724r2",
     "hymn_ids": [
       "H21-299"
@@ -1555,7 +1555,7 @@
     "date": "2027-03-06",
     "season": "lent",
     "liturgical_day": "四旬節第4主日・土曜日",
-    "prayer_id": "PD-P640",
+    "prayer_id": "PD-P852",
     "meditation_id": "MD-0653r2",
     "hymn_ids": [
       "H21-304"
