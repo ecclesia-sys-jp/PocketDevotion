@@ -19,6 +19,9 @@ class Node {
   }
   append(...elements) { this.children.push(...elements); }
   replaceChildren() { this.children = []; this.textContent = ''; }
+  setAttribute(key, value) { this[key] = value; }
+  addEventListener(key, handler) { this['on'+key] = handler; }
+  querySelectorAll(selector) { return selector==='details[open]' ? this.children.filter(n=>n.tag==='details'&&n.open) : []; }
   showModal() { this.open = true; }
   close() { this.open = false; }
 }
@@ -39,7 +42,7 @@ let copiedUrl;
 const context = {
   navigator: {clipboard:{writeText: async url=>{copiedUrl=url;}}},
   document, window: { addEventListener() {} }, location, history, URL, URLSearchParams, Intl, Date, console,
-  fetch: async (url) => ({ ok: true, json: async () => read(url.replace(/^data\//, '')) })
+  fetch: async (url) => ({ ok: true, json: async () => read(url.replace(/^data\//, '').split('?')[0]) })
 };
 
 (async () => {
@@ -65,6 +68,15 @@ const context = {
   $('authorsBtn').onclick();
   assert.ok($('info').open);
   assert.equal($('aboutExtras').hidden, true);
+  const authors=read('authors.json'), list=$('infoBody').children.at(-1);
+  assert.equal(list.children.length,Object.keys(authors).length);
+  const profiles=list.children.filter(n=>n.tag==='details');
+  assert.equal(profiles.length,Object.values(authors).filter(a=>a.profile||a.profileRef).length);
+  assert.ok(profiles.every(n=>!n.open));
+  profiles[0].open=true;profiles[0].ontoggle();
+  profiles[1].open=true;profiles[1].ontoggle();
+  assert.equal(profiles[0].open,false);
+  assert.equal(profiles[1].open,true);
   $('closeInfo').onclick();
   assert.ok(!$('info').open);
 

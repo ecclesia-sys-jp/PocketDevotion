@@ -13,7 +13,9 @@ for name,author in au.items():
  if 'profileRef' in author:
   ref=author['profileRef']
   check(ref!=name and ref in au and 'profile' in au[ref] and 'profile' not in author,'プロフィール参照不正 '+name)
-aliases={'ジョゼフィン・バトラー':'ジョセフィン・バトラー','フランシス・リドリー・ハヴァーガル':'フランシス・リドリー・ハヴァガル','ヒルデガルト・フォン・ビンゲン':'ビンゲンのヒルデガルト','リジューのテレーズ':'リジュのテレーズ'}
+aliases={'リジューのテレーズ':'リジュのテレーズ','ヘルフタのゲルトルート':'ヘルフタのゲルトルート（大聖ゲルトルート）','ヘルフタのゲルトルート（大ゲルトルート）':'ヘルフタのゲルトルート（大聖ゲルトルート）','フランシス・リドリー・ハヴァーガル':'フランシス・リドリー・ハヴァガル','ヒルデガルト・フォン・ビンゲン':'ビンゲンのヒルデガルト','スウェーデンのビルギッタ':'スウェーデンのビルギッタ（ブリジッタ）','ジョゼフィン・バトラー':'ジョセフィン・バトラー','エディット・シュタイン':'エディット・シュタイン（十字架の聖テレジア・ベネディクタ）'}
+for retired in aliases:
+ check(retired not in au,'統合済み著者名の再登録 '+retired)
 def canonical(a):return aliases.get(a,a)
 for table,category in [(pr,'prayer'),(md,'meditation')]:
  for key,row in table.items():
