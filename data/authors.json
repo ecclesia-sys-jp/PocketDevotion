@@ -113,7 +113,15 @@
     }
   },
   "リナ・サンデル": {
-    "name": "リナ・サンデル"
+    "name": "リナ・サンデル",
+    "profile": {
+      "dates": "1832–1903",
+      "region": "スウェーデン",
+      "role": "ルター派・讃美歌作詞家、編集者",
+      "bio": "ルーテル教会の牧師の家庭に育ったスウェーデンの詩人。多くの讃美歌や信仰教育のための文章を残し、神の守りと日々の信頼を親しみやすい言葉で表現した。北欧の教会の讃美歌文化を代表する人物である。",
+      "sourceLabel": "スウェーデン女性人物事典（SKBL）",
+      "sourceUrl": "https://www.skbl.se/en/article/LinaSandellBerg"
+    }
   },
   "ソジャーナ・トゥルース": {
     "name": "ソジャーナ・トゥルース",
@@ -144,13 +152,37 @@
     }
   },
   "フランシス・エレン・ワトキンズ・ハーパー": {
-    "name": "フランシス・エレン・ワトキンズ・ハーパー"
+    "name": "フランシス・エレン・ワトキンズ・ハーパー",
+    "profile": {
+      "dates": "1825–1911",
+      "region": "アメリカ",
+      "role": "キリスト教・詩人、社会改革者",
+      "bio": "自由な黒人女性として生まれ、詩、小説、講演を通して奴隷制廃止や人種差別の撤廃、女性の権利を訴えた。宗教的な信念と人の尊厳への関心が結びついた作品を残し、アメリカの社会改革に貢献した。",
+      "sourceLabel": "National Women’s History Museum",
+      "sourceUrl": "https://www.womenshistory.org/stories/biographies/frances-ellen-watkins-harper"
+    }
   },
   "マリア・マッダレーナ・デ・パッツィ": {
-    "name": "マリア・マッダレーナ・デ・パッツィ"
+    "name": "マリア・マッダレーナ・デ・パッツィ",
+    "profile": {
+      "dates": "1566–1607",
+      "region": "イタリア",
+      "role": "カトリック・カルメル会修道女",
+      "bio": "フィレンツェのカルメル会で暮らし、聖餐と祈りを大切にした。病や霊的試練を経験しながら、修道女の養成にも携わった。共同体に伝えられた神秘体験の記録には神への愛と献身が表れている。",
+      "sourceLabel": "英国カルメル会",
+      "sourceUrl": "https://carmelite.org/news/happy-feast-of-saint-mary-magdalene-de-pazzi/"
+    }
   },
   "アデレイド・アン・プロクター": {
-    "name": "アデレイド・アン・プロクター"
+    "name": "アデレイド・アン・プロクター",
+    "profile": {
+      "dates": "1825–1864",
+      "region": "イングランド",
+      "role": "カトリック・詩人、社会活動家",
+      "bio": "19世紀英国で詩集を刊行し、多くの読者を得た詩人。カトリックへの改宗後も文学を通して信仰を表現し、女性の就労支援など社会的な活動にも携わった。宗教詩では愛や希望、苦しむ人々への関心が示される。",
+      "sourceLabel": "ヴィクトリア大学・Digital Victorian Periodical Poetry",
+      "sourceUrl": "https://dvpp.uvic.ca/proc1.html"
+    }
   },
   "ファニー・クロスビー": {
     "name": "ファニー・クロスビー",
@@ -178,7 +210,15 @@
     }
   },
   "キャサリン・ブース": {
-    "name": "キャサリン・ブース"
+    "name": "キャサリン・ブース",
+    "profile": {
+      "dates": "1829–1890",
+      "region": "イングランド",
+      "role": "救世軍共同創設者、伝道者",
+      "bio": "ウィリアム・ブースとともに救世軍の基礎を築き、貧しい人々への伝道と支援に取り組んだ。女性の説教と奉仕を積極的に擁護し、自らも各地で説教した。信仰と社会への具体的な働きを結びつけた。",
+      "sourceLabel": "救世軍・International Heritage Centre",
+      "sourceUrl": "https://www.salvationarmy.org.uk/about-us/international-heritage-centre/virtual-heritage-centre/people/catherine-booth?form=FUNRRLUTRVA"
+    }
   },
   "マクデブルクのメヒティルト": {
     "name": "マクデブルクのメヒティルト",
@@ -198,7 +238,15 @@
     "name": "ハリエット・オーバー"
   },
   "マーガレット・フェル": {
-    "name": "マーガレット・フェル"
+    "name": "マーガレット・フェル",
+    "profile": {
+      "dates": "1614–1702",
+      "region": "イングランド",
+      "role": "クエーカー・宗教活動家",
+      "bio": "クエーカー運動の成立期に信徒の集会を支え、迫害を受ける仲間のためにも活動した。女性が公に信仰を語ることを聖書に基づいて擁護した著作を残し、男女を問わず神の導きを受けるという信仰を伝えた。",
+      "sourceLabel": "スタンフォード哲学事典",
+      "sourceUrl": "https://plato.stanford.edu/entries/margaret-fell/"
+    }
   },
   "クリスティーナ・ロセッティ": {
     "name": "クリスティーナ・ロセッティ",
@@ -221,7 +269,15 @@
     "name": "メアリー・アルテミシア・ラスベリー"
   },
   "エゲリア": {
-    "name": "エゲリア"
+    "name": "エゲリア",
+    "profile": {
+      "dates": "4世紀後半（生没年不詳）",
+      "region": "ローマ帝国西方・東地中海",
+      "role": "古代教会・巡礼者",
+      "bio": "聖書ゆかりの地を訪れた女性巡礼者。現存する巡礼記には、シナイやエルサレムなどで見聞きした信仰生活や礼拝の様子が描かれている。古代の教会暦と典礼を知るうえで貴重な証言を残した。",
+      "sourceLabel": "Cambridge University Press・Studies in Church History",
+      "sourceUrl": "https://www.cambridge.org/core/journals/studies-in-church-history/article/abs/itinerary-of-egeria-reliving-the-bible-in-fourthcentury-palestine/ED8B3D5454DC06EE6B0ACD59F86D057C"
+    }
   },
   "マティルダ・ベサム＝エドワーズ": {
     "name": "マティルダ・ベサム＝エドワーズ"
@@ -255,19 +311,43 @@
     }
   },
   "アン・スティール": {
-    "name": "アン・スティール"
+    "name": "アン・スティール",
+    "profile": {
+      "dates": "1717–1778",
+      "region": "イングランド",
+      "role": "バプテスト・讃美歌作詞家",
+      "bio": "バプテストの牧師の家庭で育ち、詩や讃美歌の執筆に取り組んだ。神への信頼や苦難の中の慰めを繊細な言葉で表現した作品は、英国の非国教会をはじめ、広い教派の礼拝で受け継がれている。",
+      "sourceLabel": "オックスフォード・アンガス図書館",
+      "sourceUrl": "https://theangus.rpc.ox.ac.uk/baptist-women-2/anne-steele/"
+    }
   },
   "ジェーン・イライザ・リーソン": {
     "name": "ジェーン・イライザ・リーソン"
   },
   "アマンダ・スミス": {
-    "name": "アマンダ・スミス"
+    "name": "アマンダ・スミス",
+    "profile": {
+      "dates": "1837–1915",
+      "region": "アメリカ・インド・アフリカ",
+      "role": "アフリカ系メソジスト・伝道者",
+      "bio": "奴隷制のもとに生まれ、自由を得た後、ホーリネスの信仰を携えて各地で伝道した。インドやアフリカでも活動し、晩年は米国で黒人の子どもたちの支援に取り組んだ。自伝には祈りと伝道の歩みが記されている。",
+      "sourceLabel": "ボストン大学・History of Missiology",
+      "sourceUrl": "https://www.bu.edu/missiology/missionary-biography/r-s/smith-amanda-berry-1837-1915/"
+    }
   },
   "メアリー・ウォード": {
     "name": "メアリー・ウォード"
   },
   "ジュリア・フット": {
-    "name": "ジュリア・フット"
+    "name": "ジュリア・フット",
+    "profile": {
+      "dates": "1823–1900",
+      "region": "アメリカ",
+      "role": "アフリカン・メソジスト監督ザイオン教会・伝道者",
+      "bio": "奴隷制から解放された両親のもとに生まれ、ホーリネスの信仰を説いた。教会内の人種差別や女性への偏見にも向き合い、巡回伝道に携わった。自伝には神への献身と女性の召命への確信が示されている。",
+      "sourceLabel": "Teaching American History",
+      "sourceUrl": "https://teachingamericanhistory.org/document/a-brand-plucked-from-the-fire/"
+    }
   },
   "エリザベス・コドナー": {
     "name": "エリザベス・コドナー"
@@ -276,7 +356,15 @@
     "name": "アン・テイラー"
   },
   "フィリス・ホイートリー": {
-    "name": "フィリス・ホイートリー"
+    "name": "フィリス・ホイートリー",
+    "profile": {
+      "dates": "1753年頃–1784",
+      "region": "西アフリカ・アメリカ",
+      "role": "キリスト教・詩人",
+      "bio": "西アフリカで生まれ、奴隷として北米へ連れて来られた。読み書きと古典を学び、1773年に詩集を刊行した。キリスト教の信仰や人間の自由をめぐる作品は、アフリカ系アメリカ文学史の重要な位置を占める。",
+      "sourceLabel": "Academy of American Poets",
+      "sourceUrl": "https://poets.org/poet/phillis-wheatley"
+    }
   },
   "アリス・ケアリー": {
     "name": "アリス・ケアリー"
@@ -297,16 +385,40 @@
     "name": "ドーラ・グリーンウェル"
   },
   "アネッテ・フォン・ドロステ＝ヒュルスホフ": {
-    "name": "アネッテ・フォン・ドロステ＝ヒュルスホフ"
+    "name": "アネッテ・フォン・ドロステ＝ヒュルスホフ",
+    "profile": {
+      "dates": "1797–1848",
+      "region": "ドイツ",
+      "role": "カトリック・詩人、小説家",
+      "bio": "ヴェストファーレンの貴族の家庭に生まれ、ドイツ語文学を代表する詩や小説を残した。宗教詩集『霊的な一年』では教会暦に沿って信仰を見つめ、喜びと同時に疑いや葛藤を率直に表現している。",
+      "sourceLabel": "ドイツ人物事典",
+      "sourceUrl": "https://www.deutsche-biographie.de/sfz45558.html?language=en"
+    }
   },
   "マルグリット＝マリー・アラコク": {
-    "name": "マルグリット＝マリー・アラコク"
+    "name": "マルグリット＝マリー・アラコク",
+    "profile": {
+      "dates": "1647–1690",
+      "region": "フランス",
+      "role": "カトリック・聖母訪問会修道女",
+      "bio": "パレ・ル・モニアルの修道院で祈りの生活を送った。キリストの心に関する幻視を経験し、その愛に応答する信仰を説いた。イエスの聖心への信心が広まるうえで重要な役割を果たした。",
+      "sourceLabel": "Catholic Encyclopedia",
+      "sourceUrl": "https://www.newadvent.org/cathen/09653a.htm"
+    }
   },
   "シャーロット・マリア・タッカー（筆名 A. L. O. E.）": {
     "name": "シャーロット・マリア・タッカー（筆名 A. L. O. E.）"
   },
   "ヴェロニカ・ジュリアーニ": {
-    "name": "ヴェロニカ・ジュリアーニ"
+    "name": "ヴェロニカ・ジュリアーニ",
+    "profile": {
+      "dates": "1660–1727",
+      "region": "イタリア",
+      "role": "カトリック・カプチン・クララ会修道女",
+      "bio": "チッタ・ディ・カステッロの修道院で生活し、修道院長も務めた。長年にわたる霊的日記には、キリストの受難を黙想した体験や内的な試練が記されている。神の愛に生きることを求めた神秘家である。",
+      "sourceLabel": "バチカン",
+      "sourceUrl": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101215.html"
+    }
   },
   "エレン・H・アンダーウッド": {
     "name": "エレン・H・アンダーウッド"
@@ -321,7 +433,15 @@
     "name": "アデレード・A・ポラード"
   },
   "シモーヌ・ヴェイユ": {
-    "name": "シモーヌ・ヴェイユ"
+    "name": "シモーヌ・ヴェイユ",
+    "profile": {
+      "dates": "1909–1943",
+      "region": "フランス・イングランド",
+      "role": "哲学者、キリスト教神秘思想家",
+      "bio": "労働者の生活を身をもって経験し、不正義や苦しみに深い関心を寄せたフランスの哲学者。キリスト教の神秘思想にひかれ、他者への注意と神の愛を探究した。『重力と恩寵』『神を待ちのぞむ』などで知られる。",
+      "sourceLabel": "スタンフォード哲学事典",
+      "sourceUrl": "https://plato.stanford.edu/entries/simone-weil/"
+    }
   },
   "メアリー・フォーラー・モード": {
     "name": "メアリー・フォーラー・モード"
@@ -333,25 +453,73 @@
     "name": "キャサリン・タイナン"
   },
   "アン・ロック": {
-    "name": "アン・ロック"
+    "name": "アン・ロック",
+    "profile": {
+      "dates": "1530年頃–1590／1607年頃（諸説）",
+      "region": "イングランド",
+      "role": "改革派・翻訳者、宗教詩人",
+      "bio": "宗教改革期にカルヴァンの説教などをフランス語から英語に訳した。詩編51編を題材とする初期の英語ソネット連作は彼女の作とされている。悔い改めと信仰、神の恵みをめぐる宗教文学に貢献した。",
+      "sourceLabel": "Wiley・Encyclopedia of British Literature",
+      "sourceUrl": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118297353.wbeerll016"
+    }
   },
   "シャーロット・エリオット": {
-    "name": "シャーロット・エリオット"
+    "name": "シャーロット・エリオット",
+    "profile": {
+      "dates": "1789–1871",
+      "region": "イングランド",
+      "role": "聖公会の福音主義・讃美歌作詞家",
+      "bio": "長く病とともに生活した英国の詩人。スイスの改革派牧師セザール・マランとの出会いを経て、信仰に根ざす詩作に専念した。神の恵みを信頼し、ありのままの自分をキリストに委ねる信仰を歌った。",
+      "sourceLabel": "Oxford Dictionary of National Biography",
+      "sourceUrl": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580284813"
+    }
   },
   "ハリエット・ビーチャー・ストウ": {
-    "name": "ハリエット・ビーチャー・ストウ"
+    "name": "ハリエット・ビーチャー・ストウ",
+    "profile": {
+      "dates": "1811–1896",
+      "region": "アメリカ",
+      "role": "プロテスタント・小説家、社会改革者",
+      "bio": "牧師の家庭に育ち、信仰に根ざした文学を執筆した。小説『アンクル・トムの小屋』は奴隷制の非人間性を訴え、奴隷制廃止を求める世論に大きな影響を与えた。宗教的な文章も残している。",
+      "sourceLabel": "National Women’s History Museum",
+      "sourceUrl": "https://www.womenshistory.org/stories/biographies/harriet-beecher-stowe"
+    }
   },
   "エリザベス・ペイソン・プレンティス": {
-    "name": "エリザベス・ペイソン・プレンティス"
+    "name": "エリザベス・ペイソン・プレンティス",
+    "profile": {
+      "dates": "1818–1878",
+      "region": "アメリカ",
+      "role": "プロテスタント・小説家、讃美歌作詞家",
+      "bio": "会衆派の牧師の家庭に育ち、長老派の教会にも属した。家庭生活や苦難の中で育まれる信仰を小説や詩に描き、代表作『Stepping Heavenward』では、日々の失敗や葛藤を通して成長する霊的生活を表現した。",
+      "sourceLabel": "Hymnary.org",
+      "sourceUrl": "https://www.hymnary.org/person/Prentiss_Elizabeth"
+    }
   },
   "エリザベス・ランドル・チャールズ": {
     "name": "エリザベス・ランドル・チャールズ"
   },
   "ジェイン・オースティン": {
-    "name": "ジェイン・オースティン"
+    "name": "ジェイン・オースティン",
+    "profile": {
+      "dates": "1775–1817",
+      "region": "イングランド",
+      "role": "聖公会の背景を持つ小説家",
+      "bio": "『高慢と偏見』『エマ』などで知られる小説家。牧師の家庭に育ち、日常生活における人間関係や道徳的判断を丁寧に描いた。彼女の名で伝わる三つの夕べの祈りは、家庭における共同の祈りとの関わりを示している。",
+      "sourceLabel": "Jane Austen’s House",
+      "sourceUrl": "https://janeaustens.house/object/three-evening-prayers-written-by-jane-austen/"
+    }
   },
   "セシル・フランシス・アレクサンダー": {
-    "name": "セシル・フランシス・アレクサンダー"
+    "name": "セシル・フランシス・アレクサンダー",
+    "profile": {
+      "dates": "1818–1895",
+      "region": "アイルランド",
+      "role": "アイルランド聖公会・讃美歌作詞家",
+      "bio": "教会の信仰を子どもたちにも伝えるため、使徒信条などを題材とした讃美歌を作った。創造、キリストの降誕、受難などの主題を平明な言葉で表し、信仰教育と礼拝に広く用いられる作品を残した。",
+      "sourceLabel": "Dictionary of Irish Biography",
+      "sourceUrl": "https://www.dib.ie/biography/alexander-cecil-frances-a0093"
+    }
   },
   "エミリー・ハンティントン・ミラー": {
     "name": "エミリー・ハンティントン・ミラー"
@@ -383,7 +551,15 @@
     "name": "ルイーゼ・フォン・マリヤック"
   },
   "ジャリーナ・リー": {
-    "name": "ジャリーナ・リー"
+    "name": "ジャリーナ・リー",
+    "profile": {
+      "dates": "1783–1864（没年には諸説）",
+      "region": "アメリカ",
+      "role": "アフリカン・メソジスト監督教会・伝道者",
+      "bio": "女性が説教することに強い制約があった時代に、アフリカン・メソジスト監督教会で伝道の道を開いた。各地を訪ねて福音を語り、自身の回心と宗教的経験、女性としての召命について自伝を残した。",
+      "sourceLabel": "米国国立公園局",
+      "sourceUrl": "https://www.nps.gov/people/jarena-lee.htm"
+    }
   },
   "ヘレン・ハント・ジャクソン": {
     "name": "ヘレン・ハント・ジャクソン"
@@ -395,7 +571,15 @@
     "name": "ルーシー・ホイットモア"
   },
   "アンジェラ・メリチ": {
-    "name": "アンジェラ・メリチ"
+    "name": "アンジェラ・メリチ",
+    "profile": {
+      "dates": "1474年頃–1540",
+      "region": "イタリア",
+      "role": "カトリック・聖ウルスラ会創立者",
+      "bio": "フランシスコ会の在俗会員として歩み、ブレシアで聖ウルスラの共同体を創立した。女性が社会の中で信仰生活を営む道を開き、その伝統は後のウルスラ会の女子教育へとつながった。",
+      "sourceLabel": "Oxford Bibliographies",
+      "sourceUrl": "https://academic.oup.com/reference/62416/reference-article/571644837"
+    }
   },
   "カッシア（カシアニ）": {
     "name": "カッシア（カシアニ）",
@@ -444,7 +628,15 @@
     "name": "エリザ・F・モリス"
   },
   "キャサリン・マコーリー": {
-    "name": "キャサリン・マコーリー"
+    "name": "キャサリン・マコーリー",
+    "profile": {
+      "dates": "1778–1841",
+      "region": "アイルランド",
+      "role": "カトリック・慈悲の姉妹会創立者",
+      "bio": "相続した財産を用いてダブリンに貧しい人々を支える施設を設け、特に女性や少女の教育と福祉に取り組んだ。慈悲の姉妹会を創立し、祈りと社会的な奉仕をひとつの修道生活の中に結びつけた。",
+      "sourceLabel": "慈悲の姉妹会",
+      "sourceUrl": "https://sistersofmercy.ie/catherine-mcauley/"
+    }
   },
   "ベッシー・ポーター・ヘッド": {
     "name": "ベッシー・ポーター・ヘッド"
@@ -453,7 +645,15 @@
     "name": "レリア・N・モリス"
   },
   "エリザベス・バレット・ブラウニング": {
-    "name": "エリザベス・バレット・ブラウニング"
+    "name": "エリザベス・バレット・ブラウニング",
+    "profile": {
+      "dates": "1806–1861",
+      "region": "イングランド・イタリア",
+      "role": "キリスト教信仰を背景とする詩人",
+      "bio": "ヴィクトリア朝英国を代表する詩人。愛や信仰を詩に表し、児童労働や奴隷制といった社会問題にも関心を寄せた。長編詩『オーロラ・リー』などでは、女性の生き方や芸術の使命を探究した。",
+      "sourceLabel": "Poetry Foundation",
+      "sourceUrl": "https://www.poetryfoundation.org/poets/elizabeth-barrett-browning"
+    }
   },
   "リディア・バクスター": {
     "name": "リディア・バクスター"
@@ -485,7 +685,15 @@
     "name": "エイダ・ケンブリッジ・クロス"
   },
   "マージェリー・ケンプ": {
-    "name": "マージェリー・ケンプ"
+    "name": "マージェリー・ケンプ",
+    "profile": {
+      "dates": "1373年頃–1438年以降",
+      "region": "イングランド",
+      "role": "中世カトリック・巡礼者、神秘家",
+      "bio": "結婚と子育てを経験しながら、宗教的幻視と巡礼に深く関わった。晩年に口述した『マージェリー・ケンプの書』には、葛藤を抱えながらキリストへの愛を求めた生活が描かれ、英語の自伝文学の初期の重要な作品となった。",
+      "sourceLabel": "サリー大学・中世女性文学研究",
+      "sourceUrl": "https://blogs.surrey.ac.uk/medievalwomen/2025/05/08/margery-kempe-c-1373-after-1438-mystical-writer-visionary-and-pilgrim/"
+    }
   },
   "ジェーン・グレイ": {
     "name": "ジェーン・グレイ"
@@ -509,16 +717,40 @@
     "name": "ガートルード・モア"
   },
   "スザンナ・ウェスレー": {
-    "name": "スザンナ・ウェスレー"
+    "name": "スザンナ・ウェスレー",
+    "profile": {
+      "dates": "1669–1742",
+      "region": "イングランド",
+      "role": "聖公会・信仰教育者",
+      "bio": "ジョンとチャールズ・ウェスレーの母として知られる。家庭で子どもたちの教育と祈りを重んじ、自ら聖書を学んで信仰について語った。家庭生活における霊的な訓練が、メソジスト運動の形成にもつながった。",
+      "sourceLabel": "合同メソジスト教会",
+      "sourceUrl": "https://www.umc.org/en/content/susanna-wesley-mother-of-methodism"
+    }
   },
   "ベルナデッタ・スビルー": {
     "name": "ベルナデッタ・スビルー"
   },
   "アン・ブラッドストリート": {
-    "name": "アン・ブラッドストリート"
+    "name": "アン・ブラッドストリート",
+    "profile": {
+      "dates": "1612–1672",
+      "region": "イングランド・北アメリカ",
+      "role": "ピューリタン・詩人",
+      "bio": "家族とともに北米へ移住し、家庭生活を送りながら詩を書いた。神の摂理、家族への愛、病や喪失を率直に表現した作品を残し、1650年に詩集を刊行した。アメリカ初期の文学と女性の信仰生活を知る重要な詩人である。",
+      "sourceLabel": "Poetry Foundation",
+      "sourceUrl": "https://www.poetryfoundation.org/poets/anne-bradstreet"
+    }
   },
   "アッシジのクララ": {
-    "name": "アッシジのクララ"
+    "name": "アッシジのクララ",
+    "profile": {
+      "dates": "1193／1194年頃–1253",
+      "region": "イタリア",
+      "role": "カトリック・クララ会創立者",
+      "bio": "アッシジのフランシスコの教えに共鳴し、清貧と祈りを中心とする共同生活を始めた。のちのクララ会の礎を築き、女性の修道生活のため自ら会則を著した。書簡にはキリストへの深い愛が表れている。",
+      "sourceLabel": "バチカン",
+      "sourceUrl": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100915.html"
+    }
   },
   "ハリエット・マキューエン・キンボール": {
     "name": "ハリエット・マキューエン・キンボール"
@@ -579,7 +811,15 @@
     "name": "フランチェスカ・サヴェリオ・カブリーニ"
   },
   "ジェノヴァのカタリナ": {
-    "name": "ジェノヴァのカタリナ"
+    "name": "ジェノヴァのカタリナ",
+    "profile": {
+      "dates": "1447–1510",
+      "region": "イタリア",
+      "role": "カトリック・在俗の神秘家",
+      "bio": "結婚生活の困難を経て深い宗教的回心を経験し、病院で病者への奉仕に専念した。『煉獄論』などに伝えられる彼女の霊性は、神の愛が人を清め、神との完全な交わりへ導くという理解を中心としている。",
+      "sourceLabel": "バチカン",
+      "sourceUrl": "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110112.html"
+    }
   },
   "マリア・グレース・サフェリー": {
     "name": "マリア・グレース・サフェリー"
@@ -609,7 +849,15 @@
     "name": "イライザ・スカダー"
   },
   "フォリーニョのアンジェラ": {
-    "name": "フォリーニョのアンジェラ"
+    "name": "フォリーニョのアンジェラ",
+    "profile": {
+      "dates": "1248年頃–1309",
+      "region": "イタリア",
+      "role": "カトリック・フランシスコ会在俗会員",
+      "bio": "家庭生活を経て回心し、フランシスコ会の霊性に従って歩んだ女性神秘家。告解司祭らが記録した『アンジェラの書』には、キリストの受難や神との交わりに関する霊的体験と教えが伝えられている。",
+      "sourceLabel": "バチカン",
+      "sourceUrl": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101013.html"
+    }
   },
   "メアリー・シェクルトン": {
     "name": "メアリー・シェクルトン"
@@ -636,13 +884,29 @@
     "name": "メアリー・フランシス・バッツ"
   },
   "アニー・ジョンソン・フリント": {
-    "name": "アニー・ジョンソン・フリント"
+    "name": "アニー・ジョンソン・フリント",
+    "profile": {
+      "dates": "1866–1932",
+      "region": "アメリカ",
+      "role": "プロテスタント・宗教詩人",
+      "bio": "幼い頃に両親を失い、後には関節の病によって教職を離れた。困難の中でも神の恵みと希望を問い続け、多くの信仰詩を執筆した。その作品には、苦難のただ中で神の力に支えられるという信仰が表れている。",
+      "sourceLabel": "Hymnary.org",
+      "sourceUrl": "https://hymnary.org/person/Flint_Annie"
+    }
   },
   "ユリー・フォン・ハウスマン": {
     "name": "ユリー・フォン・ハウスマン"
   },
   "リリアス・トロッター": {
-    "name": "リリアス・トロッター"
+    "name": "リリアス・トロッター",
+    "profile": {
+      "dates": "1853–1928",
+      "region": "イングランド・アルジェリア",
+      "role": "プロテスタント・宣教師、画家",
+      "bio": "水彩画の才能を持ち、ジョン・ラスキンにも認められたが、宣教への道を選んでアルジェリアに渡った。自然の観察や絵画を信仰の黙想に結びつけ、現地で女性たちにも福音を伝えた。",
+      "sourceLabel": "Dictionary of African Christian Biography",
+      "sourceUrl": "https://dacb.org/stories/algeria/trotter-isabelle/"
+    }
   },
   "マリア・ドロステ・ツー・フィッシェリング": {
     "name": "マリア・ドロステ・ツー・フィッシェリング"
@@ -654,13 +918,29 @@
     "name": "ラヴ・M・ウィットコム・ウィリス（改訂詞）"
   },
   "アンデスのテレサ": {
-    "name": "アンデスのテレサ"
+    "name": "アンデスのテレサ",
+    "profile": {
+      "dates": "1900–1920",
+      "region": "チリ",
+      "role": "カトリック・カルメル会修道女",
+      "bio": "フアナ・フェルナンデスとして生まれ、若くしてロス・アンデスのカルメル会に入った。短い生涯の中で祈りと神への愛を深め、日記や書簡を残した。チリ出身の女性聖人として親しまれている。",
+      "sourceLabel": "バチカン",
+      "sourceUrl": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_19930321_teresa-de-jesus_en.html"
+    }
   },
   "ケイト・バークレー・ウィルキンソン": {
     "name": "ケイト・バークレー・ウィルキンソン"
   },
   "エリザベス・フライ": {
-    "name": "エリザベス・フライ"
+    "name": "エリザベス・フライ",
+    "profile": {
+      "dates": "1780–1845",
+      "region": "イングランド",
+      "role": "クエーカー・社会改革者",
+      "bio": "クエーカーの信仰に根ざし、劣悪な環境に置かれていた女性受刑者の生活改善に取り組んだ。教育や人道的な待遇を求める活動を広げ、英国を越えて監獄改革に影響を及ぼした。信仰を社会的実践に結びつけた人物である。",
+      "sourceLabel": "National Portrait Gallery",
+      "sourceUrl": "https://www.npg.org.uk/collections/search/person/mp01694/elizabeth-fry"
+    }
   },
   "マリー・ド・ジェジュ・デルイユ＝マルティニー": {
     "name": "マリー・ド・ジェジュ・デルイユ＝マルティニー"
@@ -669,10 +949,26 @@
     "name": "アンナ・レティシア・ウェアリング"
   },
   "ジャンヌ＝フランソワーズ・ド・シャンタル": {
-    "name": "ジャンヌ＝フランソワーズ・ド・シャンタル"
+    "name": "ジャンヌ＝フランソワーズ・ド・シャンタル",
+    "profile": {
+      "dates": "1572–1641",
+      "region": "フランス",
+      "role": "カトリック・聖母訪問会共同創立者",
+      "bio": "結婚、子育て、夫との死別を経て、フランシスコ・サレジオとともに聖母訪問会を設立した。修道女への講話や書簡では、神への信頼と謙遜、日々の生活における愛の実践を重んじる霊性を伝えた。",
+      "sourceLabel": "Internet Encyclopedia of Philosophy",
+      "sourceUrl": "https://iep.utm.edu/jeanne-francoice-fremyot-de-chantal/"
+    }
   },
   "ハッケボルンのメヒティルト": {
-    "name": "ハッケボルンのメヒティルト"
+    "name": "ハッケボルンのメヒティルト",
+    "profile": {
+      "dates": "1241／1242年頃–1298年頃",
+      "region": "ドイツ",
+      "role": "カトリック・ヘルフタ修道院の修道女",
+      "bio": "幼くして修道院に入り、ヘルフタで聖歌の指導を担った。共同体の修道女たちが記録した『特別な恩寵の書』には、幻視やキリストの愛に関する教えが収められ、典礼と祈りに根ざした霊性を伝えている。",
+      "sourceLabel": "Wiley・キリスト教文明事典",
+      "sourceUrl": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9780470670606.wbecc0875"
+    }
   },
   "アンナ・ゾフィア・フォン・ヘッセン＝ダルムシュタット": {
     "name": "アンナ・ゾフィア・フォン・ヘッセン＝ダルムシュタット"
@@ -699,7 +995,15 @@
     "name": "メアリー・アン・ベイカー"
   },
   "エリーザベト・クロイツィガー": {
-    "name": "エリーザベト・クロイツィガー"
+    "name": "エリーザベト・クロイツィガー",
+    "profile": {
+      "dates": "1500年頃–1535",
+      "region": "ドイツ",
+      "role": "ルター派・讃美歌作詞家",
+      "bio": "修道院での生活を経て、宗教改革の思想に共鳴しヴィッテンベルクに移った。ルターたちの周辺で宗教詩を作り、1524年の讃美歌集に作品が収録された。宗教改革期を代表する初期の女性讃美歌作者である。",
+      "sourceLabel": "German History in Documents and Images",
+      "sourceUrl": "https://germanhistorydocs.org/from-the-reformations-to-the-thirty-years-war-1500-1648/elisabeth-cruciger-herr-christ-der-einig-gotts-sohn-1524"
+    }
   },
   "セリア・サクスター": {
     "name": "セリア・サクスター"
@@ -780,7 +1084,15 @@
     "name": "ハンナ・モア"
   },
   "ソル・フアナ・イネス・デ・ラ・クルス": {
-    "name": "ソル・フアナ・イネス・デ・ラ・クルス"
+    "name": "ソル・フアナ・イネス・デ・ラ・クルス",
+    "profile": {
+      "dates": "1648／1651年–1695",
+      "region": "メキシコ（ヌエバ・エスパーニャ）",
+      "role": "カトリック・聖ヒエロニムス会修道女、詩人",
+      "bio": "植民地時代のメキシコで、修道女として学問と文学に取り組んだ。宗教詩や戯曲などを残し、女性が学ぶことの意義を擁護した。信仰と知性を結びつけたラテンアメリカの重要な女性著作家である。",
+      "sourceLabel": "スペイン王立歴史アカデミー",
+      "sourceUrl": "https://historia-hispanica.rah.es/biografias/25008-sor-juana-ines-de-la-cruz"
+    }
   },
   "サラ・ドゥードニー": {
     "name": "サラ・ドゥードニー"
@@ -795,7 +1107,15 @@
     "name": "リーナ・サンデル（カロリーナ・サンデル＝ベリ）"
   },
   "ペルペトゥア": {
-    "name": "ペルペトゥア"
+    "name": "ペルペトゥア",
+    "profile": {
+      "dates": "183年頃–203",
+      "region": "北アフリカ（カルタゴ）",
+      "role": "初代教会・殉教者",
+      "bio": "ローマ帝国時代のカルタゴに生きた若い母親で、信仰ゆえにフェリキタスらとともに殉教した。『ペルペトゥアとフェリキタスの受難』に伝わる彼女自身の記録は、初代教会の女性の信仰を知る貴重な資料である。",
+      "sourceLabel": "Dictionary of African Christian Biography",
+      "sourceUrl": "https://dacb.org/stories/tunisia/felicitas-perpetua/"
+    }
   },
   "フィービー・ヒンズデール・ブラウン": {
     "name": "フィービー・ヒンズデール・ブラウン"
