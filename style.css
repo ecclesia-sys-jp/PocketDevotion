@@ -7,3 +7,13 @@
 .share-section h2{margin-bottom:.5rem}.share-copy,.related-site p{margin:.4rem 0 .8rem;color:var(--muted);font-size:.9rem}.share-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.share-buttons>*{box-sizing:border-box;display:flex;justify-content:center;align-items:center;min-height:44px;padding:.65rem .5rem;border:1px solid var(--line);border-radius:10px;text-align:center;text-decoration:none;font:inherit;font-size:.9rem;font-weight:650}.share-buttons>[hidden]{display:none}.share-buttons .share-line{background:#008b3d;color:#fff;border-color:#008b3d}.share-buttons .share-x{background:#202124;color:#fff;border-color:#202124}#devotionShareStatus{overflow-wrap:anywhere;font-size:.85rem;color:var(--muted);margin:.5rem 0 0}#devotionShareStatus:empty{display:none}@media(max-width:360px){.share-buttons{grid-template-columns:1fr}}
 
 #aboutExtras .about-section{border-top:1px solid var(--line);padding-top:1rem;margin-top:1rem}#aboutExtras .about-section h3{margin:0 0 .5rem;color:var(--accent);font-size:1.05rem;font-weight:700}
+/* Author profiles */
+.authorProfile.infoAuthor{padding:0}
+.authorProfile>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:.7rem;padding:.45rem 0;color:var(--accent);font-weight:650;list-style:none;overflow-wrap:anywhere}
+.authorProfile>summary::-webkit-details-marker{display:none}
+.authorProfile>summary::after{content:"";display:block;flex:none;width:.48rem;height:.48rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 .45rem .25rem .25rem}
+.authorProfile[open]>summary::after{transform:rotate(-135deg);margin-bottom:0;margin-top:.25rem}
+.authorProfileBody{padding:.65rem .8rem .8rem;margin:0 0 .65rem;background:var(--page);border-radius:8px;overflow-wrap:anywhere;font-size:.9rem;line-height:1.75}
+.authorProfileBody .authorProfileMeta{font-size:.78rem;color:var(--muted);margin:0 0 .45rem;font-weight:600}
+.authorProfileBody .authorProfileBio{margin:0 0 .5rem}
+.authorProfileSource{font-size:.78rem;display:inline-block;min-height:32px;padding:.2rem 0}

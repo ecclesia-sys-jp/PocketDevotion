@@ -5,6 +5,14 @@ def load(p):return json.loads((root/p).read_text(encoding='utf-8'))
 def check(cond,msg):
  if not cond: raise ValueError(msg)
 manifest=load('manifest.json');pr,md,au,hy,co=[load(f+'.json') for f in ('prayers','meditations','authors','hymns','liturgical_colors')]
+for name,author in au.items():
+ if 'profile' in author:
+  p=author['profile']
+  check('profileRef' not in author and all(isinstance(p.get(x),str) and p[x].strip() for x in ('dates','region','role','bio','sourceLabel','sourceUrl')),'著者プロフィール不正 '+name)
+  check(p['sourceUrl'].startswith('https://'),'プロフィール出典URL不正 '+name)
+ if 'profileRef' in author:
+  ref=author['profileRef']
+  check(ref!=name and ref in au and 'profile' in au[ref] and 'profile' not in author,'プロフィール参照不正 '+name)
 aliases={'ジョゼフィン・バトラー':'ジョセフィン・バトラー','フランシス・リドリー・ハヴァーガル':'フランシス・リドリー・ハヴァガル','ヒルデガルト・フォン・ビンゲン':'ビンゲンのヒルデガルト','リジューのテレーズ':'リジュのテレーズ'}
 def canonical(a):return aliases.get(a,a)
 for table,category in [(pr,'prayer'),(md,'meditation')]:
