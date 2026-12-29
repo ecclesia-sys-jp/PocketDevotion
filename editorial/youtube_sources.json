@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "updated_at": "2026-12-29",
   "purpose": "ポケットデボーションの今後のYouTube賛美選曲候補。掲載決定済みリストではない。",
   "selection_policy": {
@@ -121,6 +121,16 @@
       "title": null,
       "language": null,
       "status": "candidate_unverified"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=sr_oejGTcNc",
+      "video_id": "sr_oejGTcNc",
+      "added_at": "2026-12-29",
+      "title": "花も 꽃도 Hanamo_ (Coverd by ANNA)",
+      "channel": "A-LIVE MUSIC LAB & STUDIO",
+      "language": null,
+      "status": "candidate_unverified",
+      "note": "掲載済みの「花も」と同じ曲。ANNAによる別の歌唱として候補に加える。"
     }
   ]
 }
