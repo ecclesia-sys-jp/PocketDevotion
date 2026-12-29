@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "updated_at": "2026-12-29",
   "purpose": "ポケットデボーションの今後のYouTube賛美選曲候補。掲載決定済みリストではない。",
   "selection_policy": {
@@ -142,6 +142,96 @@
       "language": null,
       "status": "candidate_unverified",
       "note": "掲載済みの「花も」と同じ曲。ANNAによる別の歌唱として候補に加える。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Jh8Sh1ZL-CI",
+      "video_id": "Jh8Sh1ZL-CI",
+      "added_at": "2026-12-29",
+      "title": "輝く日を仰ぐとき",
+      "channel": "kumiopera",
+      "language": null,
+      "status": "candidate_unverified"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uW_d_Yv7HOo",
+      "video_id": "uW_d_Yv7HOo",
+      "added_at": "2026-12-29",
+      "title": "両手いっぱいの愛",
+      "channel": "kumiopera",
+      "language": null,
+      "status": "candidate_unverified"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ujAh1RN0I3c",
+      "video_id": "ujAh1RN0I3c",
+      "added_at": "2026-12-29",
+      "title": "荒野の果てに",
+      "channel": "kumiopera",
+      "language": null,
+      "status": "candidate_unverified"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=86D_KmiWSwU",
+      "video_id": "86D_KmiWSwU",
+      "added_at": "2026-12-29",
+      "title": "喜び広げよう",
+      "channel": "kumiopera",
+      "language": null,
+      "status": "candidate_unverified"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=NsQKCWC6WIc",
+      "video_id": "NsQKCWC6WIc",
+      "added_at": "2026-12-29",
+      "title": "賛美「主を待ち望む者は」",
+      "channel": "kumiopera",
+      "language": null,
+      "status": "candidate_unverified"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eV4pAbUFoGA",
+      "video_id": "eV4pAbUFoGA",
+      "added_at": "2026-12-29",
+      "title": "主の愛が今",
+      "channel": "kumiopera",
+      "language": null,
+      "status": "candidate_unverified"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=QtTP6QRN38o",
+      "video_id": "QtTP6QRN38o",
+      "added_at": "2026-12-29",
+      "title": "我が友にます",
+      "channel": "kumiopera",
+      "language": null,
+      "status": "candidate_unverified"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=WjA6HfhG9qg",
+      "video_id": "WjA6HfhG9qg",
+      "added_at": "2026-12-29",
+      "title": "神の国と神の義",
+      "channel": "kumiopera",
+      "language": null,
+      "status": "candidate_unverified"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ZvjuibW1yuU",
+      "video_id": "ZvjuibW1yuU",
+      "added_at": "2026-12-29",
+      "title": "『主は道を造られる』 God Will Make A Way / 賛美・ワーシップ Worship Cover (Eikou No Sanbi)",
+      "channel": "Eikou No Sanbi",
+      "language": null,
+      "status": "candidate_unverified"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UHObMeDWqHg",
+      "video_id": "UHObMeDWqHg",
+      "added_at": "2026-12-29",
+      "title": "『ただ一つの願い』 One Thing Have I Desired 賛美・ワーシップ Worship Cover (Eikou No Sanbi)",
+      "channel": "Eikou No Sanbi",
+      "language": null,
+      "status": "candidate_unverified"
     }
   ]
 }
