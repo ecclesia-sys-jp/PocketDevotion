@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "updated_at": "2026-12-24",
+  "version": "1.5.0",
+  "updated_at": "2026-12-29",
   "purpose": "ポケットデボーションの今後のYouTube賛美選曲候補。掲載決定済みリストではない。",
   "selection_policy": {
     "preferred_language": "ja",
@@ -97,6 +97,12 @@
       "label": "aguchoir",
       "url": "https://www.youtube.com/@aguchoir",
       "added_at": "2026-12-24"
+    },
+    {
+      "label": "bctcworship3354",
+      "url": "https://m.youtube.com/@bctcworship3354",
+      "added_at": "2026-12-29",
+      "selection_rule": "動画全体が5分以内（300秒以下）で、賛美を1曲だけ歌っている動画のみ採用する。礼拝全編、説教を含む動画、メドレー、複数曲を収録した動画は対象外。再生時間と歌唱曲数を確認してから採用する。"
     }
   ],
   "standalone_videos": [
