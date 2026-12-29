@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "updated_at": "2026-12-29",
   "purpose": "ポケットデボーションの今後のYouTube賛美選曲候補。掲載決定済みリストではない。",
   "selection_policy": {
@@ -103,6 +103,12 @@
       "url": "https://m.youtube.com/@bctcworship3354",
       "added_at": "2026-12-29",
       "selection_rule": "動画全体が5分以内（300秒以下）で、賛美を1曲だけ歌っている動画のみ採用する。礼拝全編、説教を含む動画、メドレー、複数曲を収録した動画は対象外。再生時間と歌唱曲数を確認してから採用する。"
+    },
+    {
+      "label": "EriHikichi",
+      "url": "https://m.youtube.com/@EriHikichi",
+      "added_at": "2026-12-29",
+      "selection_rule": "賛美を日本語だけで1曲歌っている動画のみ採用する。メドレー、複数曲の動画、韓国語や英語など日本語以外の歌唱を含む動画は対象外。動画ごとに歌唱言語と曲数を確認する。"
     }
   ],
   "standalone_videos": [
